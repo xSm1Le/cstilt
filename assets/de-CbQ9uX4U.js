@@ -7,9 +7,9 @@ var e=()=>`
 <h2>Verantwortlich für den Inhalt</h2>
 <p>Bastian Meese, Anschrift wie oben</p>
 <h2>Hinweis zu Marken</h2>
-<p>CSTilt ist ein privates, unabhängiges Projekt. Es steht in keiner Verbindung zu Valve oder FACEIT und wird von ihnen weder unterstützt noch geprüft. Counter-Strike, CS2 und Steam sind Marken der Valve Corporation. Die Karten auf dieser Seite sind selbst gezeichnet.</p>
+<p>CSTilt.com ist ein privates, unabhängiges Projekt. Es steht in keiner Verbindung zu Valve oder FACEIT und wird von ihnen weder unterstützt noch geprüft. Counter-Strike, CS2 und Steam sind Marken der Valve Corporation. Die Karten auf dieser Seite sind selbst gezeichnet.</p>
 <h2>Schrift und Programmteile</h2>
-<p>CSTilt nutzt freie Bausteine anderer. Ihre Lizenzen stehen in der <a href="./licenses.txt" target="_blank">Lizenzübersicht</a>.</p>
+<p>CSTilt.com nutzt freie Bausteine anderer. Ihre Lizenzen stehen in der <a href="./licenses.txt" target="_blank">Lizenzübersicht</a>.</p>
 <p>Fragen, Fehler oder Ideen? Schreib gern eine E-Mail.</p>`,t=e=>`
 <h1>Datenschutzerklärung</h1>
 <p class="lead">Kurz gesagt: Deine Demos verlassen dein Gerät nicht. ${e.analytics?`Besucher zähle ich nur, wenn du zustimmst.`:`Die Seite setzt keine Cookies und zählt keine Besucher.`}</p>
@@ -29,7 +29,7 @@ var e=()=>`
 <p>Rechtsgrundlage ist mein berechtigtes Interesse, die Seite sicher und zuverlässig bereitzustellen (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA stützt sich auf das EU-US Data Privacy Framework, nach dem GitHub zertifiziert ist. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>
 ${e.analytics?`
 <h2>Besucher zählen mit Google Analytics</h2>
-<p>Ich möchte wissen, wie viele Menschen CSTilt nutzen. Dafür verwende ich Google Analytics 4 der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. <strong>Das passiert nur, wenn du zustimmst.</strong> Vorher wird nichts von Google geladen und kein Cookie gesetzt.</p>
+<p>Ich möchte wissen, wie viele Menschen CSTilt.com nutzen. Dafür verwende ich Google Analytics 4 der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. <strong>Das passiert nur, wenn du zustimmst.</strong> Vorher wird nichts von Google geladen und kein Cookie gesetzt.</p>
 <p>Stimmst du zu, verarbeitet Google: den Aufruf der Seite, Uhrzeit und Dauer, die Seite, von der du kommst, Browser, Betriebssystem, Gerätetyp, Sprache, einen ungefähren Standort und die Angabe, dass eine Demo geöffnet wurde. Der Inhalt der Demo und Spielernamen gehören nicht dazu. Deine IP-Adresse wird laut Google nicht gespeichert. Werbefunktionen sind abgeschaltet.</p>
 <table><thead><tr><th>Cookie</th><th>Zweck</th><th>Dauer</th></tr></thead><tbody><tr><td>_ga</td><td>unterscheidet Besucher mit einer zufälligen Nummer</td><td>6 Monate</td></tr><tr><td>_ga_${e.analytics.slice(2)}</td><td>merkt sich den laufenden Besuch</td><td>6 Monate</td></tr></tbody></table>
 <p>Google löscht die Daten zu einzelnen Besuchern nach 2 Monaten. Rechtsgrundlage ist deine Einwilligung (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Google kann Daten auch in den USA verarbeiten, die Übermittlung stützt sich auf das EU-US Data Privacy Framework. Mehr dazu in der <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.</p>

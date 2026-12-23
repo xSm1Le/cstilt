@@ -1,4 +1,4 @@
-CSTilt uses the following fonts and open source packages. Thank you to everyone who works on them.
+CSTilt.com uses the following fonts and open source packages. Thank you to everyone who works on them.
 
 ==============================================================================
 Geologica (font)
