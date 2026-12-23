@@ -1,0 +1,47 @@
+var e=`<p class="fine">This is a translation. The German version is the binding one.</p>`,t=()=>`
+<h1>Legal notice</h1>
+<h2>Information according to § 5 DDG (Germany)</h2>
+<p>Bastian Meese<br>Goethestraße 25<br>26757 Borkum<br>Germany</p>
+<h2>Contact</h2>
+<p>Email: <a href="mailto:Bastian.Meese@web.de">Bastian.Meese@web.de</a></p>
+<h2>Responsible for the content</h2>
+<p>Bastian Meese, address as above</p>
+<h2>Trademarks</h2>
+<p>CSTilt is a private, independent project. It is not affiliated with Valve or FACEIT, and neither of them supports or reviews it. Counter-Strike, CS2 and Steam are trademarks of Valve Corporation. The maps on this site are drawn by hand.</p>
+<h2>Font and software</h2>
+<p>CSTilt uses open source work by others. Their licenses are in the <a href="./licenses.txt" target="_blank">license overview</a>.</p>
+<p>Questions, bugs or ideas? Send me an email.</p>${e}`,n=t=>`
+<h1>Privacy policy</h1>
+<p class="lead">In short: your demos never leave your device. ${t.analytics?`Visitors are only counted if you agree.`:`This site sets no cookies and does not count visitors.`}</p>
+
+<h2>Who is responsible</h2>
+<p>Bastian Meese, Goethestraße 25, 26757 Borkum, Germany<br>Email: <a href="mailto:Bastian.Meese@web.de">Bastian.Meese@web.de</a></p>
+
+<h2>Your demos and matches</h2>
+<p>When you open a demo, your browser reads it directly on your device. Neither the demo nor player names or your drawings are sent to me or anyone else.</p>
+<p>So that you can find a match again, your browser stores the converted replay and your drawings on your device. You can delete them one by one or all at once on the home page. An exported match contains the player names from the demo. Only share such files if the others are fine with it.</p>
+
+<h2>Settings in your browser</h2>
+<p>The site keeps the following in your browser’s local storage: language, whether names, shots and grenade paths are shown, the player name you selected${t.analytics?` and your decision about cookies`:``}. This stays on your device and is needed for the site to work the way you set it up (§ 25 (2) no. 2 TDDDG). You can delete it in your browser at any time.</p>
+
+<h2>Hosting</h2>
+<p>The site is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit, your browser sends technically necessary data, above all your IP address. GitHub stores visitors’ IP addresses for security purposes. I have no access to these logs.</p>
+<p>The legal basis is my legitimate interest in providing the site securely and reliably (Art. 6 (1) (f) GDPR). The transfer to the USA is based on the EU-US Data Privacy Framework, under which GitHub is certified. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub privacy statement</a>.</p>
+${t.analytics?`
+<h2>Counting visitors with Google Analytics</h2>
+<p>I would like to know how many people use CSTilt. For this I use Google Analytics 4 by Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. <strong>This only happens if you agree.</strong> Before that, nothing is loaded from Google and no cookie is set.</p>
+<p>If you agree, Google processes: the visit itself, its time and duration, the page you came from, browser, operating system, device type, language, an approximate location, and the fact that a demo was opened. The content of the demo and player names are not included. According to Google, your IP address is not stored. Advertising features are switched off.</p>
+<table><thead><tr><th>Cookie</th><th>Purpose</th><th>Duration</th></tr></thead><tbody><tr><td>_ga</td><td>tells visitors apart by a random number</td><td>6 months</td></tr><tr><td>_ga_${t.analytics.slice(2)}</td><td>remembers the current visit</td><td>6 months</td></tr></tbody></table>
+<p>Google deletes data about individual visitors after 2 months. The legal basis is your consent (§ 25 (1) TDDDG, Art. 6 (1) (a) GDPR). Google may also process data in the USA; the transfer is based on the EU-US Data Privacy Framework. See the <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google privacy policy</a>.</p>
+<p>You can withdraw your consent at any time for the future. The cookies are then deleted. <button type="button" class="btn" data-cookies>Open cookie settings</button></p>`:``}
+${t.trade||t.paypal?`
+<h2>Support links</h2>
+<p>${t.trade&&t.paypal?`Steam and PayPal are only linked with plain links`:`${t.trade?`Steam`:`PayPal`} is only linked with a plain link`}. The other site only opens when you click, and its own privacy policy applies there. If you send me something, I see the details the service shows me, such as your name. I only use them to know who it came from.</p>`:``}
+
+<h2>If you write to me</h2>
+<p>If you send me an email, I process your address and your message in order to reply (Art. 6 (1) (f) GDPR). I delete them once the matter is settled, unless the law requires me to keep them.</p>
+
+<h2>Your rights</h2>
+<p>You have the right to access, rectification, erasure, restriction of processing and data portability (Art. 15 to 20 GDPR). <strong>You can object to processing that is based on a legitimate interest (Art. 21 GDPR).</strong> An email to me is enough.</p>
+<p>You can also complain to a supervisory authority, for example the State Commissioner for Data Protection of Lower Saxony, Prinzenstraße 5, 30159 Hannover, Germany.</p>
+<p class="fine">Last updated: 23 December 2026</p>${e}`;export{t as imprint,n as privacy};

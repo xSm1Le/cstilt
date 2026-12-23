@@ -1,0 +1,47 @@
+var e=()=>`
+<h1>Impressum</h1>
+<h2>Angaben gemäß § 5 DDG</h2>
+<p>Bastian Meese<br>Goethestraße 25<br>26757 Borkum<br>Deutschland</p>
+<h2>Kontakt</h2>
+<p>E-Mail: <a href="mailto:Bastian.Meese@web.de">Bastian.Meese@web.de</a></p>
+<h2>Verantwortlich für den Inhalt</h2>
+<p>Bastian Meese, Anschrift wie oben</p>
+<h2>Hinweis zu Marken</h2>
+<p>CSTilt ist ein privates, unabhängiges Projekt. Es steht in keiner Verbindung zu Valve oder FACEIT und wird von ihnen weder unterstützt noch geprüft. Counter-Strike, CS2 und Steam sind Marken der Valve Corporation. Die Karten auf dieser Seite sind selbst gezeichnet.</p>
+<h2>Schrift und Programmteile</h2>
+<p>CSTilt nutzt freie Bausteine anderer. Ihre Lizenzen stehen in der <a href="./licenses.txt" target="_blank">Lizenzübersicht</a>.</p>
+<p>Fragen, Fehler oder Ideen? Schreib gern eine E-Mail.</p>`,t=e=>`
+<h1>Datenschutzerklärung</h1>
+<p class="lead">Kurz gesagt: Deine Demos verlassen dein Gerät nicht. ${e.analytics?`Besucher zähle ich nur, wenn du zustimmst.`:`Die Seite setzt keine Cookies und zählt keine Besucher.`}</p>
+
+<h2>Verantwortlicher</h2>
+<p>Bastian Meese, Goethestraße 25, 26757 Borkum, Deutschland<br>E-Mail: <a href="mailto:Bastian.Meese@web.de">Bastian.Meese@web.de</a></p>
+
+<h2>Deine Demos und Matches</h2>
+<p>Wenn du eine Demo öffnest, liest dein Browser sie direkt auf deinem Gerät. Weder die Demo noch die Namen der Spieler oder deine Zeichnungen werden an mich oder andere übertragen.</p>
+<p>Damit du ein Match wiederfindest, speichert der Browser das umgewandelte Replay und deine Zeichnungen auf deinem Gerät. Du kannst sie auf der Startseite einzeln oder alle auf einmal löschen. In einem exportierten Match stehen die Spielernamen aus der Demo. Gib solche Dateien nur weiter, wenn das für die anderen in Ordnung ist.</p>
+
+<h2>Einstellungen in deinem Browser</h2>
+<p>Die Seite merkt sich im lokalen Speicher deines Browsers: Sprache, Anzeige von Namen, Schüssen und Flugbahnen, deinen ausgewählten Spielernamen${e.analytics?` und deine Entscheidung zu Cookies`:``}. Diese Angaben bleiben auf deinem Gerät und sind nötig, damit die Seite so funktioniert, wie du sie eingestellt hast (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst sie jederzeit über deinen Browser löschen.</p>
+
+<h2>Hosting</h2>
+<p>Die Seite liegt bei GitHub Pages, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf überträgt dein Browser technisch notwendige Daten, vor allem deine IP-Adresse. GitHub speichert die IP-Adressen von Besuchern aus Sicherheitsgründen. Auf diese Protokolle habe ich keinen Zugriff.</p>
+<p>Rechtsgrundlage ist mein berechtigtes Interesse, die Seite sicher und zuverlässig bereitzustellen (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA stützt sich auf das EU-US Data Privacy Framework, nach dem GitHub zertifiziert ist. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>
+${e.analytics?`
+<h2>Besucher zählen mit Google Analytics</h2>
+<p>Ich möchte wissen, wie viele Menschen CSTilt nutzen. Dafür verwende ich Google Analytics 4 der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. <strong>Das passiert nur, wenn du zustimmst.</strong> Vorher wird nichts von Google geladen und kein Cookie gesetzt.</p>
+<p>Stimmst du zu, verarbeitet Google: den Aufruf der Seite, Uhrzeit und Dauer, die Seite, von der du kommst, Browser, Betriebssystem, Gerätetyp, Sprache, einen ungefähren Standort und die Angabe, dass eine Demo geöffnet wurde. Der Inhalt der Demo und Spielernamen gehören nicht dazu. Deine IP-Adresse wird laut Google nicht gespeichert. Werbefunktionen sind abgeschaltet.</p>
+<table><thead><tr><th>Cookie</th><th>Zweck</th><th>Dauer</th></tr></thead><tbody><tr><td>_ga</td><td>unterscheidet Besucher mit einer zufälligen Nummer</td><td>6 Monate</td></tr><tr><td>_ga_${e.analytics.slice(2)}</td><td>merkt sich den laufenden Besuch</td><td>6 Monate</td></tr></tbody></table>
+<p>Google löscht die Daten zu einzelnen Besuchern nach 2 Monaten. Rechtsgrundlage ist deine Einwilligung (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Google kann Daten auch in den USA verarbeiten, die Übermittlung stützt sich auf das EU-US Data Privacy Framework. Mehr dazu in der <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.</p>
+<p>Du kannst deine Zustimmung jederzeit für die Zukunft widerrufen. Die Cookies werden dann gelöscht. <button type="button" class="btn" data-cookies>Cookie-Einstellungen öffnen</button></p>`:``}
+${e.trade||e.paypal?`
+<h2>Links zum Unterstützen</h2>
+<p>${e.trade&&e.paypal?`Zu Steam und PayPal führen`:`Zu ${e.trade?`Steam`:`PayPal`} führt`} nur ${e.trade&&e.paypal?`einfache Links`:`ein einfacher Link`}. Erst wenn du darauf klickst, öffnet sich die andere Seite, und dort gilt deren Datenschutzerklärung. Schickst du mir etwas, sehe ich die Angaben, die der Dienst mir anzeigt, zum Beispiel deinen Namen. Ich verwende sie nur, um die Zuwendung zuzuordnen.</p>`:``}
+
+<h2>Wenn du mir schreibst</h2>
+<p>Schreibst du mir eine E-Mail, verarbeite ich deine Adresse und deine Nachricht, um dir zu antworten (Art. 6 Abs. 1 lit. f DSGVO). Ich lösche sie, wenn die Sache erledigt ist und keine gesetzliche Pflicht dagegen spricht.</p>
+
+<h2>Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit (Art. 15 bis 20 DSGVO). <strong>Einer Verarbeitung, die auf einem berechtigten Interesse beruht, kannst du widersprechen (Art. 21 DSGVO).</strong> Eine E-Mail an mich genügt.</p>
+<p>Du kannst dich auch bei einer Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover.</p>
+<p class="fine">Stand: 23. Dezember 2026</p>`;export{e as imprint,t as privacy};
