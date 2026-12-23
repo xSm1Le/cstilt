@@ -12,8 +12,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],w=[s].concat(navigator.languages||[]),d=document.documentElement;for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230F1114' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF3B41' d='M5 8l21-3 1 6-7 1 2 14-6 1-2-14-8 1z'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-CKd7BwlJ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-KwGxK7L1.css">
+  <script type="module" crossorigin src="./assets/index-CrTClzMJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B8LmclTG.css">
 </head>
 <body>
 <div id="start">
@@ -60,6 +60,11 @@
         <div id="hero-bar"></div>
         <p class="fine"><strong data-t="sampleRound">Sample round</strong> <span id="hero-where"></span> <a href="#match-sample" data-t="openSample">Open the full sample match</a></p>
       </div>
+    </section>
+
+    <section class="band support" id="support" data-if="support" hidden aria-labelledby="h-support">
+      <div><h2 id="h-support" data-t="supportTitle">Support, if you like</h2><p data-t="supportText">I offer this site completely free of charge and currently cover 100% of the costs myself. So that it can stay that way and I don’t have to turn it into a paid version, I’m grateful for any support for the project. More patches and updates will follow regularly.</p></div>
+      <div><p class="row"><a class="btn" data-link="trade" target="_blank" rel="noopener noreferrer" data-t="supportSkin">Send a skin</a><a class="btn" data-link="paypal" target="_blank" rel="noopener noreferrer" data-t="supportPaypal">Use PayPal</a></p><p class="fine" data-t="supportHint">Opens in a new tab. You get nothing in return except my thanks.</p></div>
     </section>
 
     <section class="band matches" id="matches" hidden aria-labelledby="h-matches">
@@ -136,10 +141,6 @@
             <li data-t="notYet2">CS:GO demos</li>
           </ul></div>
       </div>
-    </section>
-    <section class="band support" id="support" data-if="support" hidden aria-labelledby="h-support">
-      <div><h2 id="h-support" data-t="supportTitle">Support, if you like</h2><p data-t="supportText">CSTilt is free, without ads and without an account, and everyone gets the same features. If it helped you, you can send me a skin or buy me a coffee. You don’t have to.</p></div>
-      <div><p class="row"><a class="btn" data-link="trade" target="_blank" rel="noopener noreferrer" data-t="supportSkin">Send a skin</a><a class="btn" data-link="paypal" target="_blank" rel="noopener noreferrer" data-t="supportPaypal">Use PayPal</a></p><p class="fine" data-t="supportHint">Opens in a new tab. You get nothing in return except my thanks.</p></div>
     </section>
   </main>
 
