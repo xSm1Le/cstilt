@@ -20,6 +20,7 @@ var e=`<p class="fine">This is a translation. The German version is the binding 
 <h2>Your demos and matches</h2>
 <p>When you open a demo, your browser reads it directly on your device. Neither the demo nor player names or your drawings are sent to me or anyone else.</p>
 <p>So that you can find a match again, your browser stores the converted replay and your drawings on your device. You can delete them one by one or all at once on the home page. An exported match contains the player names from the demo. Only share such files if the others are fine with it.</p>
+<p>Tactics you build on the “Tactics” page are also stored by the browser on your device only. If you copy a link to a tactic, its whole content is part of that address, after the # sign. The browser does not send this part to the server. Anyone who has the link can read the tactic, including the names you entered.</p>
 
 <h2>Settings in your browser</h2>
 <p>The site keeps the following in your browser’s local storage: language, whether names, shots and grenade paths are shown, the player name you selected${t.analytics?` and your decision about cookies`:``}. This stays on your device and is needed for the site to work the way you set it up (§ 25 (2) no. 2 TDDDG). You can delete it in your browser at any time.</p>
@@ -44,7 +45,7 @@ ${t.trade||t.paypal?`
 <h2>Your rights</h2>
 <p>You have the right to access, rectification, erasure, restriction of processing and data portability (Art. 15 to 20 GDPR). <strong>You can object to processing that is based on a legitimate interest (Art. 21 GDPR).</strong> An email to me is enough.</p>
 <p>You can also complain to a supervisory authority, for example the State Commissioner for Data Protection of Lower Saxony, Prinzenstraße 5, 30159 Hannover, Germany.</p>
-<p class="fine">Last updated: 23 December 2026</p>${e}`,r=(e,t)=>`
+<p class="fine">Last updated: 25 December 2026</p>${e}`,r=(e,t)=>`
 <h1>Sources</h1>
 <p class="lead">Where the numbers in the sens converter come from and how they are calculated.</p>
 
