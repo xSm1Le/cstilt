@@ -44,4 +44,19 @@ ${e.trade||e.paypal?`
 <h2>Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit (Art. 15 bis 20 DSGVO). <strong>Einer Verarbeitung, die auf einem berechtigten Interesse beruht, kannst du widersprechen (Art. 21 DSGVO).</strong> Eine E-Mail an mich genügt.</p>
 <p>Du kannst dich auch bei einer Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover.</p>
-<p class="fine">Stand: 23. Dezember 2026</p>`;export{e as imprint,t as privacy};
+<p class="fine">Stand: 23. Dezember 2026</p>`,n=(e,t)=>`
+<h1>Quellen</h1>
+<p class="lead">Woher die Zahlen auf der Seite „Sensitivity“ kommen und wie sie gerechnet sind.</p>
+
+<h2>Einstellungen der Pros</h2>
+<p>DPI und Sensitivity der CS2-Profis stammen aus der <a href="https://liquipedia.net/counterstrike/List_of_player_mouse_settings" target="_blank" rel="noopener noreferrer">Liste der Maus-Einstellungen auf Liquipedia</a>${e&&`, Stand ${e}`}. Die Liste steht unter der Lizenz <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. Ich habe daraus die aktiven Spieler ausgewählt und die eDPI (DPI mal Sensitivity) neu berechnet. Die <a href="./pros.json" target="_blank">bearbeitete Liste</a> steht unter derselben Lizenz.</p>
+<p>Einstellungen ändern sich, manche Angaben können älter sein.</p>
+<p>Die Reihenfolge der Teams folgt den <a href="https://github.com/ValveSoftware/counter-strike_regional_standings" target="_blank" rel="noopener noreferrer">Valve Regional Standings</a>${t&&` vom ${t}`}.</p>
+
+<h2>Umrechnung</h2>
+<p>Jedes Spiel dreht dich pro Mausschritt um einen festen Winkel. Daraus ergibt sich, wie weit du die Maus für eine volle Drehung bewegst. Diese Strecke bleibt beim Umrechnen gleich. Die Werte der Spiele habe ich aus mehreren Quellen abgeglichen. Steht „Richtwert“ dabei, stammen sie aus Messungen der Community.</p>
+<p>Das Ergebnis gilt für die normale Sicht ohne Zoom und ist auf das gerundet, was das Spiel annimmt.</p>
+<p>Rechnest du Auflösung und Sichtfeld ein, passt der Rechner die Sensitivity so an, dass sich das Bild am Fadenkreuz in beiden Spielen seitlich gleich schnell bewegt. Er geht dabei von einem Monitor in 16:9 oder breiter aus.</p>
+
+<h2>Namen</h2>
+<p>Die Namen der Spiele und Teams gehören ihren Inhabern. CSTilt.com ist unabhängig und nicht mit ihnen verbunden.</p>`;export{e as imprint,t as privacy,n as sources};

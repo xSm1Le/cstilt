@@ -44,4 +44,19 @@ ${t.trade||t.paypal?`
 <h2>Your rights</h2>
 <p>You have the right to access, rectification, erasure, restriction of processing and data portability (Art. 15 to 20 GDPR). <strong>You can object to processing that is based on a legitimate interest (Art. 21 GDPR).</strong> An email to me is enough.</p>
 <p>You can also complain to a supervisory authority, for example the State Commissioner for Data Protection of Lower Saxony, Prinzenstraße 5, 30159 Hannover, Germany.</p>
-<p class="fine">Last updated: 23 December 2026</p>${e}`;export{t as imprint,n as privacy};
+<p class="fine">Last updated: 23 December 2026</p>${e}`,r=(e,t)=>`
+<h1>Sources</h1>
+<p class="lead">Where the numbers on the Sensitivity page come from and how they are calculated.</p>
+
+<h2>Pro settings</h2>
+<p>DPI and sensitivity of the CS2 pros come from the <a href="https://liquipedia.net/counterstrike/List_of_player_mouse_settings" target="_blank" rel="noopener noreferrer">list of player mouse settings on Liquipedia</a>${e&&`, as of ${e}`}. The list is licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. I selected the active players from it and recalculated the eDPI (DPI times sensitivity). The <a href="./pros.json" target="_blank">edited list</a> is available under the same licence.</p>
+<p>Settings change, and some entries may be older.</p>
+<p>The order of the teams follows the <a href="https://github.com/ValveSoftware/counter-strike_regional_standings" target="_blank" rel="noopener noreferrer">Valve Regional Standings</a>${t&&` of ${t}`}.</p>
+
+<h2>Conversion</h2>
+<p>Every game turns you by a fixed angle for each mouse step. That gives the distance you move the mouse for a full turn, and this distance stays the same when you convert. I cross-checked the values of the games against several sources. Where it says “approximate”, they come from community measurements.</p>
+<p>The result is for the normal view without a scope, rounded to what the game accepts.</p>
+<p>If you include resolution and field of view, the converter adjusts the sensitivity so that the picture at the crosshair moves sideways equally fast in both games. It assumes a monitor in 16:9 or wider.</p>
+
+<h2>Names</h2>
+<p>The names of the games and teams belong to their owners. CSTilt.com is independent and not affiliated with them.</p>`;export{t as imprint,n as privacy,r as sources};
