@@ -46,7 +46,7 @@ ${t.trade||t.paypal?`
 <p>You can also complain to a supervisory authority, for example the State Commissioner for Data Protection of Lower Saxony, Prinzenstraße 5, 30159 Hannover, Germany.</p>
 <p class="fine">Last updated: 23 December 2026</p>${e}`,r=(e,t)=>`
 <h1>Sources</h1>
-<p class="lead">Where the numbers on the Sensitivity page come from and how they are calculated.</p>
+<p class="lead">Where the numbers in the sens converter come from and how they are calculated.</p>
 
 <h2>Pro settings</h2>
 <p>DPI and sensitivity of the CS2 pros come from the <a href="https://liquipedia.net/counterstrike/List_of_player_mouse_settings" target="_blank" rel="noopener noreferrer">list of player mouse settings on Liquipedia</a>${e&&`, as of ${e}`}. The list is licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. I selected the active players from it and recalculated the eDPI (DPI times sensitivity). The <a href="./pros.json" target="_blank">edited list</a> is available under the same licence.</p>
