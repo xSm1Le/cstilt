@@ -25,8 +25,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],w=[s].concat(navigator.languages||[]),d=document.documentElement;for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230F1114' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF3B41' d='M5 8l21-3 1 6-7 1 2 14-6 1-2-14-8 1z'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-B7FF-HK0.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DONkDQdf.css">
+  <script type="module" crossorigin src="./assets/index-uhbVzjZR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-AAYFio5K.css">
 </head>
 <body>
 <div id="start">
@@ -170,11 +170,17 @@
 <div id="sens-page" hidden>
   <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#sens" aria-current="page" data-t="navSens">Sensitivity</a><a href="#privacy" data-t="navPrivacy">Privacy</a><a href="#formats" data-t="navFormats">Formats</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-4"></div></header>
   <main class="sens">
-    <div class="sens-head"><h1 data-t="sensTitle">Sensitivity converter</h1><p class="lead" data-t="sensLead">Pick your game and the one you are switching to. Your hand keeps moving the same distance.</p></div>
+    <div class="sens-head"><h1 data-t="sensTitle">Sensitivity converter</h1><p class="lead"><span data-t="sensLead">Pick your game and the one you are switching to.</span> <span id="sens-lead-same" data-t="sensLeadSame">Your hand keeps moving the same distance.</span></p>
+      <label class="switch sens-switch"><input type="checkbox" role="switch" id="sens-view"><span><b data-t="sensView">Include resolution and field of view</b><small data-t="sensViewHint">If you play CS2 in 4:3 stretched and Valorant in 16:9, for example. Resolution does not change how far you turn, only how fast it looks.</small></span></label></div>
     <div class="sens-from">
       <label class="field wide"><b data-t="sensGame">Your game</b><select id="sens-game"></select></label>
       <label class="field"><b id="sens-label">Sensitivity</b><input id="sens-value" type="text" inputmode="decimal" autocomplete="off" value="1.2" maxlength="8"></label>
       <label class="field"><b data-t="sensDpi">Mouse DPI</b><input id="sens-dpi" type="text" inputmode="numeric" autocomplete="off" value="800" maxlength="6"></label>
+      <div class="sens-view wide" id="sens-view-a" hidden>
+        <label class="field"><b data-t="sensRes">Resolution</b><select id="sens-res-a"></select></label>
+        <label class="field"><b data-t="sensPic">Picture</b><select id="sens-pic-a"></select></label>
+        <label class="field"><b id="sens-fovl-a">FOV in the game</b><input id="sens-fov-a" type="text" inputmode="decimal" autocomplete="off" maxlength="5"></label>
+      </div>
       <div class="sens-turn wide">
         <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring" cx="60" cy="60" r="50"/><path class="arc" id="sens-arc"/><g id="sens-me"><path class="view" d="M60 60L41 16a48 48 0 0138 0z"/><path class="me" d="M60 32l9 14a16 16 0 11-18 0z"/></g></svg>
         <div><p id="sens-turn"></p><div class="seek"><input type="range" id="sens-angle" min="0" max="360" step="15" value="180" data-t-aria-label="sensAngle" aria-label="Angle of the turn"></div></div>
@@ -185,12 +191,18 @@
       <label class="field"><b data-t="sensTo">New game</b><select id="sens-to"></select></label>
       <label class="field"><b data-t="sensNew">New DPI</b><input id="sens-new" type="text" inputmode="numeric" autocomplete="off" maxlength="6" data-t-title="sensNewHint" title="Leave empty if it stays the same"></label>
       <p class="fine sens-tip" data-t="sensNewHint">Leave empty if it stays the same</p>
+      <div class="sens-view wide" id="sens-view-b" hidden>
+        <label class="field"><b data-t="sensRes">Resolution</b><select id="sens-res-b"></select></label>
+        <label class="field"><b data-t="sensPic">Picture</b><select id="sens-pic-b"></select></label>
+        <label class="field"><b id="sens-fovl-b">FOV in the game</b><input id="sens-fov-b" type="text" inputmode="decimal" autocomplete="off" maxlength="5"></label>
+      </div>
       <div class="sens-result wide" id="sens-result"><output id="sens-big" for="sens-game sens-value sens-dpi sens-to sens-new"></output><button type="button" class="btn primary" id="sens-copy" data-t="sensCopyBtn">Copy</button></div>
       <p class="wide bad" id="sens-error" role="alert" data-t="sensInvalid" hidden>Please enter numbers above 0.</p>
+      <p class="wide sens-same" id="sens-same" hidden></p>
       <div class="fine wide" id="sens-hints"></div>
       <p class="fine wide" data-t="sensNote">For the normal view without a scope, rounded to what the game accepts.</p>
     </div>
-    <details class="sens-all" id="sens-all"><summary data-t="sensAll">All games at a glance</summary><ul id="sens-rows"></ul></details>
+    <details class="sens-all" id="sens-all"><summary data-t="sensAll">All games at a glance</summary><p class="fine" id="sens-all-note" data-t="sensAllNote" hidden>Same turn distance, without resolution and field of view.</p><ul id="sens-rows"></ul></details>
     <section class="pros" id="pros" aria-labelledby="h-pros" hidden>
       <h2 id="h-pros" data-t="prosTitle">How the pros play</h2>
       <div class="pros-top">
