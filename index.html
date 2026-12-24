@@ -25,8 +25,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],w=[s].concat(navigator.languages||[]),d=document.documentElement;for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230F1114' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF3B41' d='M5 8l21-3 1 6-7 1 2 14-6 1-2-14-8 1z'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-BFUJZhtC.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DxJeGyeX.css">
+  <script type="module" crossorigin src="./assets/index-B7FF-HK0.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DONkDQdf.css">
 </head>
 <body>
 <div id="start">
@@ -191,6 +191,20 @@
       <p class="fine wide" data-t="sensNote">For the normal view without a scope, rounded to what the game accepts.</p>
     </div>
     <details class="sens-all" id="sens-all"><summary data-t="sensAll">All games at a glance</summary><ul id="sens-rows"></ul></details>
+    <section class="pros" id="pros" aria-labelledby="h-pros" hidden>
+      <h2 id="h-pros" data-t="prosTitle">How the pros play</h2>
+      <div class="pros-top">
+        <figure><div class="pros-plot"><ol id="pros-bars"></ol><div class="pros-me" id="pros-me"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 28L5.4 18a10 10 0 1113.2 0z"/></svg><span data-t="prosYou">You</span></div></div>
+          <div class="pros-axis" aria-hidden="true"><span style="left:8.333%">500</span><span style="left:25%">700</span><span style="left:41.667%">900</span><span style="left:58.333%">1100</span><span style="left:75%">1300</span><span style="left:91.667%">1500</span></div>
+          <figcaption class="fine" data-t="prosAxis">Pros by eDPI (DPI times CS2 sensitivity)</figcaption></figure>
+        <div class="pros-you"><p class="pros-rank" id="pros-rank"></p><p id="pros-mid"></p><div id="pros-close"><h3 data-t="prosNear">Closest to you</h3><ul id="pros-near"></ul></div></div>
+      </div>
+      <h2 class="pros-h" data-t="prosTeams">Pro sensitivity</h2>
+      <p class="pros-hint" data-t="prosTeamsText">Pick a team to see its players. Every dot is a player, slow on the left, fast on the right. The blue line is you.</p>
+      <div class="teams" id="pros-teams"></div>
+      <button type="button" class="btn" id="pros-more"></button>
+      <p class="fine" id="pros-source"></p>
+    </section>
     <p class="sens-back"><a href="#start" data-t="sensBack">Watch your CS2 matches in 2D</a></p>
   </main>
   <footer class="foot"><p data-t="sensMarks">The game names belong to their publishers. CSTilt.com is independent and not affiliated with them.</p><p class="links"><a href="#start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
