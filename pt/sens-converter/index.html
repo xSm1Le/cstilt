@@ -35,7 +35,7 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <script type="module" crossorigin src="../../assets/index-D6OuGBPg.js"></script>
+  <script type="module" crossorigin src="../../assets/index-LpMf2ixW.js"></script>
   <link rel="stylesheet" crossorigin href="../../assets/index-CfNZM4dB.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"name":"Conversor de sensi: CS2 para Valorant e mais 25 jogos","url":"https://cstilt.com/pt/sens-converter/","description":"Converta a sensibilidade do mouse entre 27 jogos de tiro, também com resolução e campo de visão, por exemplo CS2 em 4:3 esticado para Valorant. Grátis, sem conta.","inLanguage":"pt-BR"}</script>
 </head>
@@ -279,7 +279,7 @@
   <main class="sens tac-home">
     <div class="sens-head"><h1 data-t="tacTitle">Planeje suas táticas</h1><p class="lead" data-t="tacLead">Escolha um mapa, posicione jogadores e granadas e desenhe os caminhos.</p></div>
     <section id="tac-mine" aria-labelledby="h-tac-mine" hidden><h2 id="h-tac-mine" data-t="tacMine">Suas táticas</h2><ul class="map-grid" id="tac-list"></ul></section>
-    <section aria-labelledby="h-tac-maps"><div class="list-head"><h2 id="h-tac-maps" data-t="tacPick">Escolher mapa</h2><label class="btn tac-file"><span data-t="tacOpenFile">Abrir arquivo</span><input type="file" id="tac-file" accept=".cstac"></label></div><ul class="map-grid" id="tac-maps"></ul></section>
+    <section aria-labelledby="h-tac-maps"><div class="list-head"><h2 id="h-tac-maps" data-t="tacPick">Escolher mapa</h2><label class="btn tac-file"><span data-t="tacOpenFile">Abrir arquivo</span><input type="file" id="tac-file" accept=".html,.htm,.cstac"></label></div><ul class="map-grid" id="tac-maps"></ul></section>
   </main>
   <footer class="foot"><p class="links"><a href="../../pt/" data-go="start" data-t="startPage">Início</a><a href="../../pt/who-am-i/" data-go="about" data-t="navWho">Sobre mim</a><a href="#impressum" data-t="imprint">Aviso legal</a><a href="#datenschutz" data-t="privacyPolicy">Política de privacidade</a><a href="#quellen" data-t="sources">Fontes</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Configurações de cookies</button></p></footer>
 </div></template>
@@ -288,7 +288,7 @@
     <a class="wm" href="../../pt/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, voltar ao início">CS<i>T</i>ilt<small>.com</small></a>
     <p class="tac-title"><b id="tac-map"></b><input type="text" id="tac-name" autocomplete="off" spellcheck="false" data-t-placeholder="tacName" placeholder="Nome da tática" data-t-aria-label="tacName" aria-label="Nome da tática"></p>
     <div class="row"><a class="btn quiet" href="../../pt/tactics/" data-go="tactics" data-t="tacAll">Todas as táticas</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">Compartilhar</button>
-      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copiar link</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copiar link"><p class="fine" data-t="tacLinkHint">O link contém a tática inteira. Quem abrir recebe uma cópia própria.</p></div><button type="button" class="btn" id="tac-save" data-t="tacFile">Salvar como arquivo</button><button type="button" class="btn" id="tac-image" data-t="saveImage">Salvar imagem</button></div></div></div>
+      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copiar link</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copiar link"><p class="fine" data-t="tacLinkHint">O link contém a tática inteira. Quem abrir recebe uma cópia própria.</p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">Salvar como arquivo</button><p class="fine" data-t="tacFileHint">Para guardar no PC. Um clique duplo abre a tática no navegador.</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">Salvar imagem</button></div></div></div>
   </header>
   <div class="v-main"><div class="stage" id="tac-stage"></div>
     <aside class="kit" id="tac-kit" data-t-aria-label="tacKit" aria-label="Jogadores e granadas">

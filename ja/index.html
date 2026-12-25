@@ -35,7 +35,7 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <script type="module" crossorigin src="../assets/index-D6OuGBPg.js"></script>
+  <script type="module" crossorigin src="../assets/index-LpMf2ixW.js"></script>
   <link rel="stylesheet" crossorigin href="../assets/index-CfNZM4dB.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"name":"CS2デモの2D再生、戦術ボード、感度変換","url":"https://cstilt.com/ja/","description":"CS2のデモを2Dで見て、16マップで戦術を立て、感度を変換し、クロスヘアをコピーできます。無料、ブラウザだけで使え、登録もアップロードも不要です。","inLanguage":"ja"}</script>
 </head>
@@ -279,7 +279,7 @@
   <main class="sens tac-home">
     <div class="sens-head"><h1 data-t="tacTitle">戦術ボード</h1><p class="lead" data-t="tacLead">マップを選び、選手とグレネードを置いて、動きを描き込めます。</p></div>
     <section id="tac-mine" aria-labelledby="h-tac-mine" hidden><h2 id="h-tac-mine" data-t="tacMine">あなたの戦術</h2><ul class="map-grid" id="tac-list"></ul></section>
-    <section aria-labelledby="h-tac-maps"><div class="list-head"><h2 id="h-tac-maps" data-t="tacPick">マップを選ぶ</h2><label class="btn tac-file"><span data-t="tacOpenFile">ファイルを開く</span><input type="file" id="tac-file" accept=".cstac"></label></div><ul class="map-grid" id="tac-maps"></ul></section>
+    <section aria-labelledby="h-tac-maps"><div class="list-head"><h2 id="h-tac-maps" data-t="tacPick">マップを選ぶ</h2><label class="btn tac-file"><span data-t="tacOpenFile">ファイルを開く</span><input type="file" id="tac-file" accept=".html,.htm,.cstac"></label></div><ul class="map-grid" id="tac-maps"></ul></section>
   </main>
   <footer class="foot"><p class="links"><a href="../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
 </div></template>
@@ -288,7 +288,7 @@
     <a class="wm" href="../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a>
     <p class="tac-title"><b id="tac-map"></b><input type="text" id="tac-name" autocomplete="off" spellcheck="false" data-t-placeholder="tacName" placeholder="戦術の名前" data-t-aria-label="tacName" aria-label="戦術の名前"></p>
     <div class="row"><a class="btn quiet" href="../ja/tactics/" data-go="tactics" data-t="tacAll">すべての戦術</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">共有</button>
-      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">リンクをコピー</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="リンクをコピー"><p class="fine" data-t="tacLinkHint">リンクに戦術がすべて入っています。開いた人は自分用のコピーを受け取ります。</p></div><button type="button" class="btn" id="tac-save" data-t="tacFile">ファイルに保存</button><button type="button" class="btn" id="tac-image" data-t="saveImage">画像を保存</button></div></div></div>
+      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">リンクをコピー</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="リンクをコピー"><p class="fine" data-t="tacLinkHint">リンクに戦術がすべて入っています。開いた人は自分用のコピーを受け取ります。</p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">ファイルに保存</button><p class="fine" data-t="tacFileHint">PCに保存できます。ダブルクリックするとブラウザで作戦が開きます。</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">画像を保存</button></div></div></div>
   </header>
   <div class="v-main"><div class="stage" id="tac-stage"></div>
     <aside class="kit" id="tac-kit" data-t-aria-label="tacKit" aria-label="選手とグレネード">
