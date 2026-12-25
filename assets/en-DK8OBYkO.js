@@ -59,5 +59,9 @@ ${t.trade||t.paypal?`
 <p>The result is for the normal view without a scope, rounded to what the game accepts.</p>
 <p>If you include resolution and field of view, the converter adjusts the sensitivity so that the picture at the crosshair moves sideways equally fast in both games. It assumes a monitor in 16:9 or wider.</p>
 
+<h2>Crosshairs</h2>
+<p>The map pictures on the crosshair page show Counter-Strike 2. The game and its content belong to Valve Corporation. I put together the crosshairs under “Ready to use” myself. The codes are read and written with the open source package <a href="https://github.com/akiver/csgo-sharecode" target="_blank" rel="noopener noreferrer">csgo-sharecode</a>.</p>
+<p>If you load your own screenshot, it stays in your browser.</p>
+
 <h2>Names</h2>
 <p>The names of the games and teams belong to their owners. CSTilt.com is independent and not affiliated with them.</p>`;export{t as imprint,n as privacy,r as sources};

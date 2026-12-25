@@ -59,5 +59,9 @@ ${e.trade||e.paypal?`
 <p>Das Ergebnis gilt für die normale Sicht ohne Zoom und ist auf das gerundet, was das Spiel annimmt.</p>
 <p>Rechnest du Auflösung und Sichtfeld ein, passt der Rechner die Sensitivity so an, dass sich das Bild am Fadenkreuz in beiden Spielen seitlich gleich schnell bewegt. Er geht dabei von einem Monitor in 16:9 oder breiter aus.</p>
 
+<h2>Crosshairs</h2>
+<p>Die Map-Bilder auf der Crosshair-Seite zeigen Counter-Strike 2. Das Spiel und seine Inhalte gehören der Valve Corporation. Die Crosshairs unter „Fertig zum Kopieren“ habe ich selbst zusammengestellt. Gelesen und geschrieben werden die Codes mit dem offenen Paket <a href="https://github.com/akiver/csgo-sharecode" target="_blank" rel="noopener noreferrer">csgo-sharecode</a>.</p>
+<p>Lädst du einen eigenen Screenshot, bleibt er in deinem Browser.</p>
+
 <h2>Namen</h2>
 <p>Die Namen der Spiele und Teams gehören ihren Inhabern. CSTilt.com ist unabhängig und nicht mit ihnen verbunden.</p>`;export{e as imprint,t as privacy,n as sources};

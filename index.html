@@ -25,14 +25,14 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],w=[s].concat(navigator.languages||[]),d=document.documentElement;for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230F1114' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF3B41' d='M5 8l21-3 1 6-7 1 2 14-6 1-2-14-8 1z'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-BB9UNJ4e.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bm74FP2l.css">
+  <script type="module" crossorigin src="./assets/index-CI7s9IcM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C_wUu03A.css">
 </head>
 <body>
 <div id="start">
   <header class="top">
     <a class="wm" href="#start" data-t-aria-label="home" aria-label="CSTilt.com, home">CS<i>T</i>ilt<small>.com</small></a>
-    <nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" data-t="navTac">Tactics</a><a href="#sens" data-t="navSens">Sens converter</a><a href="#privacy" data-t="navPrivacy">Privacy</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav>
+    <nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" data-t="navTac">Tactics</a><a href="#sens" data-t="navSens">Sens converter</a><a href="#crosshairs" data-t="navXhair">Crosshairs</a><a href="#privacy" data-t="navPrivacy">Privacy</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav>
     <div id="lang-1"></div>
   </header>
 
@@ -155,7 +155,7 @@
 </div>
 
 <div id="sens-page" hidden>
-  <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" data-t="navTac">Tactics</a><a href="#sens" aria-current="page" data-t="navSens">Sens converter</a><a href="#privacy" data-t="navPrivacy">Privacy</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-4"></div></header>
+  <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" data-t="navTac">Tactics</a><a href="#sens" aria-current="page" data-t="navSens">Sens converter</a><a href="#crosshairs" data-t="navXhair">Crosshairs</a><a href="#privacy" data-t="navPrivacy">Privacy</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-4"></div></header>
   <main class="sens">
     <div class="sens-head"><h1 id="h-sens" data-t="sensTitle">Sensitivity converter</h1><p class="lead" data-t="sensLead">Pick your game and the one you are switching to.</p></div>
     <section class="box conv" aria-labelledby="h-sens">
@@ -218,8 +218,32 @@
   <footer class="foot"><p class="links"><a href="#start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
 </div>
 
+<div id="xhair-page" class="page" hidden>
+  <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" data-t="navTac">Tactics</a><a href="#sens" data-t="navSens">Sens converter</a><a href="#crosshairs" aria-current="page" data-t="navXhair">Crosshairs</a><a href="#privacy" data-t="navPrivacy">Privacy</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-6"></div></header>
+  <main class="sens xh">
+    <div class="sens-head"><h1 id="h-xh" data-t="xhTitle">Crosshairs for CS2</h1><p class="lead" data-t="xhLead">Pick one, adjust it and copy the code into the game.</p></div>
+    <section class="box xh-build" aria-labelledby="h-xh">
+      <div class="xh-look"><div class="xh-stage"><canvas id="xh-view" aria-hidden="true"></canvas><button type="button" class="xh-arrow" id="xh-prev" data-t-title="xhPrev" title="Previous map" data-t-aria-label="xhPrev" aria-label="Previous map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="xh-arrow" id="xh-next" data-t-title="xhNext" title="Next map" data-t-aria-label="xhNext" aria-label="Next map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><b class="xh-where" id="xh-where" aria-live="polite"></b></div>
+        <div class="xh-strip" id="xh-strip" role="group" data-t-aria-label="xhBack" aria-label="Background"></div>
+        <div class="xh-under"><p class="fine" data-t="xhReal">Crosshair in real size at 1080p, enlarged at the top right</p><label class="btn tac-file"><span data-t="xhOwn">Use my screenshot</span><input type="file" id="xh-own" accept="image/*"></label></div></div>
+      <div class="xh-set">
+        <div class="xh-row"><b data-t="xhColour">Color</b><div class="xh-colours" id="xh-colours" role="group" data-t-aria-label="xhColour" aria-label="Color"></div></div>
+        <label class="xh-range"><b data-t="xhLength">Length</b><input type="range" id="xh-length" min="0" max="20"><output id="xh-length-n"></output></label>
+        <label class="xh-range"><b data-t="xhThick">Thickness</b><input type="range" id="xh-thickness" min="1" max="8"><output id="xh-thickness-n"></output></label>
+        <label class="xh-range"><b data-t="xhGap">Gap</b><input type="range" id="xh-gap" min="0" max="20"><output id="xh-gap-n"></output></label>
+        <div class="xh-switches"><label class="switch"><input type="checkbox" role="switch" id="xh-dot"><span><b data-t="xhDotOn">Dot</b></span></label><label class="switch"><input type="checkbox" role="switch" id="xh-out"><span><b data-t="xhOutline">Outline</b></span></label><label class="switch"><input type="checkbox" role="switch" id="xh-tee"><span><b data-t="xhTee">T shape</b></span></label></div>
+        <div class="tile hit xh-code"><b data-t="xhCode">Your code</b><output id="xh-code"></output><button type="button" class="btn primary" id="xh-copy" data-t="xhCopy">Copy code</button></div>
+        <label class="field"><b data-t="xhPaste">View a code from CS2</b><input type="text" id="xh-paste" autocomplete="off" spellcheck="false" maxlength="60" placeholder="CS…"></label><p class="fine" id="xh-said" role="status"></p>
+      </div>
+    </section>
+    <section aria-labelledby="h-xh-ready"><h2 id="h-xh-ready" data-t="xhReady">Ready to use</h2><ul class="xh-cards" id="xh-ready"></ul></section>
+    <section class="box" aria-labelledby="h-xh-how"><h2 id="h-xh-how" data-t="xhHow">Into the game</h2><p class="fine" data-t="xhHowText">In CS2, open the settings, go to Game, then Crosshair/Scopes. Choose Share or Import, paste the code and import it.</p></section>
+  </main>
+  <footer class="foot"><p class="links"><a href="#start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
+</div>
+
 <div id="tactics" class="page" hidden>
-  <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" aria-current="page" data-t="navTac">Tactics</a><a href="#sens" data-t="navSens">Sens converter</a><a href="#privacy" data-t="navPrivacy">Privacy</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-5"></div></header>
+  <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" aria-current="page" data-t="navTac">Tactics</a><a href="#sens" data-t="navSens">Sens converter</a><a href="#crosshairs" data-t="navXhair">Crosshairs</a><a href="#privacy" data-t="navPrivacy">Privacy</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-5"></div></header>
   <main class="sens tac-home">
     <div class="sens-head"><h1 data-t="tacTitle">Plan your tactics</h1><p class="lead" data-t="tacLead">Pick a map, place players and grenades and draw the paths.</p></div>
     <section id="tac-mine" aria-labelledby="h-tac-mine" hidden><h2 id="h-tac-mine" data-t="tacMine">Your tactics</h2><ul class="map-grid" id="tac-list"></ul></section>
