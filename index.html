@@ -2,17 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>CSTilt.com: CS2 matches in 2D</title>
+<title>CSTilt.com: More for your CS2 team</title>
 <meta name="claude:search" content="Landing page and viewer of CSTilt.com. You drop a CS2 demo on the page, the browser converts it locally, and every round plays as a 2D replay on a calm grey radar map. Includes a playable sample round, a round bar and a local match list. Demo viewer, replay viewer, radar, Counter-Strike.">
-<meta name="description" content="Watch CS2 demos in 2D, free in your browser. No account, no upload.">
+<meta name="description" content="Watch CS2 demos in 2D, plan tactics on 16 maps and convert your sensitivity. Free, in your browser, no account, no upload.">
 <link rel="canonical" href="https://cstilt.com/">
 <!-- Vorschau, wenn jemand den Link in Discord, WhatsApp, X usw. teilt. Neues Bild immer unter neuem Namen ablegen, sonst zeigen die Dienste noch lange das alte. -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cstilt.com/">
 <meta property="og:site_name" content="CSTilt.com">
-<meta property="og:title" content="CS2 matches in 2D, free in your browser">
-<meta property="og:description" content="Open a demo and watch every round from above, with shots, grenades and kill feed. No account, no upload.">
-<meta property="og:image" content="https://cstilt.com/preview.jpg">
+<meta property="og:title" content="More for your CS2 team">
+<meta property="og:description" content="Watch CS2 demos in 2D, plan tactics together and convert your sensitivity. Free, in your browser, no account.">
+<meta property="og:image" content="https://cstilt.com/preview-team.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -25,8 +25,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],w=[s].concat(navigator.languages||[]),d=document.documentElement;for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230F1114' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF3B41' d='M5 8l21-3 1 6-7 1 2 14-6 1-2-14-8 1z'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-BlSIf2Mf.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-XmnjANrv.css">
+  <script type="module" crossorigin src="./assets/index-D6IANebx.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-_xucCtUe.css">
 </head>
 <body>
 <div id="start">
@@ -39,8 +39,8 @@
   <main>
     <section class="hero" aria-labelledby="title">
       <div class="intro">
-        <h1 id="title" data-t="h1">Replay your match in 2D</h1>
-        <p class="lead" data-t="lead">Pick a CS2 demo and watch every round from above. Free, in your browser, no account.</p>
+        <h1 id="title" data-t="h1">More for your team</h1>
+        <p class="lead" data-t="lead">Watch CS2 demos in 2D, plan tactics and take your sens to other games. Free, in your browser, no account.</p>
 
         <div class="drop" id="drop" data-state="idle">
           <div class="on-idle">
@@ -75,6 +75,15 @@
       </div>
     </section>
 
+    <section class="band more" id="more" aria-labelledby="h-more">
+      <h2 id="h-more" data-t="moreTitle">What you can do here</h2>
+      <div class="more-cards">
+        <a class="more-card" href="#match-sample"><canvas id="more-demo" aria-hidden="true"></canvas><span class="more-text"><b data-t="homeDemo">Watch demos in 2D</b><span data-t="homeDemoText">Every round from above, with shots, grenades and kill feed. Pause, draw and share.</span><span class="btn" data-t="homeDemoBtn">See the sample match</span></span></a>
+        <a class="more-card" href="#tactics"><canvas id="more-map" aria-hidden="true"></canvas><span class="more-text"><b data-t="tacTitle">Plan your tactics</b><span data-t="homeTacText">Pick T or CT, enter your players, place smokes and send your team the link.</span><span class="btn" data-t="tacPick">Pick a map</span></span></a>
+        <a class="more-card" href="#sens"><span class="more-sens" aria-hidden="true"><span><small>Counter-Strike 2</small><b>1.2</b></span><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg><span><small>Valorant</small><b>0.377</b></span></span><span class="more-text"><b data-t="sensTitle">Sensitivity converter</b><span data-t="homeSensText">Keep your aim when you switch to another shooter, and see how you compare with CS2 pros.</span><span class="btn" data-t="homeSensBtn">Convert</span></span></a>
+      </div>
+    </section>
+
     <section class="band support" id="support" data-if="support" hidden aria-labelledby="h-support">
       <div><h2 id="h-support" data-t="supportTitle">Support, if you like</h2><p data-t="supportText">I offer this site completely free of charge and currently cover 100% of the costs myself. So that it can stay that way and I don’t have to turn it into a paid version, I’m grateful for any support for the project. More patches and updates will follow regularly.</p></div>
       <div><p class="row"><a class="btn" data-link="trade" target="_blank" rel="noopener noreferrer" data-t="supportSkin">Send a skin</a><a class="btn" data-link="paypal" target="_blank" rel="noopener noreferrer" data-t="supportPaypal">Use PayPal</a></p><p class="fine" data-t="supportHint">Opens in a new tab. You get nothing in return except my thanks.</p></div>
@@ -83,14 +92,6 @@
     <section class="band matches" id="matches" hidden aria-labelledby="h-matches">
       <div class="head"><h2 id="h-matches" data-t="yourMatches">Your matches</h2><button type="button" class="btn quiet" id="clear" data-t="deleteAll">Delete all</button></div>
       <ul id="match-list"></ul>
-    </section>
-
-    <section class="band more" id="more" aria-labelledby="h-more">
-      <h2 id="h-more" data-t="moreTitle">More for your team</h2>
-      <div class="more-two">
-        <a class="more-card" href="#tactics"><canvas id="more-map" aria-hidden="true"></canvas><span class="more-text"><b data-t="tacTitle">Plan your tactics</b><span data-t="homeTacText">Place players and grenades, draw the paths and send your team the link.</span><span class="btn" data-t="tacPick">Pick a map</span></span></a>
-        <a class="more-card" href="#sens"><span class="more-sens" aria-hidden="true"><span><small>Counter-Strike 2</small><b>1.2</b></span><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg><span><small>Valorant</small><b>0.377</b></span></span><span class="more-text"><b data-t="sensTitle">Sensitivity converter</b><span data-t="homeSensText">Keep your aim when you switch to another shooter, and see how you compare with CS2 pros.</span><span class="btn" data-t="homeSensBtn">Convert</span></span></a>
-      </div>
     </section>
 
     <section class="band" id="how" aria-labelledby="h-how">
@@ -132,10 +133,10 @@
     </section>
 
     <section class="band privacy" id="privacy" aria-labelledby="h-privacy">
-      <h2 id="h-privacy" data-t="privacyTitle">Your demo stays on your device</h2>
+      <h2 id="h-privacy" data-t="privacyTitle">Your demos and tactics stay on your device</h2>
       <ul>
         <li data-t="privacy1">The conversion runs entirely in your browser. There is no server that accepts demos.</li>
-        <li data-t="privacy2">Matches you open and everything you draw are stored only in this browser. You can delete them one by one or all at once.</li>
+        <li data-t="privacy2">Matches, tactics and drawings are stored only in this browser, and you can delete them at any time. Others see them only when you send a link or a file.</li>
         <li data-t="privacy3">CSTilt.com does not store Steam IDs. It does store player names, also in exported files.</li>
         <li data-t="privacy4">As with any website, the host sees your IP address when you visit.</li>
         <li data-if="analytics" data-t="privacy5" hidden>Visitors are only counted if you agree. Demos, names and drawings are never part of it.</li>
@@ -235,18 +236,19 @@
   </header>
   <div class="v-main"><div class="stage" id="tac-stage"></div>
     <aside class="kit" id="tac-kit" data-t-aria-label="tacKit" aria-label="Players and grenades">
-      <div class="kit-row" id="kit-t" role="group" aria-label="T"></div><div class="kit-row" id="kit-ct" role="group" aria-label="CT"></div><div class="kit-nades" id="kit-nades"></div>
+      <div class="seg" id="tac-seg" role="group" data-t-aria-label="tacSide" aria-label="Side"><button type="button" data-side="t" data-t="tacT">T tactic</button><button type="button" data-side="c" data-t="tacCT">CT tactic</button></div>
+      <div class="kit-own" id="kit-own" role="group" data-t-aria-label="tacTeam" aria-label="Your players"></div><div class="kit-foes"><p class="fine" data-t="tacFoes">Opponents</p><div class="kit-row" id="kit-foe" role="group" data-t-aria-label="tacFoes" aria-label="Opponents"></div></div><div class="kit-nades" id="kit-nades"></div>
       <p class="fine" id="tac-hint" data-t="tacKitHint">Drag onto the map, or click here first and then the map.</p>
       <div class="kit-pick" id="tac-pick" hidden><label class="field"><b id="tac-who-label"></b><input type="text" id="tac-who" autocomplete="off" spellcheck="false"></label><button type="button" class="btn" id="tac-remove" data-t="tacRemove">Remove</button></div>
     </aside>
     <div class="side" id="tac-side"><aside class="tools" id="tac-tools" data-t-aria-label="tools" aria-label="Drawing tools">
-      <div class="tl-list" role="group" data-t-aria-label="tool" aria-label="Tool"><button type="button" data-mode="move" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.500v15M2.500 10h15M7.500 5L10 2.500 12.500 5M7.500 15l2.500 2.500 2.500-2.500M5 7.500L2.500 10 5 12.500M15 7.500l2.500 2.500-2.500 2.500"/></svg><span data-t="tacMove">tacMove</span><kbd>V</kbd></button><button type="button" data-mode="pen" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17l1-4L14 3l3 3L7 16z"/></svg><span data-t="pen">pen</span><kbd>P</kbd></button><button type="button" data-mode="arrow" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17L16 4M8 4h8v8"/></svg><span data-t="arrow">arrow</span><kbd>A</kbd></button><button type="button" data-mode="area" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="10" rx="7.5" ry="5.5"/></svg><span data-t="area">Area</span><kbd>O</kbd></button><button type="button" data-mode="text" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5V3h12v2M10 3v14M7.500 17h5"/></svg><span data-t="text">text</span><kbd>T</kbd></button><button type="button" data-mode="erase" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 17l-4-4 9-9 5 5-8 8zM8 8l5 5M7 17h10"/></svg><span data-t="eraser">eraser</span><kbd>E</kbd></button></div>
+      <div class="tl-list" role="group" data-t-aria-label="tool" aria-label="Tool"><button type="button" data-mode="move" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.500v15M2.500 10h15M7.500 5L10 2.500 12.500 5M7.500 15l2.500 2.500 2.500-2.500M5 7.500L2.500 10 5 12.500M15 7.500l2.500 2.500-2.500 2.500"/></svg><span data-t="tacMove">Move</span><kbd>V</kbd></button><button type="button" data-mode="pen" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17l1-4L14 3l3 3L7 16z"/></svg><span data-t="pen">Pen</span><kbd>P</kbd></button><button type="button" data-mode="arrow" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17L16 4M8 4h8v8"/></svg><span data-t="arrow">Arrow</span><kbd>A</kbd></button><button type="button" data-mode="area" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="10" rx="7.5" ry="5.5"/></svg><span data-t="area">Area</span><kbd>O</kbd></button><button type="button" data-mode="text" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5V3h12v2M10 3v14M7.500 17h5"/></svg><span data-t="text">Text</span><kbd>T</kbd></button><button type="button" data-mode="erase" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 17l-4-4 9-9 5 5-8 8zM8 8l5 5M7 17h10"/></svg><span data-t="eraser">Eraser</span><kbd>E</kbd></button></div>
       <div class="tl-colors" role="group" data-t-aria-label="colour" aria-label="Colour" id="tac-colors"></div>
       <div class="tl-list"><button type="button" id="tac-undo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4L3 8l4 4M3 8h9a4.5 4.5 0 010 9H8"/></svg><span data-t="undo">Undo</span></button><button type="button" id="tac-redo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 4l4 4-4 4M17 8H8a4.5 4.5 0 000 9h4"/></svg><span data-t="redo">Redo</span></button><button type="button" id="tac-clear"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M8 5V3h4v2M5 5l1 12h8l1-12"/></svg><span data-t="tacClear">Clear drawings</span></button></div>
     </aside></div></div>
   <div class="tac-dock">
     <div class="tac-line"><button type="button" class="play" id="tac-play"></button><ol id="tac-steps"></ol><button type="button" class="tac-add" id="tac-add" data-t-title="tacAddStep" title="Add step" data-t-aria-label="tacAddStep" aria-label="Add step"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button></div>
-    <div class="tac-line"><input type="text" id="tac-title" autocomplete="off" data-t-placeholder="tacStepName" placeholder="Name of this step" data-t-aria-label="tacStepName" aria-label="Name of this step"><input type="text" id="tac-note" autocomplete="off" data-t-placeholder="tacNote" placeholder="Note, for example a call or the timing" data-t-aria-label="tacNote" aria-label="Note"><button type="button" class="tac-add" id="tac-del" data-t-title="tacDelStep" title="Delete step" data-t-aria-label="tacDelStep" aria-label="Delete step"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M8 5V3h4v2M5 5l1 12h8l1-12"/></svg></button></div>
+    <div class="tac-line"><input type="text" id="tac-title" autocomplete="off" data-t-placeholder="tacStepName" placeholder="Name of this step" data-t-aria-label="tacStepName" aria-label="Name of this step"><input type="text" id="tac-note" autocomplete="off" data-t-placeholder="tacNote" placeholder="Note, for example a call or the timing" data-t-aria-label="tacNote" aria-label="Note, for example a call or the timing"><button type="button" class="tac-add" id="tac-del" data-t-title="tacDelStep" title="Delete step" data-t-aria-label="tacDelStep" aria-label="Delete step"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M8 5V3h4v2M5 5l1 12h8l1-12"/></svg></button></div>
   </div>
 </div>
 <div id="viewer" hidden>

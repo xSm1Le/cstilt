@@ -23,7 +23,7 @@ var e=()=>`
 <p>Taktiken, die du auf der Seite „Taktiken“ baust, speichert der Browser ebenfalls nur auf deinem Gerät. Kopierst du einen Link zu einer Taktik, steckt ihr ganzer Inhalt in dieser Adresse hinter dem Zeichen #. Diesen Teil schickt der Browser nicht an den Server. Wer den Link hat, kann die Taktik lesen, auch die Namen, die du eingetragen hast.</p>
 
 <h2>Einstellungen in deinem Browser</h2>
-<p>Die Seite merkt sich im lokalen Speicher deines Browsers: Sprache, Anzeige von Namen, Schüssen und Flugbahnen, deinen ausgewählten Spielernamen${e.analytics?` und deine Entscheidung zu Cookies`:``}. Diese Angaben bleiben auf deinem Gerät und sind nötig, damit die Seite so funktioniert, wie du sie eingestellt hast (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst sie jederzeit über deinen Browser löschen.</p>
+<p>Die Seite merkt sich im lokalen Speicher deines Browsers: Sprache, Anzeige von Namen, Schüssen und Flugbahnen, deinen ausgewählten Spielernamen, die Seite und die Spielernamen aus deinen Taktiken${e.analytics?` und deine Entscheidung zu Cookies`:``}. Diese Angaben bleiben auf deinem Gerät und sind nötig, damit die Seite so funktioniert, wie du sie eingestellt hast (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst sie jederzeit über deinen Browser löschen.</p>
 
 <h2>Hosting</h2>
 <p>Die Seite liegt bei GitHub Pages, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf überträgt dein Browser technisch notwendige Daten, vor allem deine IP-Adresse. GitHub speichert die IP-Adressen von Besuchern aus Sicherheitsgründen. Auf diese Protokolle habe ich keinen Zugriff.</p>

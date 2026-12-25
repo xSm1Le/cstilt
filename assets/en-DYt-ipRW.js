@@ -23,7 +23,7 @@ var e=`<p class="fine">This is a translation. The German version is the binding 
 <p>Tactics you build on the “Tactics” page are also stored by the browser on your device only. If you copy a link to a tactic, its whole content is part of that address, after the # sign. The browser does not send this part to the server. Anyone who has the link can read the tactic, including the names you entered.</p>
 
 <h2>Settings in your browser</h2>
-<p>The site keeps the following in your browser’s local storage: language, whether names, shots and grenade paths are shown, the player name you selected${t.analytics?` and your decision about cookies`:``}. This stays on your device and is needed for the site to work the way you set it up (§ 25 (2) no. 2 TDDDG). You can delete it in your browser at any time.</p>
+<p>The site keeps the following in your browser’s local storage: language, whether names, shots and grenade paths are shown, the player name you selected, the side and player names from your tactics${t.analytics?` and your decision about cookies`:``}. This stays on your device and is needed for the site to work the way you set it up (§ 25 (2) no. 2 TDDDG). You can delete it in your browser at any time.</p>
 
 <h2>Hosting</h2>
 <p>The site is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit, your browser sends technically necessary data, above all your IP address. GitHub stores visitors’ IP addresses for security purposes. I have no access to these logs.</p>
