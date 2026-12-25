@@ -36,8 +36,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','pl','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <script type="module" crossorigin src="../assets/index-CaYKhATH.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/index-Lrn8f1V2.css">
+  <script type="module" crossorigin src="../assets/index-Bm7Nm5aX.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/index-4_nYhssu.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"name":"Демки CS2 в 2D, тактики и конвертер сенсы","url":"https://cstilt.com/ru/","description":"Смотри демки CS2 в 2D, планируй тактики на 16 картах, переводи сенсу и копируй прицелы. Бесплатно, в браузере, без аккаунта и загрузки на сервер.","inLanguage":"ru"}</script>
 </head>
 <body>
@@ -152,6 +152,7 @@
         <li data-t="privacy3">CSTilt.com не сохраняет Steam ID. Имена игроков сохраняются, в том числе в экспортированных файлах.</li>
         <li data-t="privacy4">Как и на любом сайте, хостинг видит ваш IP-адрес при посещении.</li>
         <li data-if="analytics" data-t="privacy5" hidden>Посещения считаются, только если вы согласны. Демо, имена и рисунки туда никогда не попадают.</li>
+        <li data-if="counter" data-t="privacy6" hidden>Посещения считаются без файлов cookie. Демо, имена и рисунки туда никогда не попадают.</li>
       </ul>
     </section>
   </main>

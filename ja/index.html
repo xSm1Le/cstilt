@@ -36,8 +36,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','pl','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <script type="module" crossorigin src="../assets/index-CaYKhATH.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/index-Lrn8f1V2.css">
+  <script type="module" crossorigin src="../assets/index-Bm7Nm5aX.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/index-4_nYhssu.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"name":"CS2デモの2D再生、戦術ボード、感度変換","url":"https://cstilt.com/ja/","description":"CS2のデモを2Dで見て、16マップで戦術を立て、感度を変換し、クロスヘアをコピーできます。無料、ブラウザだけで使え、登録もアップロードも不要です。","inLanguage":"ja"}</script>
 </head>
 <body>
@@ -152,6 +152,7 @@
         <li data-t="privacy3">CSTilt.comはSteam IDを保存しません。プレイヤー名は保存し、書き出したファイルにも含まれます。</li>
         <li data-t="privacy4">ほかのウェブサイトと同じく、アクセス時にホスティング側からIPアドレスが見えます。</li>
         <li data-if="analytics" data-t="privacy5" hidden>訪問数は同意した場合だけ数えます。デモ、名前、書き込みが含まれることはありません。</li>
+        <li data-if="counter" data-t="privacy6" hidden>訪問数はCookieを使わずに数えます。デモ、名前、書き込みが含まれることはありません。</li>
       </ul>
     </section>
   </main>
