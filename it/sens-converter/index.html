@@ -35,8 +35,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <script type="module" crossorigin src="../../assets/index-LpMf2ixW.js"></script>
-  <link rel="stylesheet" crossorigin href="../../assets/index-CfNZM4dB.css">
+  <script type="module" crossorigin src="../../assets/index-CnEb-VuU.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/index-CHonLiFx.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"name":"Convertitore di sens: da CS2 a Valorant e altri 25 giochi","url":"https://cstilt.com/it/sens-converter/","description":"Converti la sensibilità del mouse tra 27 sparatutto, anche con risoluzione e campo visivo, per esempio da CS2 in 4:3 stretched a Valorant. Gratis, senza account.","inLanguage":"it"}</script>
 </head>
 <body>
@@ -147,7 +147,7 @@
       <h2 id="h-privacy" data-t="privacyTitle">Demo e tattiche restano sul tuo dispositivo</h2>
       <ul>
         <li data-t="privacy1">La conversione avviene interamente nel browser. Nessun server riceve le demo.</li>
-        <li data-t="privacy2">Partite, tattiche e disegni sono salvati solo in questo browser e puoi eliminarli quando vuoi. Gli altri li vedono solo se invii un link o un file.</li>
+        <li data-t="privacy2">Partite, tattiche e disegni sono salvati in questo browser e puoi eliminarli quando vuoi. Solo una tattica condivisa con un link breve resta anche su un server nell’UE, finché non smetti di condividerla.</li>
         <li data-t="privacy3">CSTilt.com non salva gli Steam ID. Salva i nomi dei giocatori, anche nei file esportati.</li>
         <li data-t="privacy4">Come per ogni sito, chi ospita la pagina vede il tuo indirizzo IP quando la visiti.</li>
         <li data-if="analytics" data-t="privacy5" hidden>Le visite vengono contate solo se accetti. Demo, nomi e disegni non sono mai inclusi.</li>
@@ -288,7 +288,7 @@
     <a class="wm" href="../../it/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, torna alla home">CS<i>T</i>ilt<small>.com</small></a>
     <p class="tac-title"><b id="tac-map"></b><input type="text" id="tac-name" autocomplete="off" spellcheck="false" data-t-placeholder="tacName" placeholder="Nome della tattica" data-t-aria-label="tacName" aria-label="Nome della tattica"></p>
     <div class="row"><a class="btn quiet" href="../../it/tactics/" data-go="tactics" data-t="tacAll">Tutte le tattiche</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">Condividi</button>
-      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copia link</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copia link"><p class="fine" data-t="tacLinkHint">Il link contiene tutta la tattica. Chi lo apre riceve una propria copia.</p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">Salva come file</button><p class="fine" data-t="tacFileHint">Da tenere sul PC. Con un doppio clic la tattica si apre nel browser.</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">Salva immagine</button></div></div></div>
+      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copia link</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copia link"><p class="fine" id="tac-share-hint"></p><p class="fine tac-more"><button type="button" id="tac-long" data-t="tacNetLong" hidden>Copia link lungo senza server</button><button type="button" id="tac-stop" data-t="tacNetStop" hidden>Non condividere più</button></p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">Salva come file</button><p class="fine" data-t="tacFileHint">Da tenere sul PC. Con un doppio clic la tattica si apre nel browser.</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">Salva immagine</button></div></div></div>
   </header>
   <div class="v-main"><div class="stage" id="tac-stage"></div>
     <aside class="kit" id="tac-kit" data-t-aria-label="tacKit" aria-label="Giocatori e granate">

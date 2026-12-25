@@ -35,8 +35,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <script type="module" crossorigin src="../../assets/index-LpMf2ixW.js"></script>
-  <link rel="stylesheet" crossorigin href="../../assets/index-CfNZM4dB.css">
+  <script type="module" crossorigin src="../../assets/index-CnEb-VuU.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/index-CHonLiFx.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"name":"CS2クロスヘアコード：調整、確認、コピー","url":"https://cstilt.com/ja/crosshairs/","description":"CS2のクロスヘアを選んで調整し、MirageやInfernoなどのマップで見え方を確かめ、コードをゲームにコピー。2026年9月からの新しい形式に対応。","inLanguage":"ja"}</script>
 </head>
 <body>
@@ -147,7 +147,7 @@
       <h2 id="h-privacy" data-t="privacyTitle">デモと戦術は端末の外に出ません</h2>
       <ul>
         <li data-t="privacy1">変換はすべてブラウザ内で行われます。デモを受け取るサーバーはありません。</li>
-        <li data-t="privacy2">試合、戦術、書き込みはこのブラウザにだけ保存され、いつでも削除できます。ほかの人に見えるのは、リンクかファイルを送ったときだけです。</li>
+        <li data-t="privacy2">試合、戦術、書き込みはこのブラウザに保存され、いつでも削除できます。短いリンクで共有した戦術だけは、共有をやめるまでEU内のサーバーにも保存されます。</li>
         <li data-t="privacy3">CSTilt.comはSteam IDを保存しません。プレイヤー名は保存し、書き出したファイルにも含まれます。</li>
         <li data-t="privacy4">ほかのウェブサイトと同じく、アクセス時にホスティング側からIPアドレスが見えます。</li>
         <li data-if="analytics" data-t="privacy5" hidden>訪問数は同意した場合だけ数えます。デモ、名前、書き込みが含まれることはありません。</li>
@@ -288,7 +288,7 @@
     <a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a>
     <p class="tac-title"><b id="tac-map"></b><input type="text" id="tac-name" autocomplete="off" spellcheck="false" data-t-placeholder="tacName" placeholder="戦術の名前" data-t-aria-label="tacName" aria-label="戦術の名前"></p>
     <div class="row"><a class="btn quiet" href="../../ja/tactics/" data-go="tactics" data-t="tacAll">すべての戦術</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">共有</button>
-      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">リンクをコピー</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="リンクをコピー"><p class="fine" data-t="tacLinkHint">リンクに戦術がすべて入っています。開いた人は自分用のコピーを受け取ります。</p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">ファイルに保存</button><p class="fine" data-t="tacFileHint">PCに保存できます。ダブルクリックするとブラウザで作戦が開きます。</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">画像を保存</button></div></div></div>
+      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">リンクをコピー</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="リンクをコピー"><p class="fine" id="tac-share-hint"></p><p class="fine tac-more"><button type="button" id="tac-long" data-t="tacNetLong" hidden>サーバーを使わない長いリンクをコピー</button><button type="button" id="tac-stop" data-t="tacNetStop" hidden>共有をやめる</button></p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">ファイルに保存</button><p class="fine" data-t="tacFileHint">PCに保存できます。ダブルクリックするとブラウザで作戦が開きます。</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">画像を保存</button></div></div></div>
   </header>
   <div class="v-main"><div class="stage" id="tac-stage"></div>
     <aside class="kit" id="tac-kit" data-t-aria-label="tacKit" aria-label="選手とグレネード">

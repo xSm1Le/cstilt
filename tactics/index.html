@@ -35,8 +35,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <script type="module" crossorigin src="../assets/index-LpMf2ixW.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/index-CfNZM4dB.css">
+  <script type="module" crossorigin src="../assets/index-CnEb-VuU.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/index-CHonLiFx.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"name":"CS2 tactics board: plan strats on 16 maps","url":"https://cstilt.com/tactics/","description":"Place players, smokes and flashes on a CS2 map, draw the paths and send the tactic to your team as a link. Free, in your browser, no account.","inLanguage":"en"}</script>
 </head>
 <body>
@@ -147,7 +147,7 @@
       <h2 id="h-privacy" data-t="privacyTitle">Your demos and tactics stay on your device</h2>
       <ul>
         <li data-t="privacy1">The conversion runs entirely in your browser. There is no server that accepts demos.</li>
-        <li data-t="privacy2">Matches, tactics and drawings are stored only in this browser, and you can delete them at any time. Others see them only when you send a link or a file.</li>
+        <li data-t="privacy2">Matches, tactics and drawings are stored in this browser, and you can delete them at any time. Only a tactic you share with a short link is also kept on a server in the EU, until you stop sharing it.</li>
         <li data-t="privacy3">CSTilt.com does not store Steam IDs. It does store player names, also in exported files.</li>
         <li data-t="privacy4">As with any website, the host sees your IP address when you visit.</li>
         <li data-if="analytics" data-t="privacy5" hidden>Visitors are only counted if you agree. Demos, names and drawings are never part of it.</li>
@@ -288,7 +288,7 @@
     <a class="wm" href="../" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a>
     <p class="tac-title"><b id="tac-map"></b><input type="text" id="tac-name" autocomplete="off" spellcheck="false" data-t-placeholder="tacName" placeholder="Name of the tactic" data-t-aria-label="tacName" aria-label="Name of the tactic"></p>
     <div class="row"><a class="btn quiet" href="../tactics/" data-go="tactics" data-t="tacAll">All tactics</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">Share</button>
-      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copy link</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copy link"><p class="fine" data-t="tacLinkHint">The link contains the whole tactic. Whoever opens it gets their own copy.</p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">Save as file</button><p class="fine" data-t="tacFileHint">Keep it on your PC. A double-click opens the tactic in your browser.</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">Save image</button></div></div></div>
+      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copy link</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copy link"><p class="fine" id="tac-share-hint"></p><p class="fine tac-more"><button type="button" id="tac-long" data-t="tacNetLong" hidden>Copy a long link without a server</button><button type="button" id="tac-stop" data-t="tacNetStop" hidden>Stop sharing</button></p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">Save as file</button><p class="fine" data-t="tacFileHint">Keep it on your PC. A double-click opens the tactic in your browser.</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">Save image</button></div></div></div>
   </header>
   <div class="v-main"><div class="stage" id="tac-stage"></div>
     <aside class="kit" id="tac-kit" data-t-aria-label="tacKit" aria-label="Players and grenades">

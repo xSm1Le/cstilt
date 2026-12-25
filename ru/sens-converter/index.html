@@ -35,8 +35,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <script type="module" crossorigin src="../../assets/index-LpMf2ixW.js"></script>
-  <link rel="stylesheet" crossorigin href="../../assets/index-CfNZM4dB.css">
+  <script type="module" crossorigin src="../../assets/index-CnEb-VuU.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/index-CHonLiFx.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"name":"Конвертер сенсы: из CS2 в Valorant и ещё 25 игр","url":"https://cstilt.com/ru/sens-converter/","description":"Переводи чувствительность мыши между 27 шутерами, в том числе с учётом разрешения и поля зрения, например из CS2 в 4:3 stretched в Valorant. Бесплатно, без аккаунта.","inLanguage":"ru"}</script>
 </head>
 <body>
@@ -147,7 +147,7 @@
       <h2 id="h-privacy" data-t="privacyTitle">Демо и тактики остаются на твоём устройстве</h2>
       <ul>
         <li data-t="privacy1">Конвертация полностью идёт в браузере. Сервера, который принимает демо, нет.</li>
-        <li data-t="privacy2">Матчи, тактики и рисунки хранятся только в этом браузере, их можно удалить в любой момент. Другие увидят их, только если ты отправишь ссылку или файл.</li>
+        <li data-t="privacy2">Матчи, тактики и рисунки хранятся в этом браузере, их можно удалить в любой момент. Только тактика, которой ты делишься по короткой ссылке, хранится ещё и на сервере в ЕС, пока ты не закроешь доступ.</li>
         <li data-t="privacy3">CSTilt.com не сохраняет Steam ID. Имена игроков сохраняются, в том числе в экспортированных файлах.</li>
         <li data-t="privacy4">Как и на любом сайте, хостинг видит ваш IP-адрес при посещении.</li>
         <li data-if="analytics" data-t="privacy5" hidden>Посещения считаются, только если вы согласны. Демо, имена и рисунки туда никогда не попадают.</li>
@@ -288,7 +288,7 @@
     <a class="wm" href="../../ru/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, на главную">CS<i>T</i>ilt<small>.com</small></a>
     <p class="tac-title"><b id="tac-map"></b><input type="text" id="tac-name" autocomplete="off" spellcheck="false" data-t-placeholder="tacName" placeholder="Название тактики" data-t-aria-label="tacName" aria-label="Название тактики"></p>
     <div class="row"><a class="btn quiet" href="../../ru/tactics/" data-go="tactics" data-t="tacAll">Все тактики</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">Поделиться</button>
-      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Скопировать ссылку</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Скопировать ссылку"><p class="fine" data-t="tacLinkHint">В ссылке вся тактика. Кто её откроет, получит собственную копию.</p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">Сохранить как файл</button><p class="fine" data-t="tacFileHint">Чтобы хранить на компьютере. Двойной щелчок откроет тактику в браузере.</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">Сохранить кадр</button></div></div></div>
+      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Скопировать ссылку</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Скопировать ссылку"><p class="fine" id="tac-share-hint"></p><p class="fine tac-more"><button type="button" id="tac-long" data-t="tacNetLong" hidden>Скопировать длинную ссылку без сервера</button><button type="button" id="tac-stop" data-t="tacNetStop" hidden>Закрыть доступ</button></p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">Сохранить как файл</button><p class="fine" data-t="tacFileHint">Чтобы хранить на компьютере. Двойной щелчок откроет тактику в браузере.</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">Сохранить кадр</button></div></div></div>
   </header>
   <div class="v-main"><div class="stage" id="tac-stage"></div>
     <aside class="kit" id="tac-kit" data-t-aria-label="tacKit" aria-label="Игроки и гранаты">

@@ -35,8 +35,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <script type="module" crossorigin src="../../assets/index-LpMf2ixW.js"></script>
-  <link rel="stylesheet" crossorigin href="../../assets/index-CfNZM4dB.css">
+  <script type="module" crossorigin src="../../assets/index-CnEb-VuU.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/index-CHonLiFx.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","applicationCategory":"GameApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"name":"Códigos de mira de CS2: ajustar, probar y copiar","url":"https://cstilt.com/es/crosshairs/","description":"Elige una mira de CS2, ajústala, pruébala en Mirage, Inferno y otros mapas y copia el código para el juego. En el nuevo formato desde septiembre de 2026.","inLanguage":"es"}</script>
 </head>
 <body>
@@ -147,7 +147,7 @@
       <h2 id="h-privacy" data-t="privacyTitle">Tus demos y tácticas se quedan en tu dispositivo</h2>
       <ul>
         <li data-t="privacy1">La conversión se hace por completo en tu navegador. No hay ningún servidor que reciba demos.</li>
-        <li data-t="privacy2">Las partidas, tácticas y dibujos se guardan solo en este navegador y puedes borrarlos cuando quieras. Otros solo los ven si envías un enlace o un archivo.</li>
+        <li data-t="privacy2">Las partidas, tácticas y dibujos se guardan en este navegador y puedes borrarlos cuando quieras. Solo una táctica que compartas con un enlace corto se guarda también en un servidor de la UE, hasta que dejes de compartirla.</li>
         <li data-t="privacy3">CSTilt.com no guarda los Steam ID. Sí guarda los nombres de los jugadores, también en los archivos exportados.</li>
         <li data-t="privacy4">Como en cualquier web, el servidor ve tu dirección IP cuando la visitas.</li>
         <li data-if="analytics" data-t="privacy5" hidden>Las visitas solo se cuentan si aceptas. Las demos, los nombres y los dibujos nunca se incluyen.</li>
@@ -288,7 +288,7 @@
     <a class="wm" href="../../es/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, volver al inicio">CS<i>T</i>ilt<small>.com</small></a>
     <p class="tac-title"><b id="tac-map"></b><input type="text" id="tac-name" autocomplete="off" spellcheck="false" data-t-placeholder="tacName" placeholder="Nombre de la táctica" data-t-aria-label="tacName" aria-label="Nombre de la táctica"></p>
     <div class="row"><a class="btn quiet" href="../../es/tactics/" data-go="tactics" data-t="tacAll">Todas las tácticas</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">Compartir</button>
-      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copiar enlace</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copiar enlace"><p class="fine" data-t="tacLinkHint">El enlace contiene toda la táctica. Quien lo abra recibe su propia copia.</p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">Guardar como archivo</button><p class="fine" data-t="tacFileHint">Para guardarla en tu PC. Con doble clic se abre la táctica en el navegador.</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">Guardar imagen</button></div></div></div>
+      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copiar enlace</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copiar enlace"><p class="fine" id="tac-share-hint"></p><p class="fine tac-more"><button type="button" id="tac-long" data-t="tacNetLong" hidden>Copiar enlace largo sin servidor</button><button type="button" id="tac-stop" data-t="tacNetStop" hidden>Dejar de compartir</button></p></div><div><button type="button" class="btn" id="tac-save" data-t="tacFile">Guardar como archivo</button><p class="fine" data-t="tacFileHint">Para guardarla en tu PC. Con doble clic se abre la táctica en el navegador.</p></div><button type="button" class="btn" id="tac-image" data-t="saveImage">Guardar imagen</button></div></div></div>
   </header>
   <div class="v-main"><div class="stage" id="tac-stage"></div>
     <aside class="kit" id="tac-kit" data-t-aria-label="tacKit" aria-label="Jugadores y granadas">
