@@ -1,0 +1,21 @@
+# Fragt alle drei Tage einmal bei Supabase nach, damit das kostenlose Projekt nicht wegen Untätigkeit pausiert.
+# Gelesen wird eine Kennung, die es nie geben kann. Gespeichert wird nichts. Der Schlüssel ist der öffentliche aus der Seite.
+# Schlägt der Aufruf fehl, meldet GitHub das per E-Mail.
+name: Supabase wach halten
+on:
+  schedule:
+    - cron: '23 4 */3 * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  aufruf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          antwort=$(curl --silent --show-error --fail --retry 3 --retry-all-errors --retry-delay 20 --max-time 30 \
+            -X POST 'https://ulcnonqmvrttiletscqt.supabase.co/rest/v1/rpc/tactic_read' \
+            -H 'apikey: sb_publishable_RgPcvNNG9zPUwY55vsSMCw_pYp6inHu' \
+            -H 'content-type: application/json' -d '{"p_id":"ping0000"}')
+          echo "Antwort: $antwort"
+          test "$antwort" = null
