@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es" data-root="../../" data-lang="es">
+<head>
+<meta charset="utf-8">
+<title>Who am I? El desarrollador detrás de CSTilt | CSTilt.com</title>
+<meta name="description" content="Soy Basti, baZo en el juego: juego a CS desde 1.6, soy desarrollador y creé CSTilt.com. Lee por qué la página es gratis y qué más hago.">
+<link rel="canonical" href="https://cstilt.com/es/who-am-i/">
+<link rel="alternate" hreflang="en" href="https://cstilt.com/who-am-i/">
+<link rel="alternate" hreflang="tr" href="https://cstilt.com/tr/who-am-i/">
+<link rel="alternate" hreflang="es" href="https://cstilt.com/es/who-am-i/">
+<link rel="alternate" hreflang="de" href="https://cstilt.com/de/who-am-i/">
+<link rel="alternate" hreflang="fr" href="https://cstilt.com/fr/who-am-i/">
+<link rel="alternate" hreflang="ja" href="https://cstilt.com/ja/who-am-i/">
+<link rel="alternate" hreflang="pt-BR" href="https://cstilt.com/pt/who-am-i/">
+<link rel="alternate" hreflang="it" href="https://cstilt.com/it/who-am-i/">
+<link rel="alternate" hreflang="ru" href="https://cstilt.com/ru/who-am-i/">
+<link rel="alternate" hreflang="x-default" href="https://cstilt.com/who-am-i/">
+<!-- Vorschau, wenn jemand den Link in Discord, WhatsApp, X usw. teilt. Neues Bild immer unter neuem Namen ablegen, sonst zeigen die Dienste noch lange das alte. -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cstilt.com/es/who-am-i/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="CSTilt.com">
+<meta property="og:title" content="Who am I? El desarrollador detrás de CSTilt">
+<meta property="og:description" content="Soy Basti, baZo en el juego: juego a CS desde 1.6, soy desarrollador y creé CSTilt.com. Lee por qué la página es gratis y qué más hago.">
+<meta property="og:image" content="https://cstilt.com/preview-team.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CSTilt.com: 2D map of a CS2 round with players, smokes, molotovs and grenade paths">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0F1114">
+<script>
+// Andere Sprache als Englisch: Seite erst zeigen, wenn die Texte da sind (gleiche Regel wie preferred() in src/i18n)
+(function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
+</script>
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <script type="module" crossorigin src="../../assets/index-CSLDZlIf.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/index-CswqiKoa.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"Who am I? El desarrollador detrás de CSTilt","url":"https://cstilt.com/es/who-am-i/","description":"Soy Basti, baZo en el juego: juego a CS desde 1.6, soy desarrollador y creé CSTilt.com. Lee por qué la página es gratis y qué más hago.","inLanguage":"es"}</script>
+</head>
+<body>
+<template data-page><div id="start" hidden>
+  <header class="top">
+    <a class="wm" href="../../es/" data-go="start" data-t-aria-label="home" aria-label="CSTilt.com, inicio">CS<i>T</i>ilt<small>.com</small></a>
+    <nav data-t-aria-label="page" aria-label="Página"><a href="../../es/#how" data-go="start#how" data-t="navHow">Cómo funciona</a><a href="../../es/tactics/" data-go="tactics" data-t="navTac">Tácticas</a><a href="../../es/sens-converter/" data-go="sens" data-t="navSens">Conversor de sensi</a><a href="../../es/crosshairs/" data-go="crosshairs" data-t="navXhair">Miras</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="../../es/#support" data-go="start#support" data-if="support" data-t="support" hidden>Apoyar</a></nav>
+    <div id="lang-1"></div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title" data-t="h1">Más para tu equipo</h1>
+        <p class="lead" data-t="lead">Mira demos de CS2 en 2D, planea tácticas y lleva tu sensi a otros juegos. Gratis, en tu navegador y sin cuenta.</p>
+
+        <div class="drop" id="drop" data-state="idle">
+          <div class="on-idle">
+            <label class="btn primary" for="file" data-t="choose">Elegir demo</label>
+            <p data-t="orDrop">o suelta el archivo aquí</p>
+            <p class="fine">.dem, .dem.zst, .dem.gz, .cstilt</p>
+          </div>
+          <div class="on-busy" role="status" aria-live="polite">
+            <p class="file" id="busy-file"></p>
+            <p class="what" id="busy-what"></p>
+            <div class="meter" id="meter" role="progressbar" data-t-aria-label="progress" aria-label="Progreso" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+            <div id="busy-tilt"></div>
+            <div class="row"><button type="button" class="btn" id="cancel" data-t="cancel">Cancelar</button><p class="fine" data-t="keepTab">Mantén esta pestaña en primer plano o el navegador la ralentizará.</p></div>
+          </div>
+          <div class="on-error" role="alert">
+            <p class="what" id="err-title"></p>
+            <p id="err-help"></p>
+            <p class="fine" id="err-detail"></p>
+            <label class="btn primary" for="file" data-t="chooseOther">Elegir otro archivo</label>
+          </div>
+          <input type="file" id="file" accept=".dem,.zst,.gz,.cstilt,.bz2">
+        </div>
+      </div>
+
+      <figure class="table tilted" id="table">
+        <div class="stage" id="hero-stage"></div>
+        <p class="release" aria-hidden="true" data-t="dropToLoad">Suelta para cargar</p>
+      </figure>
+      <div class="hero-foot">
+        <div id="hero-bar"></div>
+        <p class="fine"><strong data-t="sampleRound">Ronda de ejemplo</strong> <span id="hero-where"></span> <a href="#match-sample" data-t="openSample">Abrir la partida de ejemplo completa</a></p>
+      </div>
+    </section>
+
+    <section class="band more" id="more" aria-labelledby="h-more">
+      <h2 id="h-more" data-t="moreTitle">Qué puedes hacer aquí</h2>
+      <div class="more-cards">
+        <a class="more-card" href="#match-sample"><canvas id="more-demo" aria-hidden="true"></canvas><span class="more-text"><b data-t="homeDemo">Ver demos en 2D</b><span data-t="homeDemoText">Cada ronda desde arriba, con disparos, granadas y kill feed. Pausa, dibuja y comparte.</span><span class="btn" data-t="homeDemoBtn">Ver la partida de ejemplo</span></span></a>
+        <a class="more-card" href="../../es/tactics/" data-go="tactics"><canvas id="more-map" aria-hidden="true"></canvas><span class="more-text"><b data-t="tacTitle">Planea tus tácticas</b><span data-t="homeTacText">Elige T o CT, escribe tus jugadores, coloca smokes y envía el enlace a tu equipo.</span><span class="btn" data-t="tacPick">Elegir mapa</span></span></a>
+        <a class="more-card" href="../../es/sens-converter/" data-go="sens"><span class="more-sens" aria-hidden="true"><span><small>Counter-Strike 2</small><b>1.2</b></span><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg><span><small>Valorant</small><b>0.377</b></span></span><span class="more-text"><b data-t="sensTitle">Conversor de sensibilidad</b><span data-t="homeSensText">Conserva tu puntería al cambiar de shooter y compárate con los pros de CS2.</span><span class="btn" data-t="homeSensBtn">Convertir</span></span></a>
+      </div>
+    </section>
+
+    <section class="band support" id="support" data-if="support" hidden aria-labelledby="h-support">
+      <div><h2 id="h-support" data-t="supportTitle">Apoya, si te apetece</h2><p data-t="supportText">Ofrezco esta página totalmente gratis y ahora mismo pago yo el 100 % de los costes. Para que siga así y no tenga que convertirla en una versión de pago, agradezco cualquier apoyo al proyecto. Habrá más parches y actualizaciones con regularidad.</p></div>
+      <div><p class="row"><a class="btn" data-link="trade" target="_blank" rel="noopener noreferrer" data-t="supportSkin">Enviar una skin</a><a class="btn" data-link="paypal" target="_blank" rel="noopener noreferrer" data-t="supportPaypal">Con PayPal</a></p><p class="fine" data-t="supportHint">Se abre en una pestaña nueva. A cambio solo recibes mi agradecimiento.</p></div>
+    </section>
+
+    <section class="band matches" id="matches" hidden aria-labelledby="h-matches">
+      <div class="head"><h2 id="h-matches" data-t="yourMatches">Tus partidas</h2><button type="button" class="btn quiet" id="clear" data-t="deleteAll">Borrar todo</button></div>
+      <ul id="match-list"></ul>
+    </section>
+
+    <section class="band" id="how" aria-labelledby="h-how">
+      <h2 id="h-how" data-t="howTitle">De la demo al replay</h2>
+      <ol class="steps">
+        <li>
+          <div><h3 data-t="step1">Descarga tu demo</h3></div>
+          <dl class="sources">
+            <dt>FACEIT</dt>
+            <dd data-t="faceit">Haz clic en «Watch Demo» en la sala de la partida. No hace falta descomprimir el .dem.zst.</dd>
+            <dt data-t="premier">Premier y Competitivo</dt>
+            <dd><span data-t="premierText">Descarga la partida en CS2. El archivo suele acabar aquí:</span>
+              <span class="path"><code id="path">C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\game\csgo\replays</code><button type="button" class="btn quiet" id="copy" data-t="copyPath">Copiar ruta</button></span></dd>
+          </dl>
+        </li>
+        <li>
+          <div><h3 data-t="step2">Conviértela en tu equipo</h3><p data-t="step2Text">Tu navegador lee la demo y guarda solo lo que necesita el visor.</p></div>
+          <div class="shrink" id="shrink" role="img" aria-label="The demo becomes a much smaller replay">
+            <p><b id="size-demo"></b> <span data-t="demo">Demo</span></p><i style="width:100%"></i>
+            <p><b id="size-replay"></b> <span data-t="replay">Replay</span></p><i class="small" id="size-bar"></i>
+            <p class="fine" id="size-note"></p>
+          </div>
+        </li>
+        <li>
+          <div><h3 data-t="step3">Mírala ronda a ronda</h3><p data-t="step3Text">Una casilla por ronda. El color indica qué bando ganó y con un clic saltas a ella.</p></div>
+          <div><div id="demo-tilt"></div>
+            <ul class="legend"><li><i class="mark ct"></i><span data-t="ctWins">Ganan los CT</span></li><li><i class="mark t"></i><span data-t="tWins">Ganan los T</span></li></ul></div>
+        </li>
+        <li>
+          <div><h3 data-t="step4">Dibuja y compártela con tu equipo</h3><p data-t="step4Text">Pausa, marca una rotación o un mal ángulo y exporta la partida. Tus compañeros abren el archivo y ven cada dibujo en el momento justo.</p></div>
+          <svg class="sketch" viewBox="0 0 560 190" role="img" data-t-aria-label="sketchLabel" aria-label="Ejemplo: una flecha, una zona marcada y una nota sobre un trozo de mapa">
+            <path class="sk-floor" d="M10 20h190v50h130V20h220v150H400v-46H200v46H10z"/><path class="sk-low" d="M200 70h130v54H200z"/>
+            <g class="sk-line"><ellipse cx="470" cy="92" rx="52" ry="38"/><path d="M70 120C130 60 210 100 262 97c50-3 96-6 136-6M384 80l15 11-14 12"/></g>
+            <g class="sk-pink"><path d="M66 44h146v28H66z"/><path d="M66 44h4v28h-4z"/><text x="80" y="63" data-t="sketchNote">Salid con el humo</text></g>
+            <circle class="sk-t" cx="56" cy="120" r="9"/><circle class="sk-ct" cx="478" cy="98" r="9"/>
+          </svg>
+        </li>
+      </ol>
+    </section>
+
+    <section class="band privacy" id="privacy" aria-labelledby="h-privacy">
+      <h2 id="h-privacy" data-t="privacyTitle">Tus demos y tácticas se quedan en tu dispositivo</h2>
+      <ul>
+        <li data-t="privacy1">La conversión se hace por completo en tu navegador. No hay ningún servidor que reciba demos.</li>
+        <li data-t="privacy2">Las partidas, tácticas y dibujos se guardan solo en este navegador y puedes borrarlos cuando quieras. Otros solo los ven si envías un enlace o un archivo.</li>
+        <li data-t="privacy3">CSTilt.com no guarda los Steam ID. Sí guarda los nombres de los jugadores, también en los archivos exportados.</li>
+        <li data-t="privacy4">Como en cualquier web, el servidor ve tu dirección IP cuando la visitas.</li>
+        <li data-if="analytics" data-t="privacy5" hidden>Las visitas solo se cuentan si aceptas. Las demos, los nombres y los dibujos nunca se incluyen.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot"><p data-t="footer">CSTilt.com es un proyecto independiente y no está afiliado a Valve ni a FACEIT.</p>
+    <p class="links"><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="#impressum" data-t="imprint">Aviso legal</a><a href="#datenschutz" data-t="privacyPolicy">Política de privacidad</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Ajustes de cookies</button><a href="../../es/#support" data-go="start#support" data-if="support" data-t="support" hidden>Apoyar</a></p></footer>
+</div></template>
+
+<template data-page><div id="paper" hidden>
+  <header class="top"><a class="wm" href="../../es/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, volver al inicio">CS<i>T</i>ilt<small>.com</small></a><div id="lang-3"></div></header>
+  <main class="paper" id="paper-text"></main>
+  <footer class="foot"><p class="links"><a href="../../es/" data-go="start" data-t="startPage">Inicio</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="#impressum" data-t="imprint">Aviso legal</a><a href="#datenschutz" data-t="privacyPolicy">Política de privacidad</a><a href="#quellen" data-t="sources">Fuentes</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Ajustes de cookies</button></p></footer>
+</div></template>
+
+<template data-page><div id="sens-page" hidden>
+  <header class="top"><a class="wm" href="../../es/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, volver al inicio">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Página"><a href="../../es/#how" data-go="start#how" data-t="navHow">Cómo funciona</a><a href="../../es/tactics/" data-go="tactics" data-t="navTac">Tácticas</a><a href="../../es/sens-converter/" data-go="sens" aria-current="page" data-t="navSens">Conversor de sensi</a><a href="../../es/crosshairs/" data-go="crosshairs" data-t="navXhair">Miras</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="../../es/#support" data-go="start#support" data-if="support" data-t="support" hidden>Apoyar</a></nav><div id="lang-4"></div></header>
+  <main class="sens">
+    <div class="sens-head"><h1 id="h-sens" data-t="sensTitle">Conversor de sensibilidad</h1><p class="lead" data-t="sensLead">Elige tu juego y al que te cambias.</p></div>
+    <section class="box conv" aria-labelledby="h-sens">
+      <div class="conv-in">
+      <div class="sens-from">
+        <label class="field game"><b data-t="sensGame">Tu juego</b><select id="sens-game"></select></label>
+        <label class="field"><b id="sens-label">Sensitivity</b><input id="sens-value" type="text" inputmode="decimal" autocomplete="off" value="1.2" maxlength="8"></label>
+        <label class="field"><b data-t="sensDpi">DPI del ratón</b><input id="sens-dpi" type="text" inputmode="numeric" autocomplete="off" value="800" maxlength="6"></label>
+        <div class="sens-view" id="sens-view-a" hidden>
+          <label class="field"><b data-t="sensRes">Resolución</b><select id="sens-res-a"></select></label>
+          <label class="field"><b data-t="sensPic">Imagen</b><select id="sens-pic-a"></select></label>
+          <label class="field"><b id="sens-fovl-a">FOV in the game</b><input id="sens-fov-a" type="text" inputmode="decimal" autocomplete="off" maxlength="5"></label>
+        </div>
+      </div>
+      <button type="button" class="sens-swap" id="sens-swap" data-t-title="sensSwap" title="Intercambiar juegos" data-t-aria-label="sensSwap" aria-label="Intercambiar juegos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5h15M15 4.5l4 4-4 4M20 15.5H5M9 11.5l-4 4 4 4"/></svg></button>
+      <div class="sens-to">
+        <label class="field game"><b data-t="sensTo">Juego nuevo</b><select id="sens-to"></select></label>
+        <label class="field"><b data-t="sensNew">Nuevos DPI</b><input id="sens-new" type="text" inputmode="numeric" autocomplete="off" maxlength="6" data-t-title="sensNewHint" title="Déjalo vacío si no cambia"></label>
+        <div class="sens-view" id="sens-view-b" hidden>
+          <label class="field"><b data-t="sensRes">Resolución</b><select id="sens-res-b"></select></label>
+          <label class="field"><b data-t="sensPic">Imagen</b><select id="sens-pic-b"></select></label>
+          <label class="field"><b id="sens-fovl-b">FOV in the game</b><input id="sens-fov-b" type="text" inputmode="decimal" autocomplete="off" maxlength="5"></label>
+        </div>
+      </div>
+      </div>
+      <label class="switch sens-switch"><input type="checkbox" role="switch" id="sens-view"><span><b data-t="sensView">Tener en cuenta la resolución y el campo de visión</b><small data-t="sensViewHint">Por ejemplo, para CS2 en 4:3 estirado y Valorant en 16:9.</small></span></label>
+      <div class="conv-out" id="sens-result">
+        <div class="tile hit"><b id="sens-out"></b><output id="sens-big" for="sens-game sens-value sens-dpi sens-to sens-new"></output><small id="sens-pace" data-t="sensPace" hidden>Misma velocidad lateral en la mira</small><button type="button" class="btn primary" id="sens-copy" data-t="sensCopyBtn">Copiar</button></div>
+        <div class="tile"><b data-t="sensFull">Giro completo (360°)</b><strong id="sens-cm"></strong><small id="sens-was"></small></div>
+        <div class="tile" id="sens-same" hidden><b data-t="sensSame">Para el mismo giro</b><strong id="sens-plain"></strong></div>
+      </div>
+      <p class="bad" id="sens-error" role="alert" data-t="sensInvalid" hidden>Introduce números mayores que 0.</p>
+      <div class="fine" id="sens-hints"></div>
+    </section>
+    <details class="box sens-all" id="sens-all"><summary data-t="sensAll">Todos los juegos de un vistazo</summary><p class="fine" id="sens-all-note" data-t="sensAllNote" hidden>Mismo giro, sin resolución ni campo de visión.</p><ul id="sens-rows"></ul></details>
+    <div class="pros" id="pros" hidden>
+      <div class="pros-pair">
+        <section class="box" aria-labelledby="h-pros"><h2 id="h-pros" data-t="prosTitle">Tú y los pros</h2><p class="fine" id="pros-base"></p>
+          <div class="tiles">
+            <div class="tile you"><b data-t="prosEdpi">Tu eDPI</b><strong id="pros-edpi"></strong></div>
+            <div class="tile"><b data-t="prosSlower">Pros más lentos que tú</b><strong id="pros-slower"></strong></div>
+            <div class="tile"><b data-t="prosGap">Diferencia con el centro</b><strong id="pros-gap"></strong><small id="pros-mid"></small></div>
+            <div class="tile"><b data-t="prosNext">Pro más parecido</b><strong id="pros-next"></strong><small id="pros-next-team"></small></div>
+          </div></section>
+        <section class="box spread" aria-labelledby="h-spread"><h2 id="h-spread" data-t="prosSpread">Dónde estás</h2><p class="fine" data-t="prosAxis">Pros por eDPI (DPI por sensibilidad en CS2)</p>
+          <ol class="bars" id="pros-bars"></ol>
+          <div class="pros-axis" aria-hidden="true"><span style="left:8.333%">500</span><span style="left:25%">700</span><span style="left:41.667%">900</span><span style="left:58.333%">1100</span><span style="left:75%">1300</span><span style="left:91.667%">1500</span></div></section>
+      </div>
+      <section id="pros-close" aria-labelledby="h-near"><h2 id="h-near" data-t="prosNear">Los más parecidos a ti</h2><ul class="cards" id="pros-near"></ul></section>
+      <section aria-labelledby="h-teams">
+        <div class="list-head"><h2 id="h-teams" data-t="prosTeams">Sensibilidad de los pros</h2><input type="search" id="pros-find" autocomplete="off" spellcheck="false" data-t-placeholder="prosSearch" placeholder="Buscar jugador o equipo" data-t-aria-label="prosSearch" aria-label="Buscar jugador o equipo"></div>
+        <p class="pros-pick" data-t="prosPick">Elige un equipo o busca un jugador. Haz clic en una fila para pasar sus ajustes al conversor.</p>
+        <div class="chips" id="pros-teams" role="group" data-t-aria-label="prosTeam" aria-label="Equipo"></div>
+        <div class="box list"><table><thead><tr><th scope="col" data-t="prosPlayer">Jugador</th><th scope="col" class="t" data-t="prosTeam">Equipo</th><th scope="col">DPI</th><th scope="col" data-t="sensValue">Sensibilidad</th><th scope="col">eDPI</th></tr></thead><tbody id="pros-rows"></tbody></table><p class="fine" id="pros-note" hidden></p></div>
+        <button type="button" class="btn" id="pros-more"></button>
+      </section>
+    </div>
+    <section class="box help" aria-labelledby="h-help">
+      <div><h2 id="h-help" data-t="helpTitle">Cómo se convierte</h2><p data-t="helpText">Cada juego te gira un ángulo fijo por cada paso del ratón. Con sensibilidad 1 son 0,022° en CS2 y 0,07° en Valorant. Divide tu sensi de CS2 entre 3,18 y tendrás la de Valorant. Así, una vuelta completa requiere el mismo recorrido del ratón en ambos juegos.</p>
+        <table id="help-table"><thead><tr><th scope="col">CS2</th><th scope="col">Valorant</th><th scope="col" data-t="helpTurn">Vuelta completa a 800 DPI</th></tr></thead><tbody><tr><td>0.8</td><td>0.251</td><td>65 cm</td></tr><tr><td>1</td><td>0.314</td><td>52 cm</td></tr><tr><td>1.2</td><td>0.377</td><td>43 cm</td></tr><tr><td>1.5</td><td>0.471</td><td>35 cm</td></tr><tr><td>2</td><td>0.629</td><td>26 cm</td></tr><tr><td>2.5</td><td>0.786</td><td>21 cm</td></tr></tbody></table></div>
+      <dl><dt data-t="helpQ1">¿Influye la resolución?</dt><dd data-t="helpA1">En el giro no. Pero en 4:3 estirado la imagen se mueve más rápido hacia los lados. La opción de resolución y campo de visión lo tiene en cuenta.</dd><dt data-t="helpQ2">¿Tengo que cambiar los DPI?</dt><dd data-t="helpA2">No. Si usas los mismos DPI en los dos juegos, solo cambia la sensibilidad.</dd><dt data-t="helpQ3">¿Qué es el eDPI?</dt><dd data-t="helpA3">Los DPI multiplicados por la sensibilidad. Sirve para comparar jugadores del mismo juego aunque configuren el ratón de otra forma.</dd></dl>
+    </section>
+    <p class="sens-back"><a href="../../es/" data-go="start" data-t="sensBack">Mira tus partidas de CS2 en 2D</a></p>
+  </main>
+  <footer class="foot"><p class="links"><a href="../../es/" data-go="start" data-t="startPage">Inicio</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="#impressum" data-t="imprint">Aviso legal</a><a href="#datenschutz" data-t="privacyPolicy">Política de privacidad</a><a href="#quellen" data-t="sources">Fuentes</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Ajustes de cookies</button></p></footer>
+</div></template>
+
+<template data-page><div id="xhair-page" class="page" hidden>
+  <header class="top"><a class="wm" href="../../es/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, volver al inicio">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Página"><a href="../../es/#how" data-go="start#how" data-t="navHow">Cómo funciona</a><a href="../../es/tactics/" data-go="tactics" data-t="navTac">Tácticas</a><a href="../../es/sens-converter/" data-go="sens" data-t="navSens">Conversor de sensi</a><a href="../../es/crosshairs/" data-go="crosshairs" aria-current="page" data-t="navXhair">Miras</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="../../es/#support" data-go="start#support" data-if="support" data-t="support" hidden>Apoyar</a></nav><div id="lang-6"></div></header>
+  <main class="sens xh">
+    <div class="sens-head"><h1 id="h-xh" data-t="xhTitle">Miras para CS2</h1><p class="lead" data-t="xhLead">Elige una, ajústala y copia el código en el juego.</p></div>
+    <section class="box xh-build" aria-labelledby="h-xh">
+      <div class="xh-look"><div class="xh-stage"><canvas id="xh-view" aria-hidden="true"></canvas><button type="button" class="xh-arrow" id="xh-prev" data-t-title="xhPrev" title="Mapa anterior" data-t-aria-label="xhPrev" aria-label="Mapa anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="xh-arrow" id="xh-next" data-t-title="xhNext" title="Mapa siguiente" data-t-aria-label="xhNext" aria-label="Mapa siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><b class="xh-where" id="xh-where" aria-live="polite"></b></div>
+        <div class="xh-strip" id="xh-strip" role="group" data-t-aria-label="xhBack" aria-label="Fondo"></div>
+        <div class="xh-under"><p class="fine" data-t="xhReal">Mira a tamaño real en 1080p, ampliada arriba a la derecha</p><label class="btn tac-file"><span data-t="xhOwn">Usar mi captura</span><input type="file" id="xh-own" accept="image/*"></label></div></div>
+      <div class="xh-set">
+        <div class="xh-row"><b data-t="xhColour">Color</b><div class="xh-colours" id="xh-colours" role="group" data-t-aria-label="xhColour" aria-label="Color"></div></div>
+        <label class="xh-range"><b data-t="xhLength">Longitud</b><input type="range" id="xh-length" min="0" max="20"><output id="xh-length-n"></output></label>
+        <label class="xh-range"><b data-t="xhThick">Grosor</b><input type="range" id="xh-thickness" min="1" max="8"><output id="xh-thickness-n"></output></label>
+        <label class="xh-range"><b data-t="xhGap">Hueco</b><input type="range" id="xh-gap" min="0" max="20"><output id="xh-gap-n"></output></label>
+        <div class="xh-switches"><label class="switch"><input type="checkbox" role="switch" id="xh-dot"><span><b data-t="xhDotOn">Punto</b></span></label><label class="switch"><input type="checkbox" role="switch" id="xh-out"><span><b data-t="xhOutline">Contorno</b></span></label><label class="switch"><input type="checkbox" role="switch" id="xh-tee"><span><b data-t="xhTee">Forma de T</b></span></label></div>
+        <div class="tile hit xh-code"><b data-t="xhCode">Tu código</b><output id="xh-code"></output><button type="button" class="btn primary" id="xh-copy" data-t="xhCopy">Copiar código</button></div>
+        <label class="field"><b data-t="xhPaste">Ver un código de CS2</b><input type="text" id="xh-paste" autocomplete="off" spellcheck="false" maxlength="60" placeholder="CS…"></label><p class="fine" id="xh-said" role="status"></p>
+      </div>
+    </section>
+    <section aria-labelledby="h-xh-ready"><h2 id="h-xh-ready" data-t="xhReady">Listas para copiar</h2><ul class="xh-cards" id="xh-ready"></ul></section>
+    <section class="box" aria-labelledby="h-xh-how"><h2 id="h-xh-how" data-t="xhHow">Cómo pasarla al juego</h2><p class="fine" data-t="xhHowText">En CS2, abre los ajustes, luego Juego y Crosshair/Scopes. Elige Share or Import, pega el código e impórtalo.</p></section>
+  </main>
+  <footer class="foot"><p class="links"><a href="../../es/" data-go="start" data-t="startPage">Inicio</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="#impressum" data-t="imprint">Aviso legal</a><a href="#datenschutz" data-t="privacyPolicy">Política de privacidad</a><a href="#quellen" data-t="sources">Fuentes</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Ajustes de cookies</button></p></footer>
+</div></template>
+
+<div id="about" class="page">
+  <header class="top"><a class="wm" href="../../es/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, volver al inicio">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Página"><a href="../../es/#how" data-go="start#how" data-t="navHow">Cómo funciona</a><a href="../../es/tactics/" data-go="tactics" data-t="navTac">Tácticas</a><a href="../../es/sens-converter/" data-go="sens" data-t="navSens">Conversor de sensi</a><a href="../../es/crosshairs/" data-go="crosshairs" data-t="navXhair">Miras</a><a href="../../es/who-am-i/" data-go="about" aria-current="page" data-t="navWho">Sobre mí</a><a href="../../es/#support" data-go="start#support" data-if="support" data-t="support" hidden>Apoyar</a></nav><div id="lang-7"></div></header>
+  <main class="sens who">
+    <div class="sens-head"><h1 data-t="whoTitle">Who am I?</h1><p class="lead" data-t="whoLead">¡Hola, qué bien que estés aquí! Soy Basti, y en el juego quizá me conozcas como baZo.</p></div>
+    <section><a class="who-pic" href="../../about/steam.webp" data-file="about/steam.webp" target="_blank"><img src="../../about/steam.webp" data-file="about/steam.webp" data-t-alt="whoSteam" alt="Perfil de Steam de baZo: nivel 70, jugando a Counter-Strike 2" width="974" height="359" loading="lazy"></a><div><h2 data-t="whoDoTitle">A qué me dedico</h2><p data-t="whoDo">Soy desarrollador web full stack y de software. Ahora mismo he vuelto a clase y me estoy formando como técnico informático en integración de sistemas. Nunca se deja de aprender.</p><p data-t="whoWhy">CS me acompaña desde siempre, y siempre me ha gustado usar herramientas como las de CSTilt.com. Por desgracia eran de pago, y no todo el mundo se lo puede permitir. Por eso hice las mías. Para ti son gratis.</p></div></section>
+    <section><a class="who-pic" href="../../about/faceit.webp" data-file="about/faceit.webp" target="_blank"><img src="../../about/faceit.webp" data-file="about/faceit.webp" data-t-alt="whoFaceit" alt="Estadísticas de FACEIT de baZo_cs: nivel 10 con 2339 de Elo" width="1093" height="662" loading="lazy"></a><div><h2 data-t="whoGoodTitle">Conozco los días buenos y los malos</h2><p data-t="whoGood">Estoy en FACEIT desde 2014 y ahora juego en el nivel 10 con 2339 de Elo. Conozco esas noches en las que todo sale bien. Y también esas en las que, después de la partida, te preguntas qué ha salido mal. Justo ahí quiere ayudarte CSTilt.</p></div></section>
+    <section><a class="who-pic" href="../../about/premier.webp" data-file="about/premier.webp" target="_blank"><img src="../../about/premier.webp" data-file="about/premier.webp" data-t-alt="whoPremier" alt="CS2 Premier: baZo con una puntuación de 25 003, máximo de la temporada 26 004" width="1092" height="298" loading="lazy"></a><div><h2 data-t="whoPlayTitle">De mi cuarto de niño a CS2</h2><p data-t="whoPlay">Todo empezó con CS 1.6 en mi cuarto de niño. Después llegó CS:GO, hoy es CS2, y la pasión sigue ahí. En Premier tengo ahora una puntuación de 25 003. ¡Quizá coincidamos algún día en un servidor!</p></div></section>
+    <p class="fine" data-t="whoDate">Capturas del 25 de diciembre de 2026</p>
+    <aside class="box support" data-if="support" hidden aria-labelledby="h-who-support">
+      <div><h2 id="h-who-support" data-t="supportTitle">Apoya, si te apetece</h2><p data-t="supportText">Ofrezco esta página totalmente gratis y ahora mismo pago yo el 100 % de los costes. Para que siga así y no tenga que convertirla en una versión de pago, agradezco cualquier apoyo al proyecto. Habrá más parches y actualizaciones con regularidad.</p></div>
+      <div><p class="row"><a class="btn" data-link="trade" target="_blank" rel="noopener noreferrer" data-t="supportSkin">Enviar una skin</a><a class="btn" data-link="paypal" target="_blank" rel="noopener noreferrer" data-t="supportPaypal">Con PayPal</a></p><p class="fine" data-t="supportHint">Se abre en una pestaña nueva. A cambio solo recibes mi agradecimiento.</p></div>
+    </aside>
+  </main>
+  <footer class="foot"><p class="links"><a href="../../es/" data-go="start" data-t="startPage">Inicio</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="#impressum" data-t="imprint">Aviso legal</a><a href="#datenschutz" data-t="privacyPolicy">Política de privacidad</a><a href="#quellen" data-t="sources">Fuentes</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Ajustes de cookies</button></p></footer>
+</div>
+
+<template data-page><div id="tactics" class="page" hidden>
+  <header class="top"><a class="wm" href="../../es/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, volver al inicio">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Página"><a href="../../es/#how" data-go="start#how" data-t="navHow">Cómo funciona</a><a href="../../es/tactics/" data-go="tactics" aria-current="page" data-t="navTac">Tácticas</a><a href="../../es/sens-converter/" data-go="sens" data-t="navSens">Conversor de sensi</a><a href="../../es/crosshairs/" data-go="crosshairs" data-t="navXhair">Miras</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="../../es/#support" data-go="start#support" data-if="support" data-t="support" hidden>Apoyar</a></nav><div id="lang-5"></div></header>
+  <main class="sens tac-home">
+    <div class="sens-head"><h1 data-t="tacTitle">Planea tus tácticas</h1><p class="lead" data-t="tacLead">Elige un mapa, coloca jugadores y granadas y dibuja los recorridos.</p></div>
+    <section id="tac-mine" aria-labelledby="h-tac-mine" hidden><h2 id="h-tac-mine" data-t="tacMine">Tus tácticas</h2><ul class="map-grid" id="tac-list"></ul></section>
+    <section aria-labelledby="h-tac-maps"><div class="list-head"><h2 id="h-tac-maps" data-t="tacPick">Elegir mapa</h2><label class="btn tac-file"><span data-t="tacOpenFile">Abrir archivo</span><input type="file" id="tac-file" accept=".cstac"></label></div><ul class="map-grid" id="tac-maps"></ul></section>
+  </main>
+  <footer class="foot"><p class="links"><a href="../../es/" data-go="start" data-t="startPage">Inicio</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="#impressum" data-t="imprint">Aviso legal</a><a href="#datenschutz" data-t="privacyPolicy">Política de privacidad</a><a href="#quellen" data-t="sources">Fuentes</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Ajustes de cookies</button></p></footer>
+</div></template>
+<template data-page><div id="tac" hidden>
+  <header class="top">
+    <a class="wm" href="../../es/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, volver al inicio">CS<i>T</i>ilt<small>.com</small></a>
+    <p class="tac-title"><b id="tac-map"></b><input type="text" id="tac-name" autocomplete="off" spellcheck="false" data-t-placeholder="tacName" placeholder="Nombre de la táctica" data-t-aria-label="tacName" aria-label="Nombre de la táctica"></p>
+    <div class="row"><a class="btn quiet" href="../../es/tactics/" data-go="tactics" data-t="tacAll">Todas las tácticas</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">Compartir</button>
+      <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copiar enlace</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copiar enlace"><p class="fine" data-t="tacLinkHint">El enlace contiene toda la táctica. Quien lo abra recibe su propia copia.</p></div><button type="button" class="btn" id="tac-save" data-t="tacFile">Guardar como archivo</button><button type="button" class="btn" id="tac-image" data-t="saveImage">Guardar imagen</button></div></div></div>
+  </header>
+  <div class="v-main"><div class="stage" id="tac-stage"></div>
+    <aside class="kit" id="tac-kit" data-t-aria-label="tacKit" aria-label="Jugadores y granadas">
+      <div class="seg" id="tac-seg" role="group" data-t-aria-label="tacSide" aria-label="Bando"><button type="button" data-side="t" data-t="tacT">Táctica T</button><button type="button" data-side="c" data-t="tacCT">Táctica CT</button></div>
+      <div class="kit-own" id="kit-own" role="group" data-t-aria-label="tacTeam" aria-label="Tus jugadores"></div><div class="kit-foes"><p class="fine" data-t="tacFoes">Rivales</p><div class="kit-row" id="kit-foe" role="group" data-t-aria-label="tacFoes" aria-label="Rivales"></div></div><div class="kit-nades" id="kit-nades"></div>
+      <p class="fine" id="tac-hint" data-t="tacKitHint">Arrastra al mapa, o haz clic aquí y luego en el mapa.</p>
+      <div class="kit-pick" id="tac-pick" hidden><label class="field"><b id="tac-who-label"></b><input type="text" id="tac-who" autocomplete="off" spellcheck="false"></label><button type="button" class="btn" id="tac-remove" data-t="tacRemove">Quitar</button></div>
+    </aside>
+    <div class="side" id="tac-side"><aside class="tools" id="tac-tools" data-t-aria-label="tools" aria-label="Herramientas de dibujo">
+      <div class="tl-list" role="group" data-t-aria-label="tool" aria-label="Herramienta"><button type="button" data-mode="move" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.500v15M2.500 10h15M7.500 5L10 2.500 12.500 5M7.500 15l2.500 2.500 2.500-2.500M5 7.500L2.500 10 5 12.500M15 7.500l2.500 2.500-2.500 2.500"/></svg><span data-t="tacMove">Mover</span><kbd>V</kbd></button><button type="button" data-mode="pen" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17l1-4L14 3l3 3L7 16z"/></svg><span data-t="pen">Lápiz</span><kbd>P</kbd></button><button type="button" data-mode="arrow" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17L16 4M8 4h8v8"/></svg><span data-t="arrow">Flecha</span><kbd>A</kbd></button><button type="button" data-mode="area" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="10" rx="7.5" ry="5.5"/></svg><span data-t="area">Zona</span><kbd>O</kbd></button><button type="button" data-mode="text" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5V3h12v2M10 3v14M7.500 17h5"/></svg><span data-t="text">Texto</span><kbd>T</kbd></button><button type="button" data-mode="erase" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 17l-4-4 9-9 5 5-8 8zM8 8l5 5M7 17h10"/></svg><span data-t="eraser">Borrador</span><kbd>E</kbd></button></div>
+      <div class="tl-colors" role="group" data-t-aria-label="colour" aria-label="Color" id="tac-colors"></div>
+      <div class="tl-list"><button type="button" id="tac-undo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4L3 8l4 4M3 8h9a4.5 4.5 0 010 9H8"/></svg><span data-t="undo">Deshacer</span></button><button type="button" id="tac-redo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 4l4 4-4 4M17 8H8a4.5 4.5 0 000 9h4"/></svg><span data-t="redo">Rehacer</span></button><button type="button" id="tac-clear"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M8 5V3h4v2M5 5l1 12h8l1-12"/></svg><span data-t="tacClear">Borrar dibujos</span></button></div>
+    </aside></div></div>
+  <div class="tac-dock">
+    <div class="tac-line"><button type="button" class="play" id="tac-play"></button><ol id="tac-steps"></ol><button type="button" class="tac-add" id="tac-add" data-t-title="tacAddStep" title="Añadir paso" data-t-aria-label="tacAddStep" aria-label="Añadir paso"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button></div>
+    <div class="tac-line"><input type="text" id="tac-title" autocomplete="off" data-t-placeholder="tacStepName" placeholder="Nombre del paso" data-t-aria-label="tacStepName" aria-label="Nombre del paso"><input type="text" id="tac-note" autocomplete="off" data-t-placeholder="tacNote" placeholder="Nota, por ejemplo la llamada o el momento" data-t-aria-label="tacNote" aria-label="Nota, por ejemplo la llamada o el momento"><button type="button" class="tac-add" id="tac-del" data-t-title="tacDelStep" title="Eliminar paso" data-t-aria-label="tacDelStep" aria-label="Eliminar paso"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M8 5V3h4v2M5 5l1 12h8l1-12"/></svg></button></div>
+  </div>
+</div></template>
+<template data-page><div id="viewer" hidden>
+  <header class="top">
+    <a class="wm" href="../../es/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, volver al inicio">CS<i>T</i>ilt<small>.com</small></a>
+    <p class="match"><b id="v-map"></b> <span id="v-teams"></span></p>
+    <p class="note" id="v-note" hidden></p>
+    <div class="row"><div id="lang-2"></div><div class="menu"><button type="button" class="btn quiet" id="settings" aria-expanded="false" aria-controls="settings-panel" data-t="settings">Ajustes</button>
+      <div class="panel" id="settings-panel" hidden>
+        <label class="switch"><input type="checkbox" role="switch" id="opt-names" checked><span><b data-t="optNames">Mostrar nombres</b><small data-t="optNamesHint">Si lo desactivas, el mapa muestra números y la lista de jugadores indica quién es quién. Tecla: N</small></span></label>
+        <label class="switch"><input type="checkbox" role="switch" id="opt-shots" checked><span><b data-t="optShots">Mostrar disparos</b><small data-t="optShotsHint">Cada bala con su dirección.</small></span></label>
+        <label class="switch"><input type="checkbox" role="switch" id="opt-throws" checked><span><b data-t="optThrows">Mostrar trayectorias</b><small data-t="optThrowsHint">Quién lanza la granada, cómo vuela y dónde cae.</small></span></label>
+        <label class="switch"><input type="checkbox" role="switch" id="opt-feed" checked><span><b data-t="optFeed">Mostrar bajas</b><small data-t="optFeedHint">Tiempo restante, tirador, arma y víctima.</small></span></label>
+        <label class="switch"><input type="checkbox" role="switch" id="opt-draw" checked><span><b data-t="optDraw">Mostrar dibujos</b><small data-t="optDrawHint">Los oculta sin borrar nada.</small></span></label>
+        <label class="field"><b data-t="youAre">Tú eres</b><select id="opt-me"></select><small data-t="youAreHint">Pulsa B para ocultar al equipo rival y otra vez para ocultar el tuyo. Con dos pulsaciones más vuelven en el mismo orden.</small></label>
+        <p class="links"><a href="../../es/#support" data-go="start#support" data-if="support" data-t="support" hidden>Apoyar</a><a href="../../es/who-am-i/" data-go="about" data-t="navWho">Sobre mí</a><a href="#impressum" data-t="imprint">Aviso legal</a><a href="#datenschutz" data-t="privacyPolicy">Política de privacidad</a></p>
+      </div></div><button type="button" class="btn quiet" id="export" data-t="export">Exportar</button><a class="btn quiet" href="../../es/" data-go="start" data-t="anotherDemo">Otra demo</a></div>
+  </header>
+  <div id="v-tilt"></div>
+  <div class="v-main"><div class="stage" id="v-stage"></div><aside class="roster" id="legend" data-t-aria-label="players" aria-label="Jugadores y armas"></aside><div class="side" id="side"><button type="button" class="btn draw" id="draw" aria-pressed="false" aria-controls="tools" data-t-title="drawTitle" title="Dibujar en el mapa (D)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17l1-4L14 3l3 3L7 16z"/></svg><span data-t="draw">Dibujar</span></button><aside class="tools" id="tools" data-t-aria-label="tools" aria-label="Herramientas de dibujo" hidden>
+      <div class="tl-list" role="group" data-t-aria-label="tool" aria-label="Herramienta">
+        <button type="button" data-tool="pen" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17l1-4L14 3l3 3L7 16z"/></svg><span data-t="pen">Lápiz</span><kbd>P</kbd></button>
+        <button type="button" data-tool="arrow" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17L16 4M8 4h8v8"/></svg><span data-t="arrow">Flecha</span><kbd>A</kbd></button>
+        <button type="button" data-tool="area" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="10" rx="7.5" ry="5.5"/></svg><span data-t="area">Zona</span><kbd>O</kbd></button>
+        <button type="button" data-tool="text" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5V3h12v2M10 3v14M7.5 17h5"/></svg><span data-t="text">Texto</span><kbd>T</kbd></button>
+        <button type="button" data-tool="erase" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 17l-4-4 9-9 5 5-8 8zM8 8l5 5M7 17h10"/></svg><span data-t="eraser">Borrador</span><kbd>E</kbd></button>
+      </div>
+      <div class="tl-colors" role="group" data-t-aria-label="colour" aria-label="Color" id="colors"></div>
+      <div class="tl-span" role="group" data-t-aria-label="stay" aria-label="Cuánto tiempo se ven los dibujos nuevos"><button type="button" data-span="round" aria-pressed="true" data-t-title="wholeRoundHint" title="Visible durante toda la ronda" data-t="wholeRound">Toda la ronda</button><button type="button" data-span="moment" aria-pressed="false" data-t-title="sixSecondsHint" title="Aparece en este momento y desaparece a los 6 segundos" data-t="sixSeconds">6 segundos</button></div>
+      <div class="tl-list">
+        <button type="button" id="b-undo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4L3 8l4 4M3 8h9a4.5 4.5 0 010 9H8"/></svg><span data-t="undo">Deshacer</span></button>
+        <button type="button" id="b-redo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 4l4 4-4 4M17 8H8a4.5 4.5 0 000 9h4"/></svg><span data-t="redo">Rehacer</span></button>
+        <button type="button" id="b-next"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l8 6-8 6zM15 4v12"/></svg><span data-t="nextDrawing">Siguiente dibujo</span></button>
+        <button type="button" id="b-image"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9M6 8.5l4 4 4-4M3 16h14"/></svg><span data-t="saveImage">Guardar imagen</span></button>
+        <button type="button" id="b-clear"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M8 5V3h4v2M5 5l1 12h8l1-12"/></svg><span data-t="clearRound">Limpiar ronda</span></button>
+      </div>
+    </aside><ol class="feed" id="feed" data-t-aria-label="killfeed" aria-label="Registro de bajas"></ol></div></div>
+  <div id="v-bar"></div>
+</div></template>
+<script>document.querySelectorAll('template[data-page]').forEach(function(t){t.replaceWith(t.content)})</script>
+<p class="toast" id="toast" role="status" hidden></p>
+</body>
+</html>

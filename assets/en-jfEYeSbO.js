@@ -64,4 +64,4 @@ ${t.trade||t.paypal?`
 <p>If you load your own screenshot, it stays in your browser.</p>
 
 <h2>Names</h2>
-<p>The names of the games and teams belong to their owners. CSTilt.com is independent and not affiliated with them.</p>`;export{t as imprint,n as privacy,r as sources};
+<p>The names of the games and teams belong to their owners. The pictures on the “About me” page are screenshots of my own profiles on Steam, FACEIT and in CS2. CSTilt.com is independent and not affiliated with them.</p>`;export{t as imprint,n as privacy,r as sources};

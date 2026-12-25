@@ -64,4 +64,4 @@ ${e.trade||e.paypal?`
 <p>Lädst du einen eigenen Screenshot, bleibt er in deinem Browser.</p>
 
 <h2>Namen</h2>
-<p>Die Namen der Spiele und Teams gehören ihren Inhabern. CSTilt.com ist unabhängig und nicht mit ihnen verbunden.</p>`;export{e as imprint,t as privacy,n as sources};
+<p>Die Namen der Spiele und Teams gehören ihren Inhabern. Die Bilder auf der Seite „Über mich“ sind Screenshots meiner eigenen Profile bei Steam, FACEIT und in CS2. CSTilt.com ist unabhängig und nicht mit ihnen verbunden.</p>`;export{e as imprint,t as privacy,n as sources};
