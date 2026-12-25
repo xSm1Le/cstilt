@@ -12,7 +12,7 @@ var e=()=>`
 <p>CSTilt.com nutzt freie Bausteine anderer. Ihre Lizenzen stehen in der <a href="./licenses.txt" target="_blank">Lizenzübersicht</a>.</p>
 <p>Fragen, Fehler oder Ideen? Schreib gern eine E-Mail.</p>`,t=e=>`
 <h1>Datenschutzerklärung</h1>
-<p class="lead">Kurz gesagt: Deine Demos verlassen dein Gerät nicht. ${e.analytics?`Besucher zähle ich nur, wenn du zustimmst.`:`Die Seite setzt keine Cookies und zählt keine Besucher.`}</p>
+<p class="lead">Kurz gesagt: Deine Demos verlassen dein Gerät nicht. ${e.analytics?`Besucher zähle ich nur, wenn du zustimmst.`:e.counter?`Die Seite setzt keine Cookies. Besuche zähle ich, ohne zu speichern, wer du bist.`:`Die Seite setzt keine Cookies und zählt keine Besucher.`}</p>
 
 <h2>Verantwortlicher</h2>
 <p>Bastian Meese, Goethestraße 25, 26757 Borkum, Deutschland<br>E-Mail: <a href="mailto:Bastian.Meese@web.de">Bastian.Meese@web.de</a></p>
@@ -33,11 +33,19 @@ ${e.share.url?`
 <p>Verletzt eine geteilte Taktik deine Rechte oder steht etwas Beleidigendes darin? Schick mir den Link per E-Mail, dann lösche ich sie.</p>`:``}
 
 <h2>Einstellungen in deinem Browser</h2>
-<p>Die Seite merkt sich im lokalen Speicher deines Browsers: Sprache, Anzeige von Namen, Schüssen und Flugbahnen, deinen ausgewählten Spielernamen, die Seite und die Spielernamen aus deinen Taktiken, deinen Namen für Gruppen${e.analytics?` und deine Entscheidung zu Cookies`:``}. Diese Angaben bleiben auf deinem Gerät, nur deinen Namen für Gruppen sehen die anderen, solange du in einer bist. Sie sind nötig, damit die Seite so funktioniert, wie du sie eingestellt hast (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst sie jederzeit über deinen Browser löschen.</p>
+<p>Die Seite merkt sich im lokalen Speicher deines Browsers: Sprache, Anzeige von Namen, Schüssen und Flugbahnen, deinen ausgewählten Spielernamen, die Seite und die Spielernamen aus deinen Taktiken, deinen Namen für Gruppen${e.analytics?` und deine Entscheidung zu Cookies`:``}${e.counter?` und ob du die Zählung der Besuche ausgeschaltet hast`:``}. Diese Angaben bleiben auf deinem Gerät, nur deinen Namen für Gruppen sehen die anderen, solange du in einer bist. Sie sind nötig, damit die Seite so funktioniert, wie du sie eingestellt hast (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst sie jederzeit über deinen Browser löschen.</p>
 
 <h2>Hosting</h2>
 <p>Die Seite liegt bei GitHub Pages, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf überträgt dein Browser technisch notwendige Daten, vor allem deine IP-Adresse. GitHub speichert die IP-Adressen von Besuchern aus Sicherheitsgründen. Auf diese Protokolle habe ich keinen Zugriff.</p>
 <p>Rechtsgrundlage ist mein berechtigtes Interesse, die Seite sicher und zuverlässig bereitzustellen (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA stützt sich auf das EU-US Data Privacy Framework, nach dem GitHub zertifiziert ist. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>
+${e.counter?`
+<h2>Besuche zählen mit GoatCounter</h2>
+<p>Ich möchte wissen, wie viele Menschen CSTilt.com nutzen und woher sie kommen. Dafür verwende ich GoatCounter, einen Dienst von Martin Tournoij in Irland. Die Server stehen bei der Hetzner Online GmbH in Deutschland und Finnland. <strong>Es wird kein Cookie gesetzt.</strong></p>
+<p>Öffnest du eine Seite, schickt dein Browser an GoatCounter: welche Seite es ist, die Website, von der du kommst, und wenn der Link eine Kennung enthält (zum Beispiel <span class="nb">?ref=discord</span>), auch diese. Öffnest du eine Demo, wird nur gezählt, dass es passiert ist. Der Inhalt der Demo, Spielernamen, Zeichnungen und Links zu Taktiken gehören nicht dazu. Wie bei jeder Verbindung sieht der Server außerdem deine IP-Adresse und die Kennung deines Browsers.</p>
+<p>Daraus bestimmt GoatCounter Browser, Betriebssystem und Land, in den USA, Russland und China auch die Region. Gespeichert werden nur Summen, zum Beispiel „40 Besuche mit Firefox an diesem Tag“. Damit ein Besuch nicht mehrfach zählt, hält der Server IP-Adresse und Browser-Kennung bis zu 8 Stunden im Arbeitsspeicher. Dauerhaft gespeichert werden sie laut GoatCounter nicht.</p>
+<p>Rechtsgrundlage ist mein berechtigtes Interesse zu sehen, ob und wie die Seite genutzt wird (Art. 6 Abs. 1 lit. f DSGVO). Mehr dazu in der <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GoatCounter</a> (Englisch).</p>
+<p><strong>Du möchtest nicht gezählt werden?</strong> Dann schalte die Zählung hier aus. Das gilt für diesen Browser, bis du sie wieder einschaltest oder seine Daten löschst. Sendet dein Browser das Signal „Global Privacy Control“, zähle ich dich ohnehin nicht.</p>
+<p class="row count"><button type="button" class="btn" data-nocount data-off="Zählung ausschalten" data-on="Zählung wieder einschalten"></button> <span class="fine" role="status" data-nocount-now data-on="Deine Besuche werden gezählt." data-off="In diesem Browser wird nichts gezählt." data-signal="Dein Browser sendet „Global Privacy Control“, deshalb wird hier nichts gezählt."></span></p>`:``}
 ${e.analytics?`
 <h2>Besucher zählen mit Google Analytics</h2>
 <p>Ich möchte wissen, wie viele Menschen CSTilt.com nutzen. Dafür verwende ich Google Analytics 4 der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. <strong>Das passiert nur, wenn du zustimmst.</strong> Vorher wird nichts von Google geladen und kein Cookie gesetzt.</p>

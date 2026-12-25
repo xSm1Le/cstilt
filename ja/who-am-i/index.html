@@ -36,8 +36,8 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','pl','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <script type="module" crossorigin src="../../assets/index-CE1f0G_Y.js"></script>
-  <link rel="stylesheet" crossorigin href="../../assets/index-BaTk4VEn.css">
+  <script type="module" crossorigin src="../../assets/index-BqVLYOjD.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/index-CZWdB8uZ.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"Who am I? CSTiltの開発者について","url":"https://cstilt.com/ja/who-am-i/","description":"Bastiです。ゲームではbaZoという名前で、1.6の頃からCSを遊んでいます。CSTilt.comを作った開発者です。サイトが無料の理由と、ふだんの活動を紹介します。","inLanguage":"ja"}</script>
 </head>
 <body>
@@ -152,6 +152,7 @@
         <li data-t="privacy3">CSTilt.comはSteam IDを保存しません。プレイヤー名は保存し、書き出したファイルにも含まれます。</li>
         <li data-t="privacy4">ほかのウェブサイトと同じく、アクセス時にホスティング側からIPアドレスが見えます。</li>
         <li data-if="analytics" data-t="privacy5" hidden>訪問数は同意した場合だけ数えます。デモ、名前、書き込みが含まれることはありません。</li>
+        <li data-if="counter" data-t="privacy6" hidden>訪問数はCookieを使わずに数えます。デモ、名前、書き込みが含まれることはありません。</li>
       </ul>
     </section>
   </main>

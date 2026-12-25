@@ -12,7 +12,7 @@ var e=`<p class="fine">This is a translation. The German version is the binding 
 <p>CSTilt.com uses open source work by others. Their licenses are in the <a href="./licenses.txt" target="_blank">license overview</a>.</p>
 <p>Questions, bugs or ideas? Send me an email.</p>${e}`,n=t=>`
 <h1>Privacy policy</h1>
-<p class="lead">In short: your demos never leave your device. ${t.analytics?`Visitors are only counted if you agree.`:`This site sets no cookies and does not count visitors.`}</p>
+<p class="lead">In short: your demos never leave your device. ${t.analytics?`Visitors are only counted if you agree.`:t.counter?`This site sets no cookies. I count visits without storing who you are.`:`This site sets no cookies and does not count visitors.`}</p>
 
 <h2>Who is responsible</h2>
 <p>Bastian Meese, Goethestraße 25, 26757 Borkum, Germany<br>Email: <a href="mailto:Bastian.Meese@web.de">Bastian.Meese@web.de</a></p>
@@ -33,11 +33,19 @@ ${t.share.url?`
 <p>Does a shared tactic violate your rights or contain something offensive? Send me the link by email and I will delete it.</p>`:``}
 
 <h2>Settings in your browser</h2>
-<p>The site keeps the following in your browser’s local storage: language, whether names, shots and grenade paths are shown, the player name you selected, the side and player names from your tactics, your name for groups${t.analytics?` and your decision about cookies`:``}. This stays on your device, except that the others see your name for groups while you are in one. It is needed for the site to work the way you set it up (§ 25 (2) no. 2 TDDDG). You can delete it in your browser at any time.</p>
+<p>The site keeps the following in your browser’s local storage: language, whether names, shots and grenade paths are shown, the player name you selected, the side and player names from your tactics, your name for groups${t.analytics?` and your decision about cookies`:``}${t.counter?` and whether you turned off visit counting`:``}. This stays on your device, except that the others see your name for groups while you are in one. It is needed for the site to work the way you set it up (§ 25 (2) no. 2 TDDDG). You can delete it in your browser at any time.</p>
 
 <h2>Hosting</h2>
 <p>The site is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit, your browser sends technically necessary data, above all your IP address. GitHub stores visitors’ IP addresses for security purposes. I have no access to these logs.</p>
 <p>The legal basis is my legitimate interest in providing the site securely and reliably (Art. 6 (1) (f) GDPR). The transfer to the USA is based on the EU-US Data Privacy Framework, under which GitHub is certified. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub privacy statement</a>.</p>
+${t.counter?`
+<h2>Counting visits with GoatCounter</h2>
+<p>I would like to know how many people use CSTilt.com and where they come from. For this I use GoatCounter, a service run by Martin Tournoij in Ireland. The servers are at Hetzner Online GmbH in Germany and Finland. <strong>No cookie is set.</strong></p>
+<p>When you open a page, your browser tells GoatCounter which page it is, the website you came from and, if the link contains a tag (for example <span class="nb">?ref=discord</span>), that tag. When you open a demo, only the fact that it happened is counted. The content of the demo, player names, drawings and links to tactics are not included. As with any connection, the server also sees your IP address and your browser’s identification.</p>
+<p>From this GoatCounter determines the browser, operating system and country, in the USA, Russia and China also the region. Only totals are stored, for example “40 visits with Firefox on this day”. So that a visit is not counted several times, the server keeps the IP address and browser identification in memory for up to 8 hours. According to GoatCounter they are not stored permanently.</p>
+<p>The legal basis is my legitimate interest in seeing whether and how the site is used (Art. 6 (1) (f) GDPR). See the <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">GoatCounter privacy policy</a>.</p>
+<p><strong>You do not want to be counted?</strong> Turn off counting here. This applies to this browser until you turn it on again or delete its data. If your browser sends the “Global Privacy Control” signal, I do not count you anyway.</p>
+<p class="row count"><button type="button" class="btn" data-nocount data-off="Turn off counting" data-on="Turn counting on again"></button> <span class="fine" role="status" data-nocount-now data-on="Your visits are counted." data-off="Nothing is counted in this browser." data-signal="Your browser sends “Global Privacy Control”, so nothing is counted here."></span></p>`:``}
 ${t.analytics?`
 <h2>Counting visitors with Google Analytics</h2>
 <p>I would like to know how many people use CSTilt.com. For this I use Google Analytics 4 by Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. <strong>This only happens if you agree.</strong> Before that, nothing is loaded from Google and no cookie is set.</p>
