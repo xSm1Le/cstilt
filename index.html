@@ -1,14 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="./">
 <head>
 <meta charset="utf-8">
-<title>CSTilt.com: More for your CS2 team</title>
-<meta name="claude:search" content="Landing page and viewer of CSTilt.com. You drop a CS2 demo on the page, the browser converts it locally, and every round plays as a 2D replay on a calm grey radar map. Includes a playable sample round, a round bar and a local match list. Demo viewer, replay viewer, radar, Counter-Strike.">
-<meta name="description" content="Watch CS2 demos in 2D, plan tactics on 16 maps and convert your sensitivity. Free, in your browser, no account, no upload.">
+<title>CS2 demos in 2D, tactics and sens converter | CSTilt.com</title>
+<meta name="description" content="Watch CS2 demos in 2D, plan tactics on 16 maps, convert your sensitivity and copy crosshairs. Free, in your browser, no account, no upload.">
 <link rel="canonical" href="https://cstilt.com/">
+<link rel="alternate" hreflang="en" href="https://cstilt.com/">
+<link rel="alternate" hreflang="tr" href="https://cstilt.com/tr/">
+<link rel="alternate" hreflang="es" href="https://cstilt.com/es/">
+<link rel="alternate" hreflang="de" href="https://cstilt.com/de/">
+<link rel="alternate" hreflang="fr" href="https://cstilt.com/fr/">
+<link rel="alternate" hreflang="ja" href="https://cstilt.com/ja/">
+<link rel="alternate" hreflang="pt-BR" href="https://cstilt.com/pt/">
+<link rel="alternate" hreflang="it" href="https://cstilt.com/it/">
+<link rel="alternate" hreflang="ru" href="https://cstilt.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://cstilt.com/">
 <!-- Vorschau, wenn jemand den Link in Discord, WhatsApp, X usw. teilt. Neues Bild immer unter neuem Namen ablegen, sonst zeigen die Dienste noch lange das alte. -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cstilt.com/">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="CSTilt.com">
 <meta property="og:title" content="More for your CS2 team">
 <meta property="og:description" content="Watch CS2 demos in 2D, plan tactics together and convert your sensitivity. Free, in your browser, no account.">
@@ -22,17 +32,18 @@
 <meta name="theme-color" content="#0F1114">
 <script>
 // Andere Sprache als Englisch: Seite erst zeigen, wenn die Texte da sind (gleiche Regel wie preferred() in src/i18n)
-(function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],w=[s].concat(navigator.languages||[]),d=document.documentElement;for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
+(function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230F1114' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23FF3B41' d='M5 8l21-3 1 6-7 1 2 14-6 1-2-14-8 1z'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-D2xrzZe2.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B8E__Yoq.css">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <script type="module" crossorigin src="./assets/index-CY3QZZJr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CG10_clu.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"CS2 demos in 2D, tactics and sens converter","url":"https://cstilt.com/","description":"Watch CS2 demos in 2D, plan tactics on 16 maps, convert your sensitivity and copy crosshairs. Free, in your browser, no account, no upload.","applicationCategory":"GameApplication","operatingSystem":"Any","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
 </head>
 <body>
 <div id="start">
   <header class="top">
-    <a class="wm" href="#start" data-t-aria-label="home" aria-label="CSTilt.com, home">CS<i>T</i>ilt<small>.com</small></a>
-    <nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" data-t="navTac">Tactics</a><a href="#sens" data-t="navSens">Sens converter</a><a href="#crosshairs" data-t="navXhair">Crosshairs</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav>
+    <a class="wm" href="./" data-go="start" data-t-aria-label="home" aria-label="CSTilt.com, home">CS<i>T</i>ilt<small>.com</small></a>
+    <nav data-t-aria-label="page" aria-label="Page"><a href="./#how" data-go="start#how" data-t="navHow">How it works</a><a href="./tactics/" data-go="tactics" data-t="navTac">Tactics</a><a href="./sens-converter/" data-go="sens" data-t="navSens">Sens converter</a><a href="./crosshairs/" data-go="crosshairs" data-t="navXhair">Crosshairs</a><a href="./#support" data-go="start#support" data-if="support" data-t="support" hidden>Support</a></nav>
     <div id="lang-1"></div>
   </header>
 
@@ -79,8 +90,8 @@
       <h2 id="h-more" data-t="moreTitle">What you can do here</h2>
       <div class="more-cards">
         <a class="more-card" href="#match-sample"><canvas id="more-demo" aria-hidden="true"></canvas><span class="more-text"><b data-t="homeDemo">Watch demos in 2D</b><span data-t="homeDemoText">Every round from above, with shots, grenades and kill feed. Pause, draw and share.</span><span class="btn" data-t="homeDemoBtn">See the sample match</span></span></a>
-        <a class="more-card" href="#tactics"><canvas id="more-map" aria-hidden="true"></canvas><span class="more-text"><b data-t="tacTitle">Plan your tactics</b><span data-t="homeTacText">Pick T or CT, enter your players, place smokes and send your team the link.</span><span class="btn" data-t="tacPick">Pick a map</span></span></a>
-        <a class="more-card" href="#sens"><span class="more-sens" aria-hidden="true"><span><small>Counter-Strike 2</small><b>1.2</b></span><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg><span><small>Valorant</small><b>0.377</b></span></span><span class="more-text"><b data-t="sensTitle">Sensitivity converter</b><span data-t="homeSensText">Keep your aim when you switch to another shooter, and see how you compare with CS2 pros.</span><span class="btn" data-t="homeSensBtn">Convert</span></span></a>
+        <a class="more-card" href="./tactics/" data-go="tactics"><canvas id="more-map" aria-hidden="true"></canvas><span class="more-text"><b data-t="tacTitle">Plan your tactics</b><span data-t="homeTacText">Pick T or CT, enter your players, place smokes and send your team the link.</span><span class="btn" data-t="tacPick">Pick a map</span></span></a>
+        <a class="more-card" href="./sens-converter/" data-go="sens"><span class="more-sens" aria-hidden="true"><span><small>Counter-Strike 2</small><b>1.2</b></span><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg><span><small>Valorant</small><b>0.377</b></span></span><span class="more-text"><b data-t="sensTitle">Sensitivity converter</b><span data-t="homeSensText">Keep your aim when you switch to another shooter, and see how you compare with CS2 pros.</span><span class="btn" data-t="homeSensBtn">Convert</span></span></a>
       </div>
     </section>
 
@@ -145,17 +156,17 @@
   </main>
 
   <footer class="foot"><p data-t="footer">CSTilt.com is an independent project and is not affiliated with Valve or FACEIT.</p>
-    <p class="links"><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button><a href="#support" data-if="support" data-t="support" hidden>Support</a></p></footer>
+    <p class="links"><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button><a href="./#support" data-go="start#support" data-if="support" data-t="support" hidden>Support</a></p></footer>
 </div>
 
-<div id="paper" hidden>
-  <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><div id="lang-3"></div></header>
+<template data-page><div id="paper" hidden>
+  <header class="top"><a class="wm" href="./" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><div id="lang-3"></div></header>
   <main class="paper" id="paper-text"></main>
-  <footer class="foot"><p class="links"><a href="#start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
-</div>
+  <footer class="foot"><p class="links"><a href="./" data-go="start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
+</div></template>
 
-<div id="sens-page" hidden>
-  <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" data-t="navTac">Tactics</a><a href="#sens" aria-current="page" data-t="navSens">Sens converter</a><a href="#crosshairs" data-t="navXhair">Crosshairs</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-4"></div></header>
+<template data-page><div id="sens-page" hidden>
+  <header class="top"><a class="wm" href="./" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="./#how" data-go="start#how" data-t="navHow">How it works</a><a href="./tactics/" data-go="tactics" data-t="navTac">Tactics</a><a href="./sens-converter/" data-go="sens" aria-current="page" data-t="navSens">Sens converter</a><a href="./crosshairs/" data-go="crosshairs" data-t="navXhair">Crosshairs</a><a href="./#support" data-go="start#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-4"></div></header>
   <main class="sens">
     <div class="sens-head"><h1 id="h-sens" data-t="sensTitle">Sensitivity converter</h1><p class="lead" data-t="sensLead">Pick your game and the one you are switching to.</p></div>
     <section class="box conv" aria-labelledby="h-sens">
@@ -213,13 +224,18 @@
         <button type="button" class="btn" id="pros-more"></button>
       </section>
     </div>
-    <p class="sens-back"><a href="#start" data-t="sensBack">Watch your CS2 matches in 2D</a></p>
+    <section class="box help" aria-labelledby="h-help">
+      <div><h2 id="h-help" data-t="helpTitle">How the conversion works</h2><p data-t="helpText">Every game turns you by a fixed angle for each mouse step. At sensitivity 1 that is 0.022° in CS2 and 0.07° in Valorant. So you divide your CS2 sens by 3.18 to get your Valorant sens. A full turn then takes the same mouse distance in both games.</p>
+        <table id="help-table"><thead><tr><th scope="col">CS2</th><th scope="col">Valorant</th><th scope="col" data-t="helpTurn">Full turn at 800 DPI</th></tr></thead><tbody><tr><td>0.8</td><td>0.251</td><td>65 cm</td></tr><tr><td>1</td><td>0.314</td><td>52 cm</td></tr><tr><td>1.2</td><td>0.377</td><td>43 cm</td></tr><tr><td>1.5</td><td>0.471</td><td>35 cm</td></tr><tr><td>2</td><td>0.629</td><td>26 cm</td></tr><tr><td>2.5</td><td>0.786</td><td>21 cm</td></tr></tbody></table></div>
+      <dl><dt data-t="helpQ1">Does the resolution matter?</dt><dd data-t="helpA1">Not for the turn. In 4:3 stretched, though, the picture moves faster sideways. The switch for resolution and field of view takes that into account.</dd><dt data-t="helpQ2">Do I need to change my DPI?</dt><dd data-t="helpA2">No. If you keep the same DPI in both games, only the sensitivity changes.</dd><dt data-t="helpQ3">What is eDPI?</dt><dd data-t="helpA3">DPI times sensitivity. It lets you compare players of the same game, even if their mice are set differently.</dd></dl>
+    </section>
+    <p class="sens-back"><a href="./" data-go="start" data-t="sensBack">Watch your CS2 matches in 2D</a></p>
   </main>
-  <footer class="foot"><p class="links"><a href="#start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
-</div>
+  <footer class="foot"><p class="links"><a href="./" data-go="start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
+</div></template>
 
-<div id="xhair-page" class="page" hidden>
-  <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" data-t="navTac">Tactics</a><a href="#sens" data-t="navSens">Sens converter</a><a href="#crosshairs" aria-current="page" data-t="navXhair">Crosshairs</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-6"></div></header>
+<template data-page><div id="xhair-page" class="page" hidden>
+  <header class="top"><a class="wm" href="./" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="./#how" data-go="start#how" data-t="navHow">How it works</a><a href="./tactics/" data-go="tactics" data-t="navTac">Tactics</a><a href="./sens-converter/" data-go="sens" data-t="navSens">Sens converter</a><a href="./crosshairs/" data-go="crosshairs" aria-current="page" data-t="navXhair">Crosshairs</a><a href="./#support" data-go="start#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-6"></div></header>
   <main class="sens xh">
     <div class="sens-head"><h1 id="h-xh" data-t="xhTitle">Crosshairs for CS2</h1><p class="lead" data-t="xhLead">Pick one, adjust it and copy the code into the game.</p></div>
     <section class="box xh-build" aria-labelledby="h-xh">
@@ -239,23 +255,23 @@
     <section aria-labelledby="h-xh-ready"><h2 id="h-xh-ready" data-t="xhReady">Ready to use</h2><ul class="xh-cards" id="xh-ready"></ul></section>
     <section class="box" aria-labelledby="h-xh-how"><h2 id="h-xh-how" data-t="xhHow">Into the game</h2><p class="fine" data-t="xhHowText">In CS2, open the settings, go to Game, then Crosshair/Scopes. Choose Share or Import, paste the code and import it.</p></section>
   </main>
-  <footer class="foot"><p class="links"><a href="#start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
-</div>
+  <footer class="foot"><p class="links"><a href="./" data-go="start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
+</div></template>
 
-<div id="tactics" class="page" hidden>
-  <header class="top"><a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="#how" data-t="navHow">How it works</a><a href="#tactics" aria-current="page" data-t="navTac">Tactics</a><a href="#sens" data-t="navSens">Sens converter</a><a href="#crosshairs" data-t="navXhair">Crosshairs</a><a href="#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-5"></div></header>
+<template data-page><div id="tactics" class="page" hidden>
+  <header class="top"><a class="wm" href="./" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="Page"><a href="./#how" data-go="start#how" data-t="navHow">How it works</a><a href="./tactics/" data-go="tactics" aria-current="page" data-t="navTac">Tactics</a><a href="./sens-converter/" data-go="sens" data-t="navSens">Sens converter</a><a href="./crosshairs/" data-go="crosshairs" data-t="navXhair">Crosshairs</a><a href="./#support" data-go="start#support" data-if="support" data-t="support" hidden>Support</a></nav><div id="lang-5"></div></header>
   <main class="sens tac-home">
     <div class="sens-head"><h1 data-t="tacTitle">Plan your tactics</h1><p class="lead" data-t="tacLead">Pick a map, place players and grenades and draw the paths.</p></div>
     <section id="tac-mine" aria-labelledby="h-tac-mine" hidden><h2 id="h-tac-mine" data-t="tacMine">Your tactics</h2><ul class="map-grid" id="tac-list"></ul></section>
     <section aria-labelledby="h-tac-maps"><div class="list-head"><h2 id="h-tac-maps" data-t="tacPick">Pick a map</h2><label class="btn tac-file"><span data-t="tacOpenFile">Open file</span><input type="file" id="tac-file" accept=".cstac"></label></div><ul class="map-grid" id="tac-maps"></ul></section>
   </main>
-  <footer class="foot"><p class="links"><a href="#start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
-</div>
-<div id="tac" hidden>
+  <footer class="foot"><p class="links"><a href="./" data-go="start" data-t="startPage">Home</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a><a href="#quellen" data-t="sources">Sources</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie settings</button></p></footer>
+</div></template>
+<template data-page><div id="tac" hidden>
   <header class="top">
-    <a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a>
+    <a class="wm" href="./" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a>
     <p class="tac-title"><b id="tac-map"></b><input type="text" id="tac-name" autocomplete="off" spellcheck="false" data-t-placeholder="tacName" placeholder="Name of the tactic" data-t-aria-label="tacName" aria-label="Name of the tactic"></p>
-    <div class="row"><a class="btn quiet" href="#tactics" data-t="tacAll">All tactics</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">Share</button>
+    <div class="row"><a class="btn quiet" href="./tactics/" data-go="tactics" data-t="tacAll">All tactics</a><div class="menu"><button type="button" class="btn primary" id="tac-share" aria-expanded="false" aria-controls="tac-panel" data-t="tacShare">Share</button>
       <div class="panel" id="tac-panel" hidden><div><button type="button" class="btn primary" id="tac-link" data-t="tacLink">Copy link</button><input type="text" id="tac-url" readonly hidden data-t-aria-label="tacLink" aria-label="Copy link"><p class="fine" data-t="tacLinkHint">The link contains the whole tactic. Whoever opens it gets their own copy.</p></div><button type="button" class="btn" id="tac-save" data-t="tacFile">Save as file</button><button type="button" class="btn" id="tac-image" data-t="saveImage">Save image</button></div></div></div>
   </header>
   <div class="v-main"><div class="stage" id="tac-stage"></div>
@@ -274,10 +290,10 @@
     <div class="tac-line"><button type="button" class="play" id="tac-play"></button><ol id="tac-steps"></ol><button type="button" class="tac-add" id="tac-add" data-t-title="tacAddStep" title="Add step" data-t-aria-label="tacAddStep" aria-label="Add step"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button></div>
     <div class="tac-line"><input type="text" id="tac-title" autocomplete="off" data-t-placeholder="tacStepName" placeholder="Name of this step" data-t-aria-label="tacStepName" aria-label="Name of this step"><input type="text" id="tac-note" autocomplete="off" data-t-placeholder="tacNote" placeholder="Note, for example a call or the timing" data-t-aria-label="tacNote" aria-label="Note, for example a call or the timing"><button type="button" class="tac-add" id="tac-del" data-t-title="tacDelStep" title="Delete step" data-t-aria-label="tacDelStep" aria-label="Delete step"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M8 5V3h4v2M5 5l1 12h8l1-12"/></svg></button></div>
   </div>
-</div>
-<div id="viewer" hidden>
+</div></template>
+<template data-page><div id="viewer" hidden>
   <header class="top">
-    <a class="wm" href="#start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a>
+    <a class="wm" href="./" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com, back to home">CS<i>T</i>ilt<small>.com</small></a>
     <p class="match"><b id="v-map"></b> <span id="v-teams"></span></p>
     <p class="note" id="v-note" hidden></p>
     <div class="row"><div id="lang-2"></div><div class="menu"><button type="button" class="btn quiet" id="settings" aria-expanded="false" aria-controls="settings-panel" data-t="settings">Settings</button>
@@ -288,8 +304,8 @@
         <label class="switch"><input type="checkbox" role="switch" id="opt-feed" checked><span><b data-t="optFeed">Show kill feed</b><small data-t="optFeedHint">Time left, killer, weapon and victim.</small></span></label>
         <label class="switch"><input type="checkbox" role="switch" id="opt-draw" checked><span><b data-t="optDraw">Show drawings</b><small data-t="optDrawHint">Hides them without deleting anything.</small></span></label>
         <label class="field"><b data-t="youAre">You are</b><select id="opt-me"></select><small data-t="youAreHint">Press B to hide the enemy team, again to hide yours. Two more presses bring them back in the same order.</small></label>
-        <p class="links"><a href="#support" data-if="support" data-t="support" hidden>Support</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a></p>
-      </div></div><button type="button" class="btn quiet" id="export" data-t="export">Export</button><a class="btn quiet" href="#start" data-t="anotherDemo">Another demo</a></div>
+        <p class="links"><a href="./#support" data-go="start#support" data-if="support" data-t="support" hidden>Support</a><a href="#impressum" data-t="imprint">Legal notice</a><a href="#datenschutz" data-t="privacyPolicy">Privacy policy</a></p>
+      </div></div><button type="button" class="btn quiet" id="export" data-t="export">Export</button><a class="btn quiet" href="./" data-go="start" data-t="anotherDemo">Another demo</a></div>
   </header>
   <div id="v-tilt"></div>
   <div class="v-main"><div class="stage" id="v-stage"></div><aside class="roster" id="legend" data-t-aria-label="players" aria-label="Players and weapons"></aside><div class="side" id="side"><button type="button" class="btn draw" id="draw" aria-pressed="false" aria-controls="tools" data-t-title="drawTitle" title="Draw on the map (D)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17l1-4L14 3l3 3L7 16z"/></svg><span data-t="draw">Draw</span></button><aside class="tools" id="tools" data-t-aria-label="tools" aria-label="Drawing tools" hidden>
@@ -311,7 +327,8 @@
       </div>
     </aside><ol class="feed" id="feed" data-t-aria-label="killfeed" aria-label="Kill feed"></ol></div></div>
   <div id="v-bar"></div>
-</div>
+</div></template>
+<script>document.querySelectorAll('template[data-page]').forEach(function(t){t.replaceWith(t.content)})</script>
 <p class="toast" id="toast" role="status" hidden></p>
 </body>
 </html>
