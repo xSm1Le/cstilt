@@ -55,7 +55,7 @@ ${t.analytics?`
 <p>You can withdraw your consent at any time for the future. The cookies are then deleted. <button type="button" class="btn" data-cookies>Open cookie settings</button></p>`:``}
 ${t.trade||t.paypal?`
 <h2>Support links</h2>
-<p>${t.trade&&t.paypal?`Steam and PayPal are only linked with plain links`:`${t.trade?`Steam`:`PayPal`} is only linked with a plain link`}. The other site only opens when you click, and its own privacy policy applies there. If you send me something, I see the details the service shows me, such as your name. I only use them to know who it came from.</p>`:``}
+<p>${t.trade&&t.paypal?`Steam and PayPal are only linked with plain links`:`${t.trade?`Steam`:`PayPal`} is only linked with a plain link`}. The other site only opens when you click, and its own privacy policy applies there. This is also true for the Steam symbol at the top of the page, which leads to my Steam group. If you send me something, I see the details the service shows me, such as your name. I only use them to know who it came from.</p>`:``}
 
 <h2>If you write to me</h2>
 <p>If you send me an email, I process your address and your message in order to reply (Art. 6 (1) (f) GDPR). I delete them once the matter is settled, unless the law requires me to keep them.</p>
@@ -82,4 +82,5 @@ ${t.trade||t.paypal?`
 <p>If you load your own screenshot, it stays in your browser.</p>
 
 <h2>Names</h2>
-<p>The names of the games and teams belong to their owners. The pictures on the “About me” page are screenshots of my own profiles on Steam, FACEIT and in CS2. CSTilt.com is independent and not affiliated with them.</p>`;export{t as imprint,n as privacy,r as sources};
+<p>The names of the games and teams belong to their owners. The pictures on the “About me” page are screenshots of my own profiles on Steam, FACEIT and in CS2. CSTilt.com is independent and not affiliated with them.</p>
+<p>The Steam symbol at the top of the page leads to my Steam group. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries.</p>`;export{t as imprint,n as privacy,r as sources};

@@ -55,7 +55,7 @@ ${e.analytics?`
 <p>Du kannst deine Zustimmung jederzeit für die Zukunft widerrufen. Die Cookies werden dann gelöscht. <button type="button" class="btn" data-cookies>Cookie-Einstellungen öffnen</button></p>`:``}
 ${e.trade||e.paypal?`
 <h2>Links zum Unterstützen</h2>
-<p>${e.trade&&e.paypal?`Zu Steam und PayPal führen`:`Zu ${e.trade?`Steam`:`PayPal`} führt`} nur ${e.trade&&e.paypal?`einfache Links`:`ein einfacher Link`}. Erst wenn du darauf klickst, öffnet sich die andere Seite, und dort gilt deren Datenschutzerklärung. Schickst du mir etwas, sehe ich die Angaben, die der Dienst mir anzeigt, zum Beispiel deinen Namen. Ich verwende sie nur, um die Zuwendung zuzuordnen.</p>`:``}
+<p>${e.trade&&e.paypal?`Zu Steam und PayPal führen`:`Zu ${e.trade?`Steam`:`PayPal`} führt`} nur ${e.trade&&e.paypal?`einfache Links`:`ein einfacher Link`}. Erst wenn du darauf klickst, öffnet sich die andere Seite, und dort gilt deren Datenschutzerklärung. Das gilt auch für das Steam-Symbol oben auf der Seite, es führt zu meiner Steam-Gruppe. Schickst du mir etwas, sehe ich die Angaben, die der Dienst mir anzeigt, zum Beispiel deinen Namen. Ich verwende sie nur, um die Zuwendung zuzuordnen.</p>`:``}
 
 <h2>Wenn du mir schreibst</h2>
 <p>Schreibst du mir eine E-Mail, verarbeite ich deine Adresse und deine Nachricht, um dir zu antworten (Art. 6 Abs. 1 lit. f DSGVO). Ich lösche sie, wenn die Sache erledigt ist und keine gesetzliche Pflicht dagegen spricht.</p>
@@ -82,4 +82,5 @@ ${e.trade||e.paypal?`
 <p>Lädst du einen eigenen Screenshot, bleibt er in deinem Browser.</p>
 
 <h2>Namen</h2>
-<p>Die Namen der Spiele und Teams gehören ihren Inhabern. Die Bilder auf der Seite „Über mich“ sind Screenshots meiner eigenen Profile bei Steam, FACEIT und in CS2. CSTilt.com ist unabhängig und nicht mit ihnen verbunden.</p>`;export{e as imprint,t as privacy,n as sources};
+<p>Die Namen der Spiele und Teams gehören ihren Inhabern. Die Bilder auf der Seite „Über mich“ sind Screenshots meiner eigenen Profile bei Steam, FACEIT und in CS2. CSTilt.com ist unabhängig und nicht mit ihnen verbunden.</p>
+<p>Das Steam-Symbol oben auf der Seite führt zu meiner Steam-Gruppe. Steam und das Steam-Logo sind Marken und/oder eingetragene Marken der Valve Corporation in den USA und/oder anderen Ländern.</p>`;export{e as imprint,t as privacy,n as sources};
