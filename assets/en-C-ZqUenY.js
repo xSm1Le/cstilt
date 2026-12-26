@@ -55,7 +55,7 @@ ${t.analytics?`
 <p>You can withdraw your consent at any time for the future. The cookies are then deleted. <button type="button" class="btn" data-cookies>Open cookie settings</button></p>`:``}
 ${t.trade||t.paypal?`
 <h2>Support links</h2>
-<p>${t.trade&&t.paypal?`Steam and PayPal are only linked with plain links`:`${t.trade?`Steam`:`PayPal`} is only linked with a plain link`}. The other site only opens when you click, and its own privacy policy applies there. This is also true for the Steam symbol at the top of the page, which leads to my Steam group, and for the links to the channels on the “Streamers” page. If you send me something, I see the details the service shows me, such as your name. I only use them to know who it came from.</p>`:``}
+<p>${t.trade&&t.paypal?`Steam and PayPal are only linked with plain links`:`${t.trade?`Steam`:`PayPal`} is only linked with a plain link`}. The other site only opens when you click, and its own privacy policy applies there. This is also true for the Steam symbol at the top of the page, which leads to my Steam group, and for the links to the channels on the “Partners” page. If you send me something, I see the details the service shows me, such as your name. I only use them to know who it came from.</p>`:``}
 
 <h2>If you write to me</h2>
 <p>If you send me an email, I process your address and your message in order to reply (Art. 6 (1) (f) GDPR). I delete them once the matter is settled, unless the law requires me to keep them.</p>

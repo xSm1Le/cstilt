@@ -36,15 +36,15 @@
 (function(){var s=null;try{s=localStorage.getItem('cstilt-lang')}catch(e){}var k=['en','tr','es','de','fr','ja','pt','it','pl','ru'],d=document.documentElement,w=[d.dataset.lang||s].concat(navigator.languages||[]);for(var i=0;i<w.length;i++){var c=w[i]&&w[i].split('-')[0];if(c&&k.indexOf(c)>=0){if(c!=='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},1500)}break}}})();
 </script>
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-  <script type="module" crossorigin src="../../assets/index-CTZ5U4sn.js"></script>
-  <link rel="stylesheet" crossorigin href="../../assets/index-CCuomJlQ.css">
+  <script type="module" crossorigin src="../../assets/index-DM3a_IwB.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/index-CnmuuMqB.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"Who am I? CSTiltの開発者について","url":"https://cstilt.com/ja/who-am-i/","description":"Bastiです。ゲームではbaZoという名前で、1.6の頃からCSを遊んでいます。CSTilt.comを作った開発者です。サイトが無料の理由と、ふだんの活動を紹介します。","inLanguage":"ja"}</script>
 </head>
 <body>
 <template data-page><div id="start" hidden>
   <header class="top">
     <a class="wm" href="../../ja/" data-go="start" data-t-aria-label="home" aria-label="CSTilt.com ホーム">CS<i>T</i>ilt<small>.com</small></a>
-    <nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/#how" data-go="start#how" data-t="navHow">使い方</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav>
+    <nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/demo-review/" data-go="review" data-t="navReview">デモ分析</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav>
     <div id="lang-1"></div>
   </header>
 
@@ -54,26 +54,13 @@
         <h1 id="title" data-t="h1">チームのために、もっと</h1>
         <p class="lead" data-t="lead">CS2のデモを2Dで見て、戦術を練り、感度をほかのゲームへ。無料、ブラウザだけで動作、アカウント不要。</p>
 
-        <div class="drop" id="drop" data-state="idle">
+        <div class="drop" data-state="idle">
           <div class="on-idle">
-            <label class="btn primary" for="file" data-t="choose">デモを選択</label>
+            <label class="btn primary" for="file-home" data-t="choose">デモを選択</label>
             <p data-t="orDrop">またはここにファイルをドロップ</p>
             <p class="fine">.dem, .dem.zst, .dem.gz, .cstilt</p>
           </div>
-          <div class="on-busy" role="status" aria-live="polite">
-            <p class="file" id="busy-file"></p>
-            <p class="what" id="busy-what"></p>
-            <div class="meter" id="meter" role="progressbar" data-t-aria-label="progress" aria-label="進行状況" aria-valuemin="0" aria-valuemax="100"><i></i></div>
-            <div id="busy-tilt"></div>
-            <div class="row"><button type="button" class="btn" id="cancel" data-t="cancel">キャンセル</button><p class="fine" data-t="keepTab">このタブを前面に表示しておいてください。隠すとブラウザの処理が遅くなります。</p></div>
-          </div>
-          <div class="on-error" role="alert">
-            <p class="what" id="err-title"></p>
-            <p id="err-help"></p>
-            <p class="fine" id="err-detail"></p>
-            <label class="btn primary" for="file" data-t="chooseOther">別のファイルを選択</label>
-          </div>
-          <input type="file" id="file" accept=".dem,.zst,.gz,.cstilt,.bz2">
+          <input type="file" id="file-home" accept=".dem,.zst,.gz,.cstilt,.bz2">
         </div>
       </div>
 
@@ -90,9 +77,10 @@
     <section class="band more" id="more" aria-labelledby="h-more">
       <h2 id="h-more" data-t="moreTitle">ここでできること</h2>
       <div class="more-cards">
-        <a class="more-card" href="#match-sample"><canvas id="more-demo" aria-hidden="true"></canvas><span class="more-text"><b data-t="homeDemo">デモを2Dで見る</b><span data-t="homeDemoText">全ラウンドを真上から。射撃、グレネード、キルフィードも表示。止めて、描いて、共有できます。</span><span class="btn" data-t="homeDemoBtn">サンプル試合を見る</span></span></a>
-        <a class="more-card" href="../../ja/tactics/" data-go="tactics"><canvas id="more-map" aria-hidden="true"></canvas><span class="more-text"><b data-t="tacTitle">戦術ボード</b><span data-t="homeTacText">TかCTを選び、選手名を入れ、スモークを置いて、リンクをチームに送れます。</span><span class="btn" data-t="tacPick">マップを選ぶ</span></span></a>
+        <a class="more-card" href="../../ja/demo-review/" data-go="review"><canvas id="more-demo" aria-hidden="true"></canvas><span class="more-text"><b data-t="homeDemo">デモを2Dで見る</b><span data-t="homeDemoText">全ラウンドを真上から。射撃、グレネード、キルフィードも表示。書き込んでチームと共有し、場面を戦術にできます。</span><span class="btn" data-t="homeDemoOpen">デモを開く</span></span></a>
+        <a class="more-card" href="../../ja/tactics/" data-go="tactics"><canvas id="more-map" aria-hidden="true"></canvas><span class="more-text"><b data-t="tacTitle">戦術ボード</b><span data-t="homeTacText">選手とスモークを置き、ルートを描いて、チームとリアルタイムで作戦を立てられます。</span><span class="btn" data-t="tacPick">マップを選ぶ</span></span></a>
         <a class="more-card" href="../../ja/sens-converter/" data-go="sens"><span class="more-sens" aria-hidden="true"><span><small>Counter-Strike 2</small><b>1.2</b></span><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg><span><small>Valorant</small><b>0.377</b></span></span><span class="more-text"><b data-t="sensTitle">マウス感度の変換</b><span data-t="homeSensText">ほかのシューターでも同じ感覚で狙えます。CS2のプロとも比べられます。</span><span class="btn" data-t="homeSensBtn">変換する</span></span></a>
+        <a class="more-card" href="../../ja/crosshairs/" data-go="crosshairs"><span class="more-xh" aria-hidden="true"><img src="../../spots/mirage.webp" data-file="spots/mirage.webp" alt="" loading="lazy"><svg viewBox="-40 -40 80 80"><path d="M-2 -26h4v16h-4zM-2 10h4v16h-4zM-26 -2h16v4h-16zM10 -2h16v4h-16z"/></svg></span><span class="more-text"><b data-t="xhTitle">CS2のクロスヘア</b><span data-t="homeXhText">選んで調整し、実際のマップで試して、コードをゲームにコピーできます。</span><span class="btn" data-t="homeXhBtn">クロスヘアを選ぶ</span></span></a>
       </div>
     </section>
 
@@ -101,9 +89,9 @@
       <div><p class="row"><a class="btn" data-link="trade" target="_blank" rel="noopener noreferrer" data-t="supportSkin">スキンを送る</a><a class="btn" data-link="paypal" target="_blank" rel="noopener noreferrer" data-t="supportPaypal">PayPalで送る</a></p><p class="fine" data-t="supportHint">新しいタブで開きます。お返しできるのは感謝の気持ちだけです。</p></div>
     </section>
 
-    <section class="band matches" id="matches" hidden aria-labelledby="h-matches">
-      <div class="head"><h2 id="h-matches" data-t="yourMatches">保存した試合</h2><button type="button" class="btn quiet" id="clear" data-t="deleteAll">すべて削除</button></div>
-      <ul id="match-list"></ul>
+    <section class="band matches" data-matches hidden aria-labelledby="h-matches">
+      <div class="head"><h2 id="h-matches" data-t="yourMatches">保存した試合</h2><button type="button" class="btn quiet" data-clear data-t="deleteAll">すべて削除</button></div>
+      <ul class="match-list"></ul>
     </section>
 
     <section class="band" id="how" aria-labelledby="h-how">
@@ -148,7 +136,7 @@
       <h2 id="h-privacy" data-t="privacyTitle">デモと戦術は端末の外に出ません</h2>
       <ul>
         <li data-t="privacy1">変換はすべてブラウザ内で行われます。デモを受け取るサーバーはありません。</li>
-        <li data-t="privacy2">試合、戦術、書き込みはこのブラウザに保存され、いつでも削除できます。短いリンクで共有した戦術だけは、共有をやめるまでEU内のサーバーにも保存されます。</li>
+        <li data-t="privacy2">試合、戦術、書き込みはこのブラウザに保存され、いつでも削除できます。短いリンクで共有した戦術とグループで立てた戦術だけは、共有やグループを終了するまでEU内のサーバーにも保存されます。</li>
         <li data-t="privacy3">CSTilt.comはSteam IDを保存しません。プレイヤー名は保存し、書き出したファイルにも含まれます。</li>
         <li data-t="privacy4">ほかのウェブサイトと同じく、アクセス時にホスティング側からIPアドレスが見えます。</li>
         <li data-if="analytics" data-t="privacy5" hidden>訪問数は同意した場合だけ数えます。デモ、名前、書き込みが含まれることはありません。</li>
@@ -158,17 +146,72 @@
   </main>
 
   <footer class="foot"><p data-t="footer">CSTilt.comは独立したプロジェクトで、ValveおよびFACEITとは関係ありません。</p>
-    <p class="links"><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></p></footer>
+    <p class="links"><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></p></footer>
 </div></template>
 
 <template data-page><div id="paper" hidden>
   <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><div id="lang-3"></div></header>
   <main class="paper" id="paper-text"></main>
-  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
+  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
+</div></template>
+
+<template data-page><div id="review" class="page" hidden>
+  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/demo-review/" data-go="review" aria-current="page" data-t="navReview">デモ分析</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-9"></div></header>
+  <main>
+    <div class="sens rv">
+      <section class="rv-top" aria-labelledby="h-rv">
+        <div class="rv-in"><h1 id="h-rv" data-t="rvTitle">CS2のデモ分析</h1><p class="lead" data-t="rvLead">試合を開くと、全ラウンドを真上から見られます。全選手、射撃、グレネードも表示されます。デモは端末から外に出ません。</p>
+        <div class="drop" id="drop" data-state="idle">
+          <div class="on-idle">
+            <label class="btn primary" for="file" data-t="choose">デモを選択</label>
+            <p data-t="orDrop">またはここにファイルをドロップ</p>
+            <p class="fine">.dem, .dem.zst, .dem.gz, .cstilt</p>
+          </div>
+          <div class="on-busy" role="status" aria-live="polite">
+            <p class="file" id="busy-file"></p>
+            <p class="what" id="busy-what"></p>
+            <div class="meter" id="meter" role="progressbar" data-t-aria-label="progress" aria-label="進行状況" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+            <div id="busy-tilt"></div>
+            <div class="row"><button type="button" class="btn" id="cancel" data-t="cancel">キャンセル</button><p class="fine" data-t="keepTab">このタブを前面に表示しておいてください。隠すとブラウザの処理が遅くなります。</p></div>
+          </div>
+          <div class="on-error" role="alert">
+            <p class="what" id="err-title"></p>
+            <p id="err-help"></p>
+            <p class="fine" id="err-detail"></p>
+            <label class="btn primary" for="file" data-t="chooseOther">別のファイルを選択</label>
+          </div>
+          <input type="file" id="file" accept=".dem,.zst,.gz,.cstilt,.bz2">
+        </div>
+        </div>
+        <a class="rv-pic" href="#match-sample"><img src="../../guide/ja/review.webp" data-shot="review" data-t-alt="rvShot" alt="ルートを書き込んだビューアー上の試合" width="1536" height="864"><span class="btn"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.500l10 6.500-10 6.500z"/></svg><span data-t="homeDemoBtn">サンプル試合を見る</span></span></a>
+      </section>
+      <section class="rv-mine" data-matches hidden aria-labelledby="h-rv-mine">
+        <div class="head"><h2 id="h-rv-mine" data-t="yourMatches">保存した試合</h2><button type="button" class="btn quiet" data-clear data-t="deleteAll">すべて削除</button></div>
+        <ul class="match-list"></ul>
+      </section>
+      <section class="rv-use" aria-labelledby="h-rv-use"><h2 id="h-rv-use" data-t="rvUse">こんなときに役立ちます</h2>
+        <div><div><h3 data-t="rvUse1">ミスを見つける</h3><p data-t="rvUse1t">落としたラウンドをもう一度見直せます。誰がどこにいたか、誰が早く出すぎたか、どのスモークが足りなかったかがわかります。</p></div><div><h3 data-t="rvUse2">チームで話し合う</h3><p data-t="rvUse2t">一時停止して、より良いルートを描き、書き込みごと試合をチームに送れます。</p></div><div><h3 data-t="rvUse3">次の相手に備える</h3><p data-t="rvUse3t">次の対戦相手のデモを開いて、戦い方を確認できます。良い場面はそのまま戦術ボードに取り込めます。</p></div></div>
+      </section>
+    </div>
+  <div class="sens who guide" id="v-guide">
+    <div class="sens-head"><h2 data-t="viewTitle">デモ分析の使い方</h2><p class="lead" data-t="viewLead">自分の試合でできることを順番に説明します。</p></div>
+    <section><a class="who-pic" href="../../guide/ja/viewer.webp" data-shot="viewer" target="_blank"><img src="../../guide/ja/viewer.webp" data-shot="viewer" data-t-alt="viewBoard" alt="ビューアーの見方" width="1920" height="1080" loading="lazy"><span class="pins" aria-hidden="true"><i style="left:20%;top:24%">1</i><i style="left:47.5%;top:30%">2</i><i style="left:80.2%;top:10.4%">3</i><i style="left:73.6%;top:33.6%">4</i><i style="left:38%;top:81.4%">5</i><i style="left:66%;top:93%">6</i><i style="left:75%;top:8.6%">7</i></span></a><div><h3 data-t="viewBoard">ビューアーの見方</h3><ol class="guide-list"><li><b data-t="view1">プレイヤーリスト</b><span data-t="view1t">お金、HP、アーマー、武器、グレネード。常にその瞬間の状態です。</span></li><li><b data-t="view2">マップ</b><span data-t="view2t">全プレイヤーと視線の向き、射撃とグレネードを表示します。</span></li><li><b data-t="view3">ズーム、描画、戦術</b><span data-t="view3t">拡大する、マップに描く、場面を戦術ボードへ送る。</span></li><li><b data-t="view4">キルフィード</b><span data-t="view4t">誰が誰をどの武器で倒したか。</span></li><li><b data-t="view5">ラウンド</b><span data-t="view5t">1ラウンドに1マス。勝った側の色で表示します。</span></li><li><b data-t="view6">タイムライン</b><span data-t="view6t">再生、早送り、速度の変更。</span></li><li><b data-t="view7">設定と書き出し</b><span data-t="view7t">表示を調整し、チームのために試合を保存します。</span></li></ol></div></section>
+    <section><a class="who-pic" href="../../guide/ja/open.webp" data-shot="open" target="_blank"><img src="../../guide/ja/open.webp" data-shot="open" data-t-alt="viewOpen" alt="デモを開く" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewOpen">デモを開く</h3><p data-t="viewOpenT">FACEITではマッチルームの「Watch Demo」からファイルを入手します。プレミアとコンペティティブはCS2の中で試合をダウンロードします。ファイルをこのページにドラッグするか、「デモを選択」をクリックしてください。FACEITのファイルは解凍しなくて大丈夫です。試合は「保存した試合」に残り、次からはすぐに開けます。</p></div></section>
+    <section><a class="who-pic" href="../../guide/ja/rounds.webp" data-shot="rounds" target="_blank"><img src="../../guide/ja/rounds.webp" data-shot="rounds" data-t-alt="viewRounds" alt="ラウンドを見ていく" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewRounds">ラウンドを見ていく</h3><p data-t="viewRoundsT">下のバーでラウンドをクリックすると、そこへ移動します。マウスを重ねると、スコア、購入内容、終わり方が分かります。その下のタイムラインでは、点がキルとC4を示します。ドラッグすると早送りや巻き戻しができ、離すと再生が続きます。</p></div></section>
+    <section><a class="who-pic" href="../../guide/ja/men.webp" data-shot="men" target="_blank"><img src="../../guide/ja/men.webp" data-shot="men" data-t-alt="viewMen" alt="プレイヤーを追う、チームを隠す" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewMen">プレイヤーを追う、チームを隠す</h3><p data-t="viewMenT">リストかマップでプレイヤーをクリックすると、強調表示されます。目のアイコンでチーム全体を隠せます。見たい側の視点だけでラウンドを確認できます。</p></div></section>
+    <section><a class="who-pic" href="../../guide/ja/nades.webp" data-shot="nades" target="_blank"><img src="../../guide/ja/nades.webp" data-shot="nades" data-t-alt="viewNades" alt="グレネード、射撃、ズーム" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewNades">グレネード、射撃、ズーム</h3><p data-t="viewNadesT">スモークの数字は残り秒数です。線は誰がグレネードを投げ、どこに落ちるかを示し、緑の輪はフラッシュで見えなくなっている状態です。すぐに消える細い線は射撃です。マウスホイールで拡大し、ボタンを押したまま動かすとマップを移動できます。</p></div></section>
+    <section><a class="who-pic" href="../../guide/ja/sketch.webp" data-shot="sketch" target="_blank"><img src="../../guide/ja/sketch.webp" data-shot="sketch" data-t-alt="viewDraw" alt="マップに描く" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewDraw">マップに描く</h3><p data-t="viewDrawT">「描く」をクリックすると試合が止まります。ペン、矢印、エリア、テキストが4色で使えます。「ラウンド中」はラウンド中ずっと、「6秒間」はその瞬間だけ表示します。書き込みのあるラウンドは番号の下に線が付きます。</p></div></section>
+    <section><a class="who-pic" href="../../guide/ja/settings.webp" data-shot="settings" target="_blank"><img src="../../guide/ja/settings.webp" data-shot="settings" data-t-alt="viewSet" alt="必要なものだけ表示する" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewSet">必要なものだけ表示する</h3><p data-t="viewSetT">設定では、名前、射撃、グレネードの軌道、キルフィード、書き込みを個別に切り替えられます。「自分」で自分の名前を選ぶと、自分のキルに印が付き、Bキーで最初に相手チームが隠れます。</p></div></section>
+    <section><a class="who-pic" href="../../guide/ja/export.webp" data-shot="export" target="_blank"><img src="../../guide/ja/export.webp" data-shot="export" data-t-alt="viewShare" alt="チームと共有する" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewShare">チームと共有する</h3><p data-t="viewShareT">「書き出し」で、書き込みを含む試合全体を小さなファイルに保存します。チームに送ってください。「デモ分析」のページにドラッグすると、どの書き込みも正しい瞬間に表示されます。描画中は「画像を保存」で画像1枚だけを保存することもできます。</p></div></section>
+    <section><a class="who-pic" href="../../guide/ja/moment.webp" data-shot="moment" target="_blank"><img src="../../guide/ja/moment.webp" data-shot="moment" data-t-alt="viewTake" alt="場面を戦術にする" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewTake">場面を戦術にする</h3><p data-t="viewTakeT">ちょうどよいところで止めて「戦術にする」をクリックします。プレイヤー、グレネード、書き込みがそのまま戦術ボードに入り、そこから続けて計画できます。</p></div></section>
+    <aside class="thanks guide-keys" aria-labelledby="h-view-keys"><h3 id="h-view-keys" data-t="guideKeys">PCのキー</h3><dl><div><dt><kbd data-t="guideSpace">スペース</kbd></dt><dd data-t="guideSpaceT">再生と一時停止</dd></div><div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd data-t="viewSecs">5秒戻る、進む</dd></div><div><dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd data-t="viewRound">前と次のラウンド</dd></div><div><dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></dt><dd data-t="speed">速度</dd></div><div><dt><kbd>+</kbd> <kbd>−</kbd></dt><dd data-t="zoom">ズーム</dd></div><div><dt><kbd>0</kbd></dt><dd data-t="viewFit">マップ全体</dd></div><div><dt><kbd>B</kbd></dt><dd data-t="viewTeams">チームの表示と非表示</dd></div><div><dt><kbd>N</kbd></dt><dd data-t="viewNames">名前か番号</dd></div><div><dt><kbd>D</kbd></dt><dd data-t="draw">描く</dd></div><div><dt><kbd data-t="guideEsc">Esc</kbd></dt><dd data-t="viewEsc">描画を終える</dd></div><div><dt><kbd data-t="guideCtrl">Ctrl</kbd> <kbd>Z</kbd></dt><dd data-t="undo">元に戻す</dd></div><div><dt><kbd data-t="guideCtrl">Ctrl</kbd> <kbd>Y</kbd></dt><dd data-t="redo">やり直す</dd></div></dl></aside>
+  </div>
+  </main>
+  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
 </div></template>
 
 <template data-page><div id="sens-page" hidden>
-  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/#how" data-go="start#how" data-t="navHow">使い方</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" aria-current="page" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-4"></div></header>
+  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/demo-review/" data-go="review" data-t="navReview">デモ分析</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" aria-current="page" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-4"></div></header>
   <main class="sens">
     <div class="sens-head"><h1 id="h-sens" data-t="sensTitle">マウス感度の変換</h1><p class="lead" data-t="sensLead">今のゲームと、これから遊ぶゲームを選んでください。</p></div>
     <section class="box conv" aria-labelledby="h-sens">
@@ -231,13 +274,13 @@
         <table id="help-table"><thead><tr><th scope="col">CS2</th><th scope="col">Valorant</th><th scope="col" data-t="helpTurn">800 DPIでの1回転</th></tr></thead><tbody><tr><td>0.8</td><td>0.251</td><td>65 cm</td></tr><tr><td>1</td><td>0.314</td><td>52 cm</td></tr><tr><td>1.2</td><td>0.377</td><td>43 cm</td></tr><tr><td>1.5</td><td>0.471</td><td>35 cm</td></tr><tr><td>2</td><td>0.629</td><td>26 cm</td></tr><tr><td>2.5</td><td>0.786</td><td>21 cm</td></tr></tbody></table></div>
       <dl><dt data-t="helpQ1">解像度は関係ありますか？</dt><dd data-t="helpA1">回転には関係ありません。ただし4:3の引き伸ばしでは、画面が横に速く流れます。解像度と視野角のスイッチで、これも計算に入れられます。</dd><dt data-t="helpQ2">DPIを変える必要はありますか？</dt><dd data-t="helpA2">ありません。両方のゲームで同じDPIを使えば、変わるのは感度だけです。</dd><dt data-t="helpQ3">eDPIとは何ですか？</dt><dd data-t="helpA3">DPIに感度を掛けた値です。マウスの設定が違っても、同じゲームの選手どうしを比べられます。</dd></dl>
     </section>
-    <p class="sens-back"><a href="../../ja/" data-go="start" data-t="sensBack">CS2の試合を2Dで見る</a></p>
+    <p class="sens-back"><a href="../../ja/demo-review/" data-go="review" data-t="sensBack">CS2の試合を2Dで見る</a></p>
   </main>
-  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
+  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
 </div></template>
 
 <template data-page><div id="xhair-page" class="page" hidden>
-  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/#how" data-go="start#how" data-t="navHow">使い方</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" aria-current="page" data-t="navXhair">クロスヘア</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-6"></div></header>
+  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/demo-review/" data-go="review" data-t="navReview">デモ分析</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" aria-current="page" data-t="navXhair">クロスヘア</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-6"></div></header>
   <main class="sens xh">
     <div class="sens-head"><h1 id="h-xh" data-t="xhTitle">CS2のクロスヘア</h1><p class="lead" data-t="xhLead">選んで調整し、コードをゲームにコピーできます。</p></div>
     <section class="box xh-build" aria-labelledby="h-xh">
@@ -257,11 +300,11 @@
     <section aria-labelledby="h-xh-ready"><h2 id="h-xh-ready" data-t="xhReady">すぐ使えるクロスヘア</h2><ul class="xh-cards" id="xh-ready"></ul></section>
     <section class="box" aria-labelledby="h-xh-how"><h2 id="h-xh-how" data-t="xhHow">ゲームで使う</h2><p class="fine" data-t="xhHowText">CS2の設定を開き、「ゲーム」から Crosshair/Scopes を選びます。Share or Import を選び、コードを貼り付けてインポートします。</p></section>
   </main>
-  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
+  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
 </div></template>
 
 <div id="about" class="page">
-  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/#how" data-go="start#how" data-t="navHow">使い方</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" aria-current="page" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-7"></div></header>
+  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/demo-review/" data-go="review" data-t="navReview">デモ分析</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" aria-current="page" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-7"></div></header>
   <main class="sens who">
     <div class="sens-head"><h1 data-t="whoTitle">Who am I?</h1><p class="lead" data-t="whoLead">こんにちは、来てくれてありがとう！Bastiです。ゲームではbaZoとして知っている人もいるかもしれません。</p></div>
     <section><a class="who-pic" href="../../about/steam.webp" data-file="about/steam.webp" target="_blank"><img src="../../about/steam.webp" data-file="about/steam.webp" data-t-alt="whoSteam" alt="baZoのSteamプロフィール：レベル70、Counter-Strike 2をプレイ中" width="974" height="359" loading="lazy"></a><div><h2 data-t="whoDoTitle">ふだんしていること</h2><p data-t="whoDo">フルスタックのWeb・ソフトウェア開発者です。今はもう一度学生に戻り、システムインテグレーション分野のIT専門職になるための職業訓練を受けています。学びに終わりはありませんね。</p><p data-t="whoWhy">CSとは本当に長い付き合いで、CSTilt.comにあるようなツールも以前からよく使ってきました。ただ残念ながら有料で、誰もが払えるわけではありません。だから自分で作りました。あなたは無料で使えます。</p></div></section>
@@ -274,31 +317,31 @@
       <div><p class="row"><a class="btn" data-link="trade" target="_blank" rel="noopener noreferrer" data-t="supportSkin">スキンを送る</a><a class="btn" data-link="paypal" target="_blank" rel="noopener noreferrer" data-t="supportPaypal">PayPalで送る</a></p><p class="fine" data-t="supportHint">新しいタブで開きます。お返しできるのは感謝の気持ちだけです。</p></div>
     </aside>
   </main>
-  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
+  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
 </div>
 
-<template data-page><div id="streamers" class="page" hidden>
-  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/#how" data-go="start#how" data-t="navHow">使い方</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/streamers/" data-go="streamers" aria-current="page" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-8"></div></header>
+<template data-page><div id="partners" class="page" hidden>
+  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/demo-review/" data-go="review" data-t="navReview">デモ分析</a><a href="../../ja/tactics/" data-go="tactics" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/partners/" data-go="partners" aria-current="page" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-8"></div></header>
   <main class="sens fans">
-    <div class="sens-head"><h1 data-t="stTitle">CSTiltを応援する配信者</h1><p class="lead" data-t="stLead">CSTiltを応援し、より多くのプレイヤーに広めてくれています。ぜひチャンネルをのぞいてみてください！</p></div>
-    <!-- Neuer Streamer: ein <li> kopieren, Bild nach public/about/team/, Text als eigener Schlüssel st… in alle Dateien unter src/i18n/ -->
+    <div class="sens-head"><h1 data-t="stTitle">CSTiltのパートナー</h1><p class="lead" data-t="stLead">CSTiltを応援し、より多くのプレイヤーに広めてくれています。ぜひチャンネルをのぞいてみてください！</p></div>
+    <!-- Neuer Partner: ein <li> kopieren, Bild nach public/about/team/, Text als eigener Schlüssel st… in alle Dateien unter src/i18n/ -->
     <ul class="fan-list">
       <li><img class="face" src="../../about/team/aimfuchs.webp" data-file="about/team/aimfuchs.webp" alt="" width="184" height="184"><div><h2 translate="no">AimFuchs</h2><p data-t="stAim">CSTiltを応援してくれた最初のYouTuberです。テストやアイデアでも協力してくれました。</p><a class="btn" href="https://www.youtube.com/@AimFuchs" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span data-t="stYoutube">YouTubeチャンネルへ</span></a></div></li>
       <li class="fan-you"><div><h2 data-t="stYouTitle">CS2を配信していますか？</h2><p data-t="stYou">配信や動画でCSTiltを使っている方は、ぜひご連絡ください。喜んでここに掲載します。</p><a class="btn" href="mailto:Bastian.Meese@web.de?subject=CSTilt" data-t="stMail">メールを送る</a></div></li>
     </ul>
   </main>
-  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
+  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
 </div></template>
 
 <template data-page><div id="tactics" class="page" hidden>
-  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/#how" data-go="start#how" data-t="navHow">使い方</a><a href="../../ja/tactics/" data-go="tactics" aria-current="page" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-5"></div></header>
+  <header class="top"><a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a><nav data-t-aria-label="page" aria-label="ページ"><a href="../../ja/demo-review/" data-go="review" data-t="navReview">デモ分析</a><a href="../../ja/tactics/" data-go="tactics" aria-current="page" data-t="navTac">戦術</a><a href="../../ja/sens-converter/" data-go="sens" data-t="navSens">感度変換</a><a href="../../ja/crosshairs/" data-go="crosshairs" data-t="navXhair">クロスヘア</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a></nav><div id="lang-5"></div></header>
   <main class="sens tac-home">
     <div class="sens-head"><h1 data-t="tacTitle">戦術ボード</h1><p class="lead" data-t="tacLead">マップを選び、選手とグレネードを置いて、動きを描き込めます。</p></div>
     <label class="tac-drop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 3H7a1.5 1.5 0 0 0-1.5 1.5v15A1.5 1.5 0 0 0 7 21h10a1.5 1.5 0 0 0 1.5-1.5V8zM13.5 3v5h5M12 11.5v6M9.5 15l2.5 2.5 2.5-2.5"/></svg><span class="tac-drop-idle"><b data-t="tacDrop">戦術ファイルをここにドロップ</b><small data-t="tacDropOr">またはクリックして選択</small></span><b class="tac-drop-touch" data-t="tacOpenFile">ファイルを開く</b><b class="tac-drop-now" data-t="dropToLoad">ドロップして読み込む</b><input type="file" id="tac-file" accept=".cstac,.html,.htm"></label>
     <section id="tac-mine" aria-labelledby="h-tac-mine" hidden><h2 id="h-tac-mine" data-t="tacMine">あなたの戦術</h2><ul class="map-grid" id="tac-list"></ul></section>
     <section aria-labelledby="h-tac-maps"><div class="list-head"><h2 id="h-tac-maps" data-t="tacPick">マップを選ぶ</h2></div><ul class="map-grid" id="tac-maps"></ul></section>
   </main>
-  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
+  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
 </div></template>
 <template data-page><div id="tac" hidden>
 <div class="tac-board" id="tac-board">
@@ -346,12 +389,13 @@
     <section><a class="who-pic" href="../../guide/ja/take.webp" data-shot="take" target="_blank"><img src="../../guide/ja/take.webp" data-shot="take" data-t-alt="guideTake" alt="試合の一場面を取り込む" width="1536" height="864" loading="lazy"></a><div><h3 data-t="guideTake">試合の一場面を取り込む</h3><p data-t="guideTakeT">ビューアーでラウンドを一時停止し、「戦術にする」をクリックします。プレイヤー、グレネード、書き込みがそのまま戦術ボードに入り、そこから続けて計画できます。</p></div></section>
     <aside class="thanks guide-keys" aria-labelledby="h-guide-keys"><h3 id="h-guide-keys" data-t="guideKeys">PCのキー</h3><dl><div><dt><kbd data-t="guideEsc">Esc</kbd></dt><dd data-t="guideEscT">持っているものを置く</dd></div><div><dt><kbd data-t="guideDel">Delete</kbd></dt><dd data-t="guideDelT">マウスの下のものを削除</dd></div><div><dt><kbd data-t="guideSpace">スペース</kbd></dt><dd data-t="guideSpaceT">再生と一時停止</dd></div><div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd data-t="guideArrowsT">前と次のステップ</dd></div><div><dt><kbd>P</kbd></dt><dd data-t="pen">ペン</dd></div><div><dt><kbd>A</kbd></dt><dd data-t="arrow">矢印</dd></div><div><dt><kbd>O</kbd></dt><dd data-t="area">エリア</dd></div><div><dt><kbd>T</kbd></dt><dd data-t="text">テキスト</dd></div><div><dt><kbd>E</kbd></dt><dd data-t="eraser">消しゴム</dd></div><div><dt><kbd data-t="guideCtrl">Ctrl</kbd> <kbd>Z</kbd></dt><dd data-t="undo">元に戻す</dd></div><div><dt><kbd data-t="guideCtrl">Ctrl</kbd> <kbd>Y</kbd></dt><dd data-t="redo">やり直す</dd></div></dl></aside>
   </main>
-  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
+  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
 </div></template>
 <template data-page><div id="viewer" hidden>
 <div class="v-board">
   <header class="top">
     <a class="wm" href="../../ja/" data-go="start" data-t-aria-label="back" aria-label="CSTilt.com ホームに戻る">CS<i>T</i>ilt<small>.com</small></a>
+    <a class="v-tab" href="../../ja/demo-review/" data-go="review" aria-current="page" data-t="navReview">デモ分析</a>
     <p class="match"><b id="v-map"></b> <span id="v-teams"></span></p>
     <p class="note" id="v-note" hidden></p>
     <div class="row"><div id="lang-2"></div><div class="menu"><button type="button" class="btn quiet" id="settings" aria-expanded="false" aria-controls="settings-panel" data-t="settings">設定</button>
@@ -363,7 +407,7 @@
         <label class="switch"><input type="checkbox" role="switch" id="opt-draw" checked><span><b data-t="optDraw">書き込みを表示</b><small data-t="optDrawHint">削除せずに隠します。</small></span></label>
         <label class="field"><b data-t="youAre">自分</b><select id="opt-me"></select><small data-t="youAreHint">Bキーで相手チームを隠し、もう一度押すと自分のチームも隠します。さらに2回押すと同じ順に戻ります。</small></label>
         <p class="links"><a href="../../ja/#support" data-go="start#support" data-if="support" data-t="support" hidden>応援する</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a></p>
-      </div></div><button type="button" class="btn quiet" id="export" data-t="export">書き出し</button><a class="btn quiet" href="../../ja/" data-go="start" data-t="anotherDemo">別のデモ</a></div>
+      </div></div><button type="button" class="btn quiet" id="export" data-t="export">書き出し</button><a class="btn quiet" href="../../ja/demo-review/" data-go="review" data-t="anotherDemo">別のデモ</a></div>
   </header>
   <div id="v-tilt"></div>
   <div class="v-main"><div class="stage" id="v-stage"></div><aside class="roster" id="legend" data-t-aria-label="players" aria-label="プレイヤーと武器"></aside><div class="side" id="side"><div class="side-top"><div class="zoom" role="group" data-t-aria-label="zoom" aria-label="ズーム"><button type="button" id="zoom-out" data-t-title="zoomOut" title="縮小（−）" data-t-aria-label="zoomOut" aria-label="縮小（−）" disabled><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/></svg></button><button type="button" id="zoom-fit" data-t-title="zoomFit" title="マップ全体を表示（0）" disabled>100 %</button><button type="button" id="zoom-in" data-t-title="zoomIn" title="拡大（+）" data-t-aria-label="zoomIn" aria-label="拡大（+）"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M10 4v12"/></svg></button></div><button type="button" class="btn draw" id="draw" aria-pressed="false" aria-controls="tools" data-t-title="drawTitle" title="マップに描く（D）"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 17l1-4L14 3l3 3L7 16z"/></svg><span data-t="draw">描く</span></button><button type="button" class="btn draw take" id="take" data-t-title="takeHint" title="この場面を戦術ボードで開く" data-t-aria-label="takeHint" aria-label="この場面を戦術ボードで開く"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4.500h14v11H3zM10 4.500v11"/><circle cx="6.500" cy="10" r="1.300"/><circle cx="13.500" cy="8" r="1.300"/></svg><span data-t="take">戦術にする</span></button></div><aside class="tools" id="tools" data-t-aria-label="tools" aria-label="描画ツール" hidden>
@@ -387,20 +431,8 @@
   <div id="v-bar"></div>
   <button type="button" class="tac-how" id="v-how"><span data-t="viewTitle">デモ分析の使い方</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></button>
 </div>
-  <main class="sens who guide" id="v-guide">
-    <div class="sens-head"><h2 data-t="viewTitle">デモ分析の使い方</h2><p class="lead" data-t="viewLead">自分の試合でできることを順番に説明します。デモは端末から外に出ません。</p></div>
-    <section><a class="who-pic" href="../../guide/ja/viewer.webp" data-shot="viewer" target="_blank"><img src="../../guide/ja/viewer.webp" data-shot="viewer" data-t-alt="viewBoard" alt="ビューアーの見方" width="1920" height="1080" loading="lazy"><span class="pins" aria-hidden="true"><i style="left:20%;top:24%">1</i><i style="left:47.5%;top:30%">2</i><i style="left:80.2%;top:10.4%">3</i><i style="left:73.6%;top:33.6%">4</i><i style="left:38%;top:81.4%">5</i><i style="left:66%;top:93%">6</i><i style="left:75%;top:8.6%">7</i></span></a><div><h3 data-t="viewBoard">ビューアーの見方</h3><ol class="guide-list"><li><b data-t="view1">プレイヤーリスト</b><span data-t="view1t">お金、HP、アーマー、武器、グレネード。常にその瞬間の状態です。</span></li><li><b data-t="view2">マップ</b><span data-t="view2t">全プレイヤーと視線の向き、射撃とグレネードを表示します。</span></li><li><b data-t="view3">ズーム、描画、戦術</b><span data-t="view3t">拡大する、マップに描く、場面を戦術ボードへ送る。</span></li><li><b data-t="view4">キルフィード</b><span data-t="view4t">誰が誰をどの武器で倒したか。</span></li><li><b data-t="view5">ラウンド</b><span data-t="view5t">1ラウンドに1マス。勝った側の色で表示します。</span></li><li><b data-t="view6">タイムライン</b><span data-t="view6t">再生、早送り、速度の変更。</span></li><li><b data-t="view7">設定と書き出し</b><span data-t="view7t">表示を調整し、チームのために試合を保存します。</span></li></ol></div></section>
-    <section><a class="who-pic" href="../../guide/ja/open.webp" data-shot="open" target="_blank"><img src="../../guide/ja/open.webp" data-shot="open" data-t-alt="viewOpen" alt="デモを開く" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewOpen">デモを開く</h3><p data-t="viewOpenT">FACEITではマッチルームの「Watch Demo」からファイルを入手します。プレミアとコンペティティブはCS2の中で試合をダウンロードします。ファイルをホーム画面にドラッグするか、「デモを選択」をクリックしてください。FACEITのファイルは解凍しなくて大丈夫です。試合は「保存した試合」に残り、次からはすぐに開けます。</p></div></section>
-    <section><a class="who-pic" href="../../guide/ja/rounds.webp" data-shot="rounds" target="_blank"><img src="../../guide/ja/rounds.webp" data-shot="rounds" data-t-alt="viewRounds" alt="ラウンドを見ていく" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewRounds">ラウンドを見ていく</h3><p data-t="viewRoundsT">下のバーでラウンドをクリックすると、そこへ移動します。マウスを重ねると、スコア、購入内容、終わり方が分かります。その下のタイムラインでは、点がキルとC4を示します。ドラッグすると早送りや巻き戻しができ、離すと再生が続きます。</p></div></section>
-    <section><a class="who-pic" href="../../guide/ja/men.webp" data-shot="men" target="_blank"><img src="../../guide/ja/men.webp" data-shot="men" data-t-alt="viewMen" alt="プレイヤーを追う、チームを隠す" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewMen">プレイヤーを追う、チームを隠す</h3><p data-t="viewMenT">リストかマップでプレイヤーをクリックすると、強調表示されます。目のアイコンでチーム全体を隠せます。見たい側の視点だけでラウンドを確認できます。</p></div></section>
-    <section><a class="who-pic" href="../../guide/ja/nades.webp" data-shot="nades" target="_blank"><img src="../../guide/ja/nades.webp" data-shot="nades" data-t-alt="viewNades" alt="グレネード、射撃、ズーム" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewNades">グレネード、射撃、ズーム</h3><p data-t="viewNadesT">スモークの数字は残り秒数です。線は誰がグレネードを投げ、どこに落ちるかを示し、緑の輪はフラッシュで見えなくなっている状態です。すぐに消える細い線は射撃です。マウスホイールで拡大し、ボタンを押したまま動かすとマップを移動できます。</p></div></section>
-    <section><a class="who-pic" href="../../guide/ja/sketch.webp" data-shot="sketch" target="_blank"><img src="../../guide/ja/sketch.webp" data-shot="sketch" data-t-alt="viewDraw" alt="マップに描く" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewDraw">マップに描く</h3><p data-t="viewDrawT">「描く」をクリックすると試合が止まります。ペン、矢印、エリア、テキストが4色で使えます。「ラウンド中」はラウンド中ずっと、「6秒間」はその瞬間だけ表示します。書き込みのあるラウンドは番号の下に線が付きます。</p></div></section>
-    <section><a class="who-pic" href="../../guide/ja/settings.webp" data-shot="settings" target="_blank"><img src="../../guide/ja/settings.webp" data-shot="settings" data-t-alt="viewSet" alt="必要なものだけ表示する" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewSet">必要なものだけ表示する</h3><p data-t="viewSetT">設定では、名前、射撃、グレネードの軌道、キルフィード、書き込みを個別に切り替えられます。「自分」で自分の名前を選ぶと、自分のキルに印が付き、Bキーで最初に相手チームが隠れます。</p></div></section>
-    <section><a class="who-pic" href="../../guide/ja/export.webp" data-shot="export" target="_blank"><img src="../../guide/ja/export.webp" data-shot="export" data-t-alt="viewShare" alt="チームと共有する" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewShare">チームと共有する</h3><p data-t="viewShareT">「書き出し」で、書き込みを含む試合全体を小さなファイルに保存します。チームに送ってください。ホーム画面にドラッグすると、どの書き込みも正しい瞬間に表示されます。描画中は「画像を保存」で画像1枚だけを保存することもできます。</p></div></section>
-    <section><a class="who-pic" href="../../guide/ja/moment.webp" data-shot="moment" target="_blank"><img src="../../guide/ja/moment.webp" data-shot="moment" data-t-alt="viewTake" alt="場面を戦術にする" width="1536" height="864" loading="lazy"></a><div><h3 data-t="viewTake">場面を戦術にする</h3><p data-t="viewTakeT">ちょうどよいところで止めて「戦術にする」をクリックします。プレイヤー、グレネード、書き込みがそのまま戦術ボードに入り、そこから続けて計画できます。</p></div></section>
-    <aside class="thanks guide-keys" aria-labelledby="h-view-keys"><h3 id="h-view-keys" data-t="guideKeys">PCのキー</h3><dl><div><dt><kbd data-t="guideSpace">スペース</kbd></dt><dd data-t="guideSpaceT">再生と一時停止</dd></div><div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd data-t="viewSecs">5秒戻る、進む</dd></div><div><dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd data-t="viewRound">前と次のラウンド</dd></div><div><dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></dt><dd data-t="speed">速度</dd></div><div><dt><kbd>+</kbd> <kbd>−</kbd></dt><dd data-t="zoom">ズーム</dd></div><div><dt><kbd>0</kbd></dt><dd data-t="viewFit">マップ全体</dd></div><div><dt><kbd>B</kbd></dt><dd data-t="viewTeams">チームの表示と非表示</dd></div><div><dt><kbd>N</kbd></dt><dd data-t="viewNames">名前か番号</dd></div><div><dt><kbd>D</kbd></dt><dd data-t="draw">描く</dd></div><div><dt><kbd data-t="guideEsc">Esc</kbd></dt><dd data-t="viewEsc">描画を終える</dd></div><div><dt><kbd data-t="guideCtrl">Ctrl</kbd> <kbd>Z</kbd></dt><dd data-t="undo">元に戻す</dd></div><div><dt><kbd data-t="guideCtrl">Ctrl</kbd> <kbd>Y</kbd></dt><dd data-t="redo">やり直す</dd></div></dl></aside>
-  </main>
-  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/streamers/" data-go="streamers" data-t="navStream">配信者</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
+  <main id="v-below"></main>
+  <footer class="foot"><p class="links"><a href="../../ja/" data-go="start" data-t="startPage">ホーム</a><a href="../../ja/partners/" data-go="partners" data-t="navPartner">パートナー</a><a href="../../ja/who-am-i/" data-go="about" data-t="navWho">自己紹介</a><a href="#impressum" data-t="imprint">運営者情報</a><a href="#datenschutz" data-t="privacyPolicy">プライバシーポリシー</a><a href="#quellen" data-t="sources">出典</a><button type="button" data-cookies data-if="analytics" data-t="cookieSettings" hidden>Cookie設定</button></p></footer>
 </div></template>
 <script>document.querySelectorAll('template[data-page]').forEach(function(t){t.replaceWith(t.content)})</script>
 <p class="toast" id="toast" role="status" hidden></p>
