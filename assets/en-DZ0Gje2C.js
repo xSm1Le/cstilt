@@ -19,7 +19,7 @@ var e=`<p class="fine">This is a translation. The German version is the binding 
 
 <h2>Your demos and matches</h2>
 <p>When you open a demo, your browser reads it directly on your device. Neither the demo nor player names or your drawings are sent to me or anyone else.</p>
-<p>So that you can find a match again, your browser stores the converted replay and your drawings on your device. You can delete them one by one or all at once on the home page. An exported match contains the player names from the demo. Only share such files if the others are fine with it.</p>
+<p>So that you can find a match again, your browser stores the converted replay and your drawings on your device. You can delete them one by one or all at once on the home page and the “Demo review” page. An exported match contains the player names from the demo. Only share such files if the others are fine with it.</p>
 <p>Tactics you build on the “Tactics” page are also stored by the browser on your device only. ${t.share.url?`Short links and groups are exceptions, see the next sections. A long link or a saved file contains the whole tactic as`:`If you copy a link to a tactic, its whole content is`} part of the address, after the # sign. The browser does not send this part to the server. Anyone who has the link can read the tactic, including the names you entered.</p>
 ${t.share.url?`
 <h2>Sharing tactics with a short link</h2>
@@ -32,8 +32,14 @@ ${t.share.url?`
 <p>Anyone with the group link can join in, read the tactic and change it. Every member keeps a copy in their own browser, even after the group has ended. The tactic disappears from the server when the browser that started the group ends it. The operator and the legal basis are the same as in the section above.</p>
 <p>Does a shared tactic violate your rights or contain something offensive? Send me the link by email and I will delete it.</p>`:``}
 
+${t.faceit?`
+<h2>Showing your FACEIT matches</h2>
+<p>If you link your FACEIT name on the “Demo review” page, your browser asks FACEIT directly for your latest matches. <strong>Without linking, nothing is sent to FACEIT.</strong> FACEIT then sees your IP address, your browser’s identifier, the name you entered and that the request comes from CSTilt.com. What comes back is public information about that player: map, result, kills, deaths and time. I receive none of it. Only enter your own name, or one whose owner agrees to it.</p>
+<p>Your browser stores the name, the FACEIT player ID and which of your demos belongs to which match. While you are linked, it asks again whenever you open the page. “Unlink” deletes all of this. “Download” opens the match page at FACEIT, where their privacy policy applies.</p>
+<p>The provider is ESL FACEIT Group Limited, Millbank Tower 25th Floor, 21-24 Millbank, London SW1P 4QP, United Kingdom. The European Commission has adopted an adequacy decision for the United Kingdom. The legal basis is that you start the request yourself (Art. 6 (1) (b) GDPR). More in the <a href="https://corporate.faceit.com/privacy/" target="_blank" rel="noopener noreferrer">FACEIT privacy policy</a>.</p>`:``}
+
 <h2>Settings in your browser</h2>
-<p>The site keeps the following in your browser’s local storage: language, whether names, shots and grenade paths are shown, the player name you selected, the side and player names from your tactics, your name for groups${t.analytics?` and your decision about cookies`:``}${t.counter?` and whether you turned off visit counting`:``}. This stays on your device, except that the others see your name for groups while you are in one. It is needed for the site to work the way you set it up (§ 25 (2) no. 2 TDDDG). You can delete it in your browser at any time.</p>
+<p>The site keeps the following in your browser’s local storage: language, whether names, shots and grenade paths are shown, the player name you selected, the side and player names from your tactics, your name for groups${t.faceit?`, your FACEIT name`:``}${t.analytics?` and your decision about cookies`:``}${t.counter?` and whether you turned off visit counting`:``}. This stays on your device, except that the others see your name for groups while you are in one. It is needed for the site to work the way you set it up (§ 25 (2) no. 2 TDDDG). You can delete it in your browser at any time.</p>
 
 <h2>Hosting</h2>
 <p>The site is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit, your browser sends technically necessary data, above all your IP address. GitHub stores visitors’ IP addresses for security purposes. I have no access to these logs.</p>
@@ -63,7 +69,7 @@ ${t.trade||t.paypal?`
 <h2>Your rights</h2>
 <p>You have the right to access, rectification, erasure, restriction of processing and data portability (Art. 15 to 20 GDPR). <strong>You can object to processing that is based on a legitimate interest (Art. 21 GDPR).</strong> An email to me is enough.</p>
 <p>You can also complain to a supervisory authority, for example the State Commissioner for Data Protection of Lower Saxony, Prinzenstraße 5, 30159 Hannover, Germany.</p>
-<p class="fine">Last updated: 25 December 2026</p>${e}`,r=(e,t)=>`
+<p class="fine">Last updated: 27 December 2026</p>${e}`,r=(e,t)=>`
 <h1>Sources</h1>
 <p class="lead">Where the numbers in the sens converter come from and how they are calculated.</p>
 

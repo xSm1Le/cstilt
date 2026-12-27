@@ -19,7 +19,7 @@ var e=()=>`
 
 <h2>Deine Demos und Matches</h2>
 <p>Wenn du eine Demo öffnest, liest dein Browser sie direkt auf deinem Gerät. Weder die Demo noch die Namen der Spieler oder deine Zeichnungen werden an mich oder andere übertragen.</p>
-<p>Damit du ein Match wiederfindest, speichert der Browser das umgewandelte Replay und deine Zeichnungen auf deinem Gerät. Du kannst sie auf der Startseite einzeln oder alle auf einmal löschen. In einem exportierten Match stehen die Spielernamen aus der Demo. Gib solche Dateien nur weiter, wenn das für die anderen in Ordnung ist.</p>
+<p>Damit du ein Match wiederfindest, speichert der Browser das umgewandelte Replay und deine Zeichnungen auf deinem Gerät. Du kannst sie auf der Startseite und der Seite „Demo-Analyse“ einzeln oder alle auf einmal löschen. In einem exportierten Match stehen die Spielernamen aus der Demo. Gib solche Dateien nur weiter, wenn das für die anderen in Ordnung ist.</p>
 <p>Taktiken, die du auf der Seite „Taktiken“ baust, speichert der Browser ebenfalls nur auf deinem Gerät. ${e.share.url?`Ausnahmen sind kurze Links und Gruppen, siehe die nächsten Abschnitte. In einem langen Link oder einer gespeicherten Datei steckt der ganze Inhalt der Taktik`:`Kopierst du einen Link zu einer Taktik, steckt ihr ganzer Inhalt`} in der Adresse hinter dem Zeichen #. Diesen Teil schickt der Browser nicht an den Server. Wer den Link hat, kann die Taktik lesen, auch die Namen, die du eingetragen hast.</p>
 ${e.share.url?`
 <h2>Taktiken mit kurzem Link teilen</h2>
@@ -32,8 +32,14 @@ ${e.share.url?`
 <p>Wer den Gruppen-Link hat, kann mitmachen, die Taktik lesen und sie ändern. Jedes Mitglied behält eine Kopie im eigenen Browser, auch wenn die Gruppe beendet wird. Vom Server verschwindet die Taktik, wenn der Browser, in dem die Gruppe gestartet wurde, sie beendet. Für Betreiber und Rechtsgrundlage gilt dasselbe wie im Abschnitt davor.</p>
 <p>Verletzt eine geteilte Taktik deine Rechte oder steht etwas Beleidigendes darin? Schick mir den Link per E-Mail, dann lösche ich sie.</p>`:``}
 
+${e.faceit?`
+<h2>Deine FACEIT-Matches anzeigen</h2>
+<p>Verknüpfst du auf der Seite „Demo-Analyse“ deinen FACEIT-Namen, fragt dein Browser direkt bei FACEIT nach deinen letzten Matches. <strong>Ohne diese Verknüpfung wird nichts an FACEIT übertragen.</strong> FACEIT sieht dabei deine IP-Adresse, die Kennung deines Browsers, den eingegebenen Namen und dass die Anfrage von CSTilt.com kommt. Abgerufen werden öffentliche Angaben zu diesem Spieler: Map, Ergebnis, Kills, Tode und Zeitpunkt. Ich bekomme davon nichts. Gib nur deinen eigenen Namen ein oder einen, mit dessen Nutzung die Person einverstanden ist.</p>
+<p>Dein Browser speichert den Namen, die Spielerkennung von FACEIT und welche deiner Demos zu welchem Match gehört. Solange du verknüpft bist, fragt er beim Öffnen der Seite neu nach. Mit „Trennen“ löschst du das alles. „Herunterladen“ öffnet die Seite des Matches bei FACEIT, dort gilt deren Datenschutzerklärung.</p>
+<p>Anbieter ist die ESL FACEIT Group Limited, Millbank Tower 25th Floor, 21-24 Millbank, London SW1P 4QP, Großbritannien. Für Großbritannien gibt es einen Angemessenheitsbeschluss der EU-Kommission. Rechtsgrundlage ist, dass du die Abfrage selbst auslöst (Art. 6 Abs. 1 lit. b DSGVO). Mehr dazu in der <a href="https://corporate.faceit.com/privacy/" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von FACEIT</a> (Englisch).</p>`:``}
+
 <h2>Einstellungen in deinem Browser</h2>
-<p>Die Seite merkt sich im lokalen Speicher deines Browsers: Sprache, Anzeige von Namen, Schüssen und Flugbahnen, deinen ausgewählten Spielernamen, die Seite und die Spielernamen aus deinen Taktiken, deinen Namen für Gruppen${e.analytics?` und deine Entscheidung zu Cookies`:``}${e.counter?` und ob du die Zählung der Besuche ausgeschaltet hast`:``}. Diese Angaben bleiben auf deinem Gerät, nur deinen Namen für Gruppen sehen die anderen, solange du in einer bist. Sie sind nötig, damit die Seite so funktioniert, wie du sie eingestellt hast (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst sie jederzeit über deinen Browser löschen.</p>
+<p>Die Seite merkt sich im lokalen Speicher deines Browsers: Sprache, Anzeige von Namen, Schüssen und Flugbahnen, deinen ausgewählten Spielernamen, die Seite und die Spielernamen aus deinen Taktiken, deinen Namen für Gruppen${e.faceit?`, deinen FACEIT-Namen`:``}${e.analytics?` und deine Entscheidung zu Cookies`:``}${e.counter?` und ob du die Zählung der Besuche ausgeschaltet hast`:``}. Diese Angaben bleiben auf deinem Gerät, nur deinen Namen für Gruppen sehen die anderen, solange du in einer bist. Sie sind nötig, damit die Seite so funktioniert, wie du sie eingestellt hast (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst sie jederzeit über deinen Browser löschen.</p>
 
 <h2>Hosting</h2>
 <p>Die Seite liegt bei GitHub Pages, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf überträgt dein Browser technisch notwendige Daten, vor allem deine IP-Adresse. GitHub speichert die IP-Adressen von Besuchern aus Sicherheitsgründen. Auf diese Protokolle habe ich keinen Zugriff.</p>
@@ -63,7 +69,7 @@ ${e.trade||e.paypal?`
 <h2>Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit (Art. 15 bis 20 DSGVO). <strong>Einer Verarbeitung, die auf einem berechtigten Interesse beruht, kannst du widersprechen (Art. 21 DSGVO).</strong> Eine E-Mail an mich genügt.</p>
 <p>Du kannst dich auch bei einer Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover.</p>
-<p class="fine">Stand: 25. Dezember 2026</p>`,n=(e,t)=>`
+<p class="fine">Stand: 27. Dezember 2026</p>`,n=(e,t)=>`
 <h1>Quellen</h1>
 <p class="lead">Woher die Zahlen im Sens Converter kommen und wie sie gerechnet sind.</p>
 
